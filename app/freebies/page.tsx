@@ -13,9 +13,9 @@ const tools: Freebie[] = [
   { title: "Prompt Compendium Builder", body: "Blank version of the compendium. Build your own prompt library, no install, nothing leaves your browser.", href: "https://github.com/D-the-Designer/prompt-compendium", action: "Get it on GitHub →" },
 ];
 const cinematic: Freebie[] = [
-  { title: "Prompt-o-Matic 9000", body: "Upload an image, choose a character budget, get a structured prompt brief for learning, iteration, and controlled alternates.", href: "https://t.co/zArSDHgaQ8", action: "Open GPT →" },
-  { title: "Shot Coverage Engine", body: "Six camera angles from one image (establishing, hero, reverse/OTS, POV, inserts, dramatic), with strict continuity.", href: "https://t.co/ZIdl8G6RDp", action: "Open GPT →" },
-  { title: "Character Isolator", body: "Isolates up to six individual characters from a group scene.", href: "https://chatgpt.com/g/g-699616a9b5fc8191810deda89c089c02-character-isolator", action: "Open GPT →" },
+  { title: "Prompt-o-Matic 9000", body: "Upload an image, choose a character budget, get a structured prompt brief for learning, iteration, and controlled alternates.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/prompt-o-matic-9000", action: "Get the plug-in →" },
+  { title: "Shot Coverage Engine", body: "Six camera angles from one image (establishing, hero, reverse/OTS, POV, inserts, dramatic), with strict continuity.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/shot-coverage-engine", action: "Get the plug-in →" },
+  { title: "Character Isolator", body: "Isolates up to six individual characters from a group scene.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/character-isolator", action: "Get the plug-in →" },
   { title: "Keyframe Maker", body: "Turns one image into four adjacent keyframes with locked continuity and cinematic camera coverage.", href: "https://chatgpt.com/g/g-69b897ea6b6881918c5f59884526e6f2-keyframe-maker", action: "Open GPT →" },
   { title: "2 Character Interaction Generator", body: "Drop in an image of two people or portraits, get a multi-angle contact sheet depicting their interaction.", href: "https://chatgpt.com/g/g-69963d3061f08191b06676a4a37f3be8-2-character-interaction-generator", action: "Open GPT →" },
   { title: "Photo Converter", body: "Converts drawings or line art into photos.", href: "https://chatgpt.com/g/g-6995431b4d98819184c9770fd293cb18-photo-converter", action: "Open GPT →" },
