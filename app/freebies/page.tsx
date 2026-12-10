@@ -16,9 +16,9 @@ const cinematic: Freebie[] = [
   { title: "Prompt-o-Matic 9000", body: "Upload an image, choose a character budget, get a structured prompt brief for learning, iteration, and controlled alternates.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/prompt-o-matic-9000", action: "Get the plug-in →" },
   { title: "Shot Coverage Engine", body: "Six camera angles from one image (establishing, hero, reverse/OTS, POV, inserts, dramatic), with strict continuity.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/shot-coverage-engine", action: "Get the plug-in →" },
   { title: "Character Isolator", body: "Isolates up to six individual characters from a group scene.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/character-isolator", action: "Get the plug-in →" },
-  { title: "Keyframe Maker", body: "Turns one image into four adjacent keyframes with locked continuity and cinematic camera coverage.", href: "https://chatgpt.com/g/g-69b897ea6b6881918c5f59884526e6f2-keyframe-maker", action: "Open GPT →" },
+  { title: "Keyframe Maker", body: "Turns one image into four adjacent keyframes with locked continuity and cinematic camera coverage.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/keyframe-maker", action: "Get the plug-in →" },
   { title: "2 Character Interaction Generator", body: "Drop in an image of two people or portraits, get a multi-angle contact sheet depicting their interaction.", href: "https://chatgpt.com/g/g-69963d3061f08191b06676a4a37f3be8-2-character-interaction-generator", action: "Open GPT →" },
-  { title: "Photo Converter", body: "Converts drawings or line art into photos.", href: "https://chatgpt.com/g/g-6995431b4d98819184c9770fd293cb18-photo-converter", action: "Open GPT →" },
+  { title: "Photo Converter", body: "Converts drawings or line art into photos.", href: "https://github.com/D-the-Designer/prompt-graft-marketplace/tree/main/plugins/photo-converter", action: "Get the plug-in →" },
 ];
 const illustration: Freebie[] = [
   { title: "Retro Futura", body: "The first custom GPT: sci-fi and surrealism illustrator.", href: "https://chatgpt.com/g/g-5o8AlCunk-retro-futura", action: "Open GPT →" },
