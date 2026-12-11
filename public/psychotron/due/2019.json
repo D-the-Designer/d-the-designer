@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2019",
+ "key": "2019",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "s-kurzweil-lifeexp",
+   "claim": "Life expectancy reaches about 100 years by 2019 (The Age of Spiritual Machines, 1999)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/s-kurzweil-lifeexp.html"
+  }
+ ]
+}

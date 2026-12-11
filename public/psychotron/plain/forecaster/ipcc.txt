@@ -1,0 +1,12 @@
+PSYCHOTRON — Forecaster ipcc
+Permanent address: https://d-the-designer.com/psychotron/forecaster/ipcc.html
+
+IPCC (Weather, HARD)
+Climate scenarios, always named (SSP2-4.5 is not SSP5-8.5). Ranges, never blended.
+
+Record: 3 total, 0 came true, 0 did not happen, 0 partly right, 3 still to come, 0 too vague.
+
+Predictions:
+- [Still to come] Global warming reaches 1.5°C above pre-industrial (multi-year average) in the early 2030s under current-policy scenarios (due 2035-12-31) https://d-the-designer.com/psychotron/prediction/h-ipcc-15.html
+- [Still to come] The Arctic Ocean is practically ice-free in September at least once before 2050 under all assessed scenarios (IPCC AR6) (due 2050-09-30) https://d-the-designer.com/psychotron/prediction/h-ipcc-arctic.html
+- [Still to come] Global mean sea level rises 0.15-0.30 m above the 2020 baseline by 2050 across IPCC AR6 scenarios (likely range, scenario-dependent) (due 2050-12-31) https://d-the-designer.com/psychotron/prediction/h-ipcc-sea.html

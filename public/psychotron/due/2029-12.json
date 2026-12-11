@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2029-12",
+ "key": "2029-12",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "h-eu-russia-ft",
+   "claim": "EU REPowerEU target: full independence from Russian fossil fuels well before 2030 \u2014 the policy the futurist lane also dates to 2027",
+   "source": "European Union",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-12-31",
+   "path": "prediction/h-eu-russia-ft.html"
+  },
+  {
+   "id": "s-kurzweil-agi2029",
+   "claim": "Artificial intelligence passes a proper Turing test and reaches human-level ability across the board by 2029 (first set in 1999; restated unchanged in 2005 and 2024)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-12-31",
+   "path": "prediction/s-kurzweil-agi2029.html"
+  }
+ ]
+}

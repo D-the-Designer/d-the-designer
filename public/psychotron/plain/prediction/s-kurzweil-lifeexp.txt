@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction s-kurzweil-lifeexp
+Permanent address: https://d-the-designer.com/psychotron/prediction/s-kurzweil-lifeexp.html
+
+Claim: Life expectancy reaches about 100 years by 2019 (The Age of Spiritual Machines, 1999)
+Said by: Ray Kurzweil (FUTURIST)
+Date made: 1999-01-01
+Comes due: 2019-01-01 to 2019-12-31
+Checked on: 2019-12-31
+Places: Worldwide
+Topics: Health
+Confidence as stated: unstated
+Result so far: Miss (Did not happen)
+What happened: Global life expectancy in 2019 was about 73 years; the longest-lived large countries sat in the mid-80s. Nowhere near 100, on any measure. Kurzweil later moved the hope to 'longevity escape velocity' in the 2030s — the moved date is logged as its own prediction below, and this one stays a Miss.
+Original source: https://www.thevizrepublic.com/api/viz-html/458ae6b4-c772-40a2-95cb-72c8ca536319
+
+Record ID: s-kurzweil-lifeexp

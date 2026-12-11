@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction s-kurzweil-braincompute
+Permanent address: https://d-the-designer.com/psychotron/prediction/s-kurzweil-braincompute.html
+
+Claim: A $1,000 personal computer matches the raw computing power of a human brain by about 2020 (The Age of Spiritual Machines, 1999)
+Said by: Ray Kurzweil (FUTURIST)
+Date made: 1999-01-01
+Comes due: 2020-01-01 to 2020-12-31
+Checked on: 2020-12-31
+Places: Worldwide
+Topics: Tech/AI
+Confidence as stated: unstated
+Result so far: Partial (Partly right)
+What happened: By 2020 a consumer graphics card delivered brain-scale raw operations per second on the usual estimates — the arithmetic arrived on schedule. Whether raw operations equal brain-equivalent computing is exactly the contested part, and the brain turned out to be more than its operation count: Partial.
+Original source: https://theagiclock.com/articles/ray-kurzweil-agi-2029-prediction-vs-consensus
+
+Record ID: s-kurzweil-braincompute

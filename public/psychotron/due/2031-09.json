@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2031-09",
+ "key": "2031-09",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-juice-2031",
+   "claim": "ESA JUICE spacecraft (launched Apr 2023) arrives at Jupiter to study Ganymede, Callisto, Europa",
+   "source": "ESA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2031-09-30",
+   "path": "prediction/h-juice-2031.html"
+  }
+ ]
+}

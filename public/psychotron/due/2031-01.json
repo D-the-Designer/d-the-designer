@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2031-01",
+ "key": "2031-01",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-iss-2031",
+   "claim": "ISS is deorbited into the South Pacific (Point Nemo) \u2014 planned end of station, January 2031",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2031-01-31",
+   "path": "prediction/h-iss-2031.html"
+  }
+ ]
+}

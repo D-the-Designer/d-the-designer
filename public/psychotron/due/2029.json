@@ -1,0 +1,47 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2029",
+ "key": "2029",
+ "count": 4,
+ "predictions": [
+  {
+   "id": "a-viz-ic2a",
+   "claim": "P-IC2 Build-out check: by Jan 2029, advanced compute is visibly MORE concentrated (state + a few firms) than in 2026. Basis: Uranus trine Pluto, five exact passes Jul 2026 - May 2028.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-01-31",
+   "path": "prediction/a-viz-ic2a.html"
+  },
+  {
+   "id": "p-craig-trump",
+   "claim": "Trump faces impeachment attempts but is not removed from office",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-01-20",
+   "path": "prediction/p-craig-trump.html"
+  },
+  {
+   "id": "h-eu-russia-ft",
+   "claim": "EU REPowerEU target: full independence from Russian fossil fuels well before 2030 \u2014 the policy the futurist lane also dates to 2027",
+   "source": "European Union",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-12-31",
+   "path": "prediction/h-eu-russia-ft.html"
+  },
+  {
+   "id": "s-kurzweil-agi2029",
+   "claim": "Artificial intelligence passes a proper Turing test and reaches human-level ability across the board by 2029 (first set in 1999; restated unchanged in 2005 and 2024)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-12-31",
+   "path": "prediction/s-kurzweil-agi2029.html"
+  }
+ ]
+}

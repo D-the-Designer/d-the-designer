@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-silver-2008
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-silver-2008.html
+
+Claim: The 2008 presidential election, Silver's final model: Obama beats McCain, about 349 electoral votes to 189 — and the right winner in 49 of 50 states
+Said by: Nate Silver — Silver Bulletin (HARD)
+Date made: 2008-11-04
+Comes due: 2008-11-04 to 2008-11-04
+Checked on: 2008-11-04
+Places: United States
+Topics: Elections/Politics
+Confidence as stated: published final forecast
+Result so far: Hit (Came true)
+What happened: Actual result: Obama 365, McCain 173, and 49 of 50 states called correctly — uncannily close for a first-time model run under a pen name. The founding exhibit of the statisticians' board: Hit.
+Original source: https://www.cjr.org/analysis/five-thirty-eight-nate-silver-election-polling-model.php
+
+Record ID: st-silver-2008

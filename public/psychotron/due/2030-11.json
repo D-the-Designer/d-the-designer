@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2030-11",
+ "key": "2030-11",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ecl-2030",
+   "claim": "Total solar eclipse crosses Botswana, South Africa and Australia",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-11-25",
+   "path": "prediction/h-ecl-2030.html"
+  }
+ ]
+}

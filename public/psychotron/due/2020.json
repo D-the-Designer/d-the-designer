@@ -1,0 +1,47 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2020",
+ "key": "2020",
+ "count": 4,
+ "predictions": [
+  {
+   "id": "t-toffler-undersea",
+   "claim": "Life moves into the sea (Future Shock, 1970, quoting Scripps' Dr F. N. Spiess): within fifty years people will occupy and live in the ocean \u2014 undersea settlements as real living space",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/t-toffler-undersea.html"
+  },
+  {
+   "id": "t-toffler-demass",
+   "claim": "Demassification (The Third Wave, 1980): mass media fragments into many small-audience channels, and mass production gives way to short runs and goods made to order for niches",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/t-toffler-demass.html"
+  },
+  {
+   "id": "t-toffler-prosumer",
+   "claim": "The 'prosumer' economy (The Third Wave, 1980): the split between producer and consumer heals \u2014 people increasingly make, publish, fix and serve for themselves (self-service, do-it-yourself, home and user-made production) as a central part of economic life",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/t-toffler-prosumer.html"
+  },
+  {
+   "id": "s-kurzweil-braincompute",
+   "claim": "A $1,000 personal computer matches the raw computing power of a human brain by about 2020 (The Age of Spiritual Machines, 1999)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/s-kurzweil-braincompute.html"
+  }
+ ]
+}

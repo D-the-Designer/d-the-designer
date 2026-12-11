@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2100",
+ "key": "2100",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "x-khaldun",
+   "claim": "Asabiyyah cycle (Muqaddimah, 1377): dynasties/regimes decay over ~3-4 generations (~120 years) as solidarity dissolves into luxury and faction \u2014 applied by later readers to modern states",
+   "source": "Ibn Khaldun \u2014 Asabiyyah Cycle (1377)",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2100-12-31",
+   "path": "prediction/x-khaldun.html"
+  }
+ ]
+}

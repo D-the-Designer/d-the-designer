@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2045-08",
+ "key": "2045-08",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ecl-2045",
+   "claim": "Coast-to-coast US total solar eclipse, California to Florida ('Great American Eclipse' sequel)",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2045-08-12",
+   "path": "prediction/h-ecl-2045.html"
+  }
+ ]
+}

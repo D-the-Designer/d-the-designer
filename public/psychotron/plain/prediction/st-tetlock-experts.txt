@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-tetlock-experts
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-tetlock-experts.html
+
+Claim: Expert Political Judgment (the 1984-2003 study, published 2005): 284 experts making 28,000 dated predictions about politics and economics will turn out barely more accurate than chance — and the most famous, single-idea 'hedgehog' experts will do worst of all
+Said by: Philip Tetlock — Good Judgment Project / Superforecasters (HARD)
+Date made: 2005-01-01
+Comes due: 1984-01-01 to 2003-12-31
+Checked on: 2003-12-31
+Places: Worldwide
+Topics: Elections/Politics, Economy/Jobs
+Confidence as stated: published research finding
+Result so far: Hit (Came true)
+What happened: That is what the data showed, across two decades of locked, dated expert predictions — the study this whole site is downstream of. The experts' record was the prediction, and it graded out: Hit.
+Original source: https://www.sas.upenn.edu/tetlock/publications
+
+Record ID: st-tetlock-experts

@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2031-12",
+ "key": "2031-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "f-plato",
+   "claim": "ESA's PLATO exoplanet observatory is launched and operational",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2031-12-31",
+   "path": "prediction/f-plato.html"
+  }
+ ]
+}

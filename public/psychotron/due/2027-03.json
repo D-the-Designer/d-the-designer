@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-03",
+ "key": "2027-03",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "wx-ofa-2627",
+   "claim": "Old Farmer's Almanac, winter 2026-27: a mostly MILD US winter \u2014 but colder and snowier than normal from central New England through the Appalachians and the Ohio Valley, and snowier in parts of the Northeast, the West and Alaska",
+   "source": "The Old Farmer's Almanac",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-31",
+   "path": "prediction/wx-ofa-2627.html"
+  },
+  {
+   "id": "wx-farmers-2627",
+   "claim": "Farmers' Almanac, winter 2026-27 ('Snow, Sleet, and Surprises'): an active, wet southern storm track \u2014 heavier than normal precipitation from California through Texas, the Gulf Coast and the Southeast \u2014 with quick cold snaps and brief snowy bursts across the North",
+   "source": "Farmers' Almanac",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-20",
+   "path": "prediction/wx-farmers-2627.html"
+  },
+  {
+   "id": "p-salome-ai",
+   "claim": "By Q1 2027 a sovereign wealth fund (Middle East or SE Asia) acquires control of scientific-AI or biotech companies; AI produces its first invention without human intervention",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-31",
+   "path": "prediction/p-salome-ai.html"
+  }
+ ]
+}

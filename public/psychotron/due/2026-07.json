@@ -1,0 +1,57 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-07",
+ "key": "2026-07",
+ "count": 5,
+ "predictions": [
+  {
+   "id": "p-salome26-iran",
+   "claim": "Rising tension between Iran and Israel around mid-2026 (from his December 2025 list of ten for 2026)",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-salome26-iran.html"
+  },
+  {
+   "id": "h-wcup-2026",
+   "claim": "FIFA World Cup hosted jointly by Canada, Mexico and the United States",
+   "source": "US Federal Government",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-19",
+   "path": "prediction/h-wcup-2026.html"
+  },
+  {
+   "id": "f-wcup-hit",
+   "claim": "The FIFA World Cup is hosted jointly in Canada, Mexico and the United States in 2026",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-19",
+   "path": "prediction/f-wcup-hit.html"
+  },
+  {
+   "id": "h-us-250",
+   "claim": "United States Semiquincentennial: 250th anniversary of independence, 4 July 2026",
+   "source": "US Federal Government",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-04",
+   "path": "prediction/h-us-250.html"
+  },
+  {
+   "id": "a-viz-anchor-uxn",
+   "claim": "COMPUTED ANCHOR: Uranus sextile Neptune, exact 15 July 2026 (one of the golden-test aspects in the verification suite)",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-15",
+   "path": "prediction/a-viz-anchor-uxn.html"
+  }
+ ]
+}

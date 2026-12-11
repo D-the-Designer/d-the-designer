@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2037",
+ "key": "2037",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "s-diamandis-abundance",
+   "claim": "Abundance (2012): within about 25 years, converging technologies (networks, AI, cheap energy, 3D printing, medicine) meet the basic needs \u2014 food, water, energy, shelter, health, education \u2014 of roughly everyone on Earth, some 9 billion people",
+   "source": "Peter Diamandis",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2037-12-31",
+   "path": "prediction/s-diamandis-abundance.html"
+  },
+  {
+   "id": "h-un-9b",
+   "claim": "World population reaches 9 billion (UN medium variant)",
+   "source": "UN Population Division",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2037-12-31",
+   "path": "prediction/h-un-9b.html"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-thorp-madoff
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-thorp-madoff.html
+
+Claim: Madoff's returns cannot be real (1991): checking Bernard Madoff's reported options trades for a client, Thorp concludes many of the trades could not have happened at all — the track record is fabricated
+Said by: Edward O. Thorp (HARD)
+Date made: 1991-01-01
+Comes due: 1991-01-01 to 2008-12-31
+Checked on: 2008-12-31
+Places: United States
+Topics: Economy/Jobs
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: His client withdrew in 1991. The fraud collapsed in December 2008 as the largest Ponzi scheme in history — seventeen years after a statistician checked the numbers and said they were impossible. One of the great unheeded predictions on this entire record: Hit.
+Original source: https://finabase.io/learn/articles/edward-thorp-quant-pioneer
+
+Record ID: st-thorp-madoff

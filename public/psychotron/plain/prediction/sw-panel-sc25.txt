@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction sw-panel-sc25
+Permanent address: https://d-the-designer.com/psychotron/prediction/sw-panel-sc25.html
+
+Claim: NOAA/NASA/ISES Solar Cycle Prediction Panel (2019): Solar Cycle 25 peaks at a smoothed sunspot number of ~115 in July 2025 (stated range 105-125, peak between Nov 2024 and Mar 2026)
+Said by: NOAA SWPC — Solar Cycle Prediction Panel (HARD)
+Date made: 2019-12-01
+Comes due: 2024-11-01 to 2026-03-31
+Checked on: 2026-03-31
+Places: Worldwide
+Topics: Space, Tech/AI
+Confidence as stated: international panel consensus
+Result so far: Miss (Did not happen)
+What happened: Cycle 25 peaked in October 2024 at a smoothed ~154 (NOAA count; ~161 on SILSO) — above the panel's ENTIRE 105-125 range, and early. The panel under-called the Sun; SWPC replaced the panel line with a recalibrated curve in Feb 2025. A clean, dated, falsified institutional forecast: Miss.
+Original source: https://testbed.swpc.noaa.gov/index.php/node
+
+Record ID: sw-panel-sc25

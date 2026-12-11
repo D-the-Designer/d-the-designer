@@ -1,0 +1,13 @@
+PSYCHOTRON — Forecaster thorp
+Permanent address: https://d-the-designer.com/psychotron/forecaster/thorp.html
+
+Edward O. Thorp (Statisticians & Superforecasters, HARD)
+Mathematician who proved blackjack could be beaten (Beat the Dealer, 1962), built the first wearable computer with Claude Shannon to predict roulette, ran a market-neutral fund for 19 years with no losing quarter — and spotted Madoff's fraud in 1991, seventeen years early. Gambler, statistician and reliability exhibit in one.
+
+Record: 4 total, 3 came true, 0 did not happen, 1 partly right, 0 still to come, 0 too vague.
+
+Predictions:
+- [Partly right] Roulette can be predicted (1961): a wearable computer built with Claude Shannon — the first of its kind — times the ball and the wheel and forecasts which eighth of the wheel the ball will land in, for an expected edge of about 44% (due 1961-12-31) https://d-the-designer.com/psychotron/prediction/st-thorp-roulette.html
+- [Came true] Blackjack can be beaten (Beat the Dealer, 1962): by counting the cards already dealt and betting more when the remaining deck favours the player, a disciplined player gains a real edge over the casino — the first mathematical proof of its kind (due 1962-12-31) https://d-the-designer.com/psychotron/prediction/st-thorp-blackjack.html
+- [Came true] The method transfers to markets (1969-1988): Princeton/Newport Partners, run on statistical edges and careful bet sizing, compounds at roughly 19% a year before fees for nineteen years — 76 straight winning quarters, no losing quarter (due 1988-12-31) https://d-the-designer.com/psychotron/prediction/st-thorp-fund.html
+- [Came true] Madoff's returns cannot be real (1991): checking Bernard Madoff's reported options trades for a client, Thorp concludes many of the trades could not have happened at all — the track record is fabricated (due 2008-12-31) https://d-the-designer.com/psychotron/prediction/st-thorp-madoff.html

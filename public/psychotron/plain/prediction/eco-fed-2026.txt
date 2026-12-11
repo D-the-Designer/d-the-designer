@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction eco-fed-2026
+Permanent address: https://d-the-designer.com/psychotron/prediction/eco-fed-2026.html
+
+Claim: Fed SEP (September 2026): the median participant puts the federal funds rate at 4.1% at end-2026 — one more hike after September's move (June's SEP had said 3.8%)
+Said by: Federal Reserve — SEP / Dot Plot (HARD)
+Date made: 2026-09-16
+Comes due: 2026-12-31 to 2026-12-31
+Checked on: 2026-12-31
+Places: United States
+Topics: Economy/Jobs
+Confidence as stated: SEP median, 18 participants
+Result so far: Pending (Still to come)
+What happened: Scores on the actual end-2026 policy rate. SEP SLIPPAGE LOGGED: June median 3.8% → September median 4.1%. The dots move; the machine keeps both.
+Original source: https://fedgazette.com/fomc-projections/
+
+Record ID: eco-fed-2026

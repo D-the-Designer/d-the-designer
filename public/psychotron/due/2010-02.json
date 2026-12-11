@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2010-02",
+ "key": "2010-02",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "g-walters-saints",
+   "claim": "Super Bowl XLIV (7 Feb 2010): the New Orleans Saints beat the Indianapolis Colts \u2014 Walters' bet on the underdog Saints, reported at about $3.5 million, the biggest single sportsbook win of its era",
+   "source": "Billy Walters (sports gambler)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2010-02-07",
+   "path": "prediction/g-walters-saints.html"
+  }
+ ]
+}

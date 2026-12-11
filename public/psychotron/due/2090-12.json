@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2090-12",
+ "key": "2090-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-un-peak",
+   "claim": "World population peaks at roughly 10.3-10.4 billion in the mid-2080s, then declines (UN WPP medium variant)",
+   "source": "UN Population Division",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2090-12-31",
+   "path": "prediction/h-un-peak.html"
+  }
+ ]
+}

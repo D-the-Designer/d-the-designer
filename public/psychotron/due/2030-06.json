@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2030-06",
+ "key": "2030-06",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-europa-2030",
+   "claim": "Europa Clipper (launched Oct 2024) arrives at Jupiter and begins Europa flybys",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-06-30",
+   "path": "prediction/h-europa-2030.html"
+  }
+ ]
+}

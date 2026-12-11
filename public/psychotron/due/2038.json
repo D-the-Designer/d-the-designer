@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2038",
+ "key": "2038",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-cbo-medicare",
+   "claim": "Medicare Hospital Insurance trust fund reaches depletion in the mid-2030s absent legislation (Trustees/CBO long-term outlooks)",
+   "source": "CBO",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2038-12-31",
+   "path": "prediction/h-cbo-medicare.html"
+  }
+ ]
+}

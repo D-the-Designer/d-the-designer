@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-thorp-blackjack
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-thorp-blackjack.html
+
+Claim: Blackjack can be beaten (Beat the Dealer, 1962): by counting the cards already dealt and betting more when the remaining deck favours the player, a disciplined player gains a real edge over the casino — the first mathematical proof of its kind
+Said by: Edward O. Thorp (HARD)
+Date made: 1962-01-01
+Comes due: 1962-01-01 to 1962-12-31
+Checked on: 1962-12-31
+Places: United States
+Topics: Culture/Celebrity, Economy/Jobs
+Confidence as stated: proved by computer analysis, then tested in casinos
+Result so far: Hit (Came true)
+What happened: Proved on an IBM 704, tested with $10,000 in Reno and Las Vegas (he won $11,000 in a weekend), and confirmed by the casinos themselves: they changed the rules and started barring counters. The house's reaction is the verdict: Hit.
+Original source: https://finabase.io/learn/articles/edward-thorp-quant-pioneer
+
+Record ID: st-thorp-blackjack

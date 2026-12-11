@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction act-ssa-deficit
+Permanent address: https://d-the-designer.com/psychotron/prediction/act-ssa-deficit.html
+
+Claim: 2026 Trustees: the 75-year actuarial deficit of the combined funds widens to 4.42% of taxable payroll (from 3.82% in the 2025 report)
+Said by: SSA — Office of the Chief Actuary / Board of Trustees (HARD)
+Date made: 2026-06-10
+Comes due: 2026-06-10 to 2026-12-31
+Checked on: 2026-12-31
+Places: United States
+Topics: Demographics, Economy/Jobs
+Confidence as stated: published trustees table
+Result so far: Hit (Came true)
+What happened: As published in the 2026 report's key-results table (II.A1). Filed as a data anchor: this is the base-rate infrastructure row — the table itself, on the record, that health/demographic/insurance claims get graded against.
+Original source: https://www.ssa.gov/OACT/tr/2026/II_A_highlights.html
+
+Record ID: act-ssa-deficit

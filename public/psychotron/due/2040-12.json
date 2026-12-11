@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2040-12",
+ "key": "2040-12",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "x-kondratiev",
+   "claim": "Long-wave periodisation: the ICT-centred fifth wave's downswing gives way to a sixth-wave upswing (health, biotech, clean energy, AI) centred on the 2020s-2040s",
+   "source": "Kondratiev Long Waves",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2040-12-31",
+   "path": "prediction/x-kondratiev.html"
+  },
+  {
+   "id": "a-viz-ic3b",
+   "claim": "P-IC3 Formal policy: an enacted federal-scale withdrawal-of-habitation / rewilding-style act by end-2040 (review to Dec 2041 for enactment lag). Basis: Neptune final Taurus ingress 23 Mar 2039; Great Conjunction in Libra 31 Oct 2040.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2040-12-31",
+   "path": "prediction/a-viz-ic3b.html"
+  }
+ ]
+}

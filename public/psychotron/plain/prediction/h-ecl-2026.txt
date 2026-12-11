@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction h-ecl-2026
+Permanent address: https://d-the-designer.com/psychotron/prediction/h-ecl-2026.html
+
+Claim: Total solar eclipse crosses Greenland, Iceland and Spain
+Said by: NASA (HARD)
+Date made: 2020-01-01
+Comes due: 2026-08-12 to 2026-08-12
+Checked on: 2026-08-12
+Places: Europe, Worldwide
+Topics: Space
+Confidence as stated: certain (computed)
+Result so far: Hit (Came true)
+What happened: Occurred 2026-08-12 as catalogued; first mainland-Europe totality since 1999.
+Original source: https://eclipse.gsfc.nasa.gov/eclipse.html
+
+Record ID: h-ecl-2026

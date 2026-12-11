@@ -1,0 +1,67 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-11",
+ "key": "2026-11",
+ "count": 6,
+ "predictions": [
+  {
+   "id": "wx-csu-2026",
+   "claim": "CSU April 2026 Atlantic hurricane forecast: 13 named storms, 6 hurricanes, 2 major hurricanes \u2014 a somewhat below-average season (~75% of the 1991-2020 average), on an expected robust El Ni\u00f1o",
+   "source": "Colorado State University \u2014 Hurricane Forecast (Klotzbach)",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-11-30",
+   "path": "prediction/wx-csu-2026.html"
+  },
+  {
+   "id": "pol-sabato-2026",
+   "claim": "Crystal Ball FINAL 2026 ratings: Democrats favored to capture BOTH chambers \u2014 House 239 at least Leans Democratic vs 196 Republican; Senate 53 at least Leans D vs 47 R",
+   "source": "Sabato's Crystal Ball (UVA Center for Politics)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/pol-sabato-2026.html"
+  },
+  {
+   "id": "pol-cook-2026",
+   "claim": "Cook's final 2026 Senate map: Democrats need a net +4 for the majority, and all six Toss-Up races are Republican-held \u2014 the entire battlefield sits on GOP turf",
+   "source": "Cook Political Report",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/pol-cook-2026.html"
+  },
+  {
+   "id": "g-markets-2026",
+   "claim": "The markets' 2026 midterm call: before polls closed on 3 November 2026, Kalshi and Polymarket give Democrats about a 93-94% chance of the House and about 75% of the Senate",
+   "source": "Prediction Markets (Polymarket / Kalshi)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/g-markets-2026.html"
+  },
+  {
+   "id": "st-silver-2026",
+   "claim": "The 2026 midterms, Silver Bulletin's FLIPR model, final reading: Democrats are strong favourites for both chambers \u2014 about a 96% chance of the House and about an 82% chance of the Senate",
+   "source": "Nate Silver \u2014 Silver Bulletin",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/st-silver-2026.html"
+  },
+  {
+   "id": "a-peru-venus",
+   "claim": "Tip-Off astro claim check: Venus stations direct on 13 November 2026 (station dates published in Peru's forecast material)",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-11-13",
+   "path": "prediction/a-peru-venus.html"
+  }
+ ]
+}

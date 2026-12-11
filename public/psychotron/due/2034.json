@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2034",
+ "key": "2034",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "a-viz-ic1c",
+   "claim": "P-IC1 Wave 3: home insurance becomes the headline political crisis, with the mortgage knock-on (no cover, no loan), Jul 2032 - Aug 2034. Basis: Saturn in Cancer.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2034-08-27",
+   "path": "prediction/a-viz-ic1c.html"
+  },
+  {
+   "id": "a-viz-ic3a",
+   "claim": "P-IC3 First moves: managed retreat formalises \u2014 enacted+funded buyout/no-rebuild programmes at scale, Jul 2032 - Aug 2034. Basis: Saturn in Cancer overlapping Uranus's Cancer ingress.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2034-08-27",
+   "path": "prediction/a-viz-ic3a.html"
+  },
+  {
+   "id": "act-ssa-oasdi",
+   "claim": "2026 Trustees Report: the combined OASDI trust funds pay 100% of scheduled benefits until Q3 2034; at depletion, continuing income pays ~83% (intermediate assumptions)",
+   "source": "SSA \u2014 Office of the Chief Actuary / Board of Trustees",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2034-09-30",
+   "path": "prediction/act-ssa-oasdi.html"
+  }
+ ]
+}

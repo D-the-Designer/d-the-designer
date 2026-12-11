@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-04",
+ "key": "2026-04",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "a-viz-anchor-uranus",
+   "claim": "COMPUTED ANCHOR: Uranus final ingress into Gemini, 26 April 2026",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-04-26",
+   "path": "prediction/a-viz-anchor-uranus.html"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2010-12",
+ "key": "2010-12",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "t-toffler-overload",
+   "claim": "Information overload and 'future shock' (Future Shock, 1970): too much change and too much information, arriving too fast, becomes a named mass condition \u2014 stress, decision paralysis and the feeling of being overwhelmed by choice",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2010-12-31",
+   "path": "prediction/t-toffler-overload.html"
+  },
+  {
+   "id": "x-howe-1997",
+   "claim": "The Fourth Turning (1997): 'Around the year 2005, a sudden spark will catalyze a Crisis mood' \u2014 a new Fourth Turning (Crisis era) begins",
+   "source": "Strauss\u2013Howe Generational Cycle",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2010-12-31",
+   "path": "prediction/x-howe-1997.html"
+  }
+ ]
+}

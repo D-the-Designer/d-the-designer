@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction eco-imf-us2026
+Permanent address: https://d-the-designer.com/psychotron/prediction/eco-imf-us2026.html
+
+Claim: IMF World Economic Outlook (October 2026): US real GDP growth of 2.3% in 2026
+Said by: IMF — World Economic Outlook (HARD)
+Date made: 2026-10-13
+Comes due: 2026-01-01 to 2026-12-31
+Checked on: 2026-12-31
+Places: United States
+Topics: Economy/Jobs
+Confidence as stated: WEO projection
+Result so far: Pending (Still to come)
+What happened: Scores on BEA's annual 2026 estimate (early 2027). The Fund's October number was revised up 0.1pt from July — revisions are the IMF's native weather; all of them are logged.
+Original source: https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026
+
+Record ID: eco-imf-us2026

@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2015-12",
+ "key": "2015-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-tetlock-gjp",
+   "claim": "The Good Judgment Project (IARPA tournament, 2011-2015): trained volunteer forecasters \u2014 the top 2% dubbed superforecasters \u2014 will beat intelligence analysts who have classified information by roughly 30%, and beat every rival university team by a wide margin",
+   "source": "Philip Tetlock \u2014 Good Judgment Project / Superforecasters",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2015-12-31",
+   "path": "prediction/st-tetlock-gjp.html"
+  }
+ ]
+}

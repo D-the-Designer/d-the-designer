@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2033-12",
+ "key": "2033-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "f-mrna28",
+   "claim": "mRNA-based vaccines for cancer and heart disease reach clinical use",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2033-12-31",
+   "path": "prediction/f-mrna28.html"
+  }
+ ]
+}

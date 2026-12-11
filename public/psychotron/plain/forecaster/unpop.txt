@@ -1,0 +1,12 @@
+PSYCHOTRON — Forecaster unpop
+Permanent address: https://d-the-designer.com/psychotron/forecaster/unpop.html
+
+UN Population Division (Actuarial Data, HARD)
+World Population Prospects, medium variant unless stated. The most reliable predictions humans make.
+
+Record: 3 total, 1 came true, 0 did not happen, 0 partly right, 2 still to come, 0 too vague.
+
+Predictions:
+- [Came true] India surpasses China as the world's most populous country (due 2023-12-31) https://d-the-designer.com/psychotron/prediction/h-un-india.html
+- [Still to come] World population reaches 9 billion (UN medium variant) (due 2037-12-31) https://d-the-designer.com/psychotron/prediction/h-un-9b.html
+- [Still to come] World population peaks at roughly 10.3-10.4 billion in the mid-2080s, then declines (UN WPP medium variant) (due 2090-12-31) https://d-the-designer.com/psychotron/prediction/h-un-peak.html

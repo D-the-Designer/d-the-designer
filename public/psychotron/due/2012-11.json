@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2012-11",
+ "key": "2012-11",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-silver-2012",
+   "claim": "The 2012 presidential election: Silver gives Obama about a 91% chance on election eve and the right winner in all 50 states plus DC \u2014 while much television coverage calls the race too close to call",
+   "source": "Nate Silver \u2014 Silver Bulletin",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2012-11-06",
+   "path": "prediction/st-silver-2012.html"
+  }
+ ]
+}

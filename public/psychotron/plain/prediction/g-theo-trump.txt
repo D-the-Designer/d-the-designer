@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction g-theo-trump
+Permanent address: https://d-the-designer.com/psychotron/prediction/g-theo-trump.html
+
+Claim: The 2024 US presidential election: Donald Trump wins the Electoral College — Théo's bet, built from August 2024 across multiple Polymarket accounts, tens of millions of dollars, after his own commissioned 'who will your neighbour vote for?' polls said the standard polls were missing Trump voters
+Said by: Théo — the Polymarket whale (HARD)
+Date made: 2024-08-01
+Comes due: 2024-11-05 to 2024-11-05
+Checked on: 2024-11-05
+Places: United States
+Topics: Elections/Politics, Economy/Jobs
+Confidence as stated: money down at scale, positions visible on-chain
+Result so far: Hit (Came true)
+What happened: Trump won. Profit estimates run from $48 million (Polymarket's own figure) to about $85 million (later wallet analysis) — the range is logged because the counting is genuinely disputed. The call itself is not: Hit.
+Original source: https://nypost.com/2024/11/06/business/polymarket-whale-who-bet-on-trump-raked-in-48m-in-profits/
+
+Record ID: g-theo-trump

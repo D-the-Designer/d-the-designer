@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2008-11",
+ "key": "2008-11",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-silver-2008",
+   "claim": "The 2008 presidential election, Silver's final model: Obama beats McCain, about 349 electoral votes to 189 \u2014 and the right winner in 49 of 50 states",
+   "source": "Nate Silver \u2014 Silver Bulletin",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2008-11-04",
+   "path": "prediction/st-silver-2008.html"
+  }
+ ]
+}

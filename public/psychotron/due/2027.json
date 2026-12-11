@@ -1,0 +1,377 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027",
+ "key": "2027",
+ "count": 37,
+ "predictions": [
+  {
+   "id": "a-avg-gregory",
+   "claim": "Pam Gregory (Average member): 2025-2027 is a 'chrysalis' breakdown phase \u2014 old systems visibly failing before a 2026-2032 initiation into new structures",
+   "source": "Astrology Average (10-source pilot)",
+   "lane": "ASTRO",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/a-avg-gregory.html"
+  },
+  {
+   "id": "f-trillionaire",
+   "claim": "The world's first trillionaire emerges (Elon Musk, on paper wealth)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-trillionaire.html"
+  },
+  {
+   "id": "wx-ofa-2627",
+   "claim": "Old Farmer's Almanac, winter 2026-27: a mostly MILD US winter \u2014 but colder and snowier than normal from central New England through the Appalachians and the Ohio Valley, and snowier in parts of the Northeast, the West and Alaska",
+   "source": "The Old Farmer's Almanac",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-31",
+   "path": "prediction/wx-ofa-2627.html"
+  },
+  {
+   "id": "wx-farmers-2627",
+   "claim": "Farmers' Almanac, winter 2026-27 ('Snow, Sleet, and Surprises'): an active, wet southern storm track \u2014 heavier than normal precipitation from California through Texas, the Gulf Coast and the Southeast \u2014 with quick cold snaps and brief snowy bursts across the North",
+   "source": "Farmers' Almanac",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-20",
+   "path": "prediction/wx-farmers-2627.html"
+  },
+  {
+   "id": "h-eu-battery27",
+   "claim": "EU mandates user-replaceable batteries in portable devices",
+   "source": "European Union",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/h-eu-battery27.html"
+  },
+  {
+   "id": "h-mmx-2027",
+   "claim": "JAXA MMX probe arrives at Mars and lands on Phobos to collect regolith samples",
+   "source": "JAXA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/h-mmx-2027.html"
+  },
+  {
+   "id": "h-roman-2027",
+   "claim": "Nancy Grace Roman Space Telescope launched and fully operational",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/h-roman-2027.html"
+  },
+  {
+   "id": "h-ska-2027",
+   "claim": "Square Kilometre Array begins science operations",
+   "source": "US Federal Government",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/h-ska-2027.html"
+  },
+  {
+   "id": "f-eu-russia27",
+   "claim": "The EU ends all energy imports from Russia",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-eu-russia27.html"
+  },
+  {
+   "id": "f-flights27",
+   "claim": "Direct commercial flights from Sydney to London and New York begin",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-flights27.html"
+  },
+  {
+   "id": "f-barcodes27",
+   "claim": "2D barcodes (QR-style) are ubiquitous in retail, displacing the 1D barcode at point of sale",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-barcodes27.html"
+  },
+  {
+   "id": "f-bougainville27",
+   "claim": "Bougainville becomes an independent country",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-bougainville27.html"
+  },
+  {
+   "id": "p-craig-eu",
+   "claim": "The EU enters a collapse-level crisis; Le Pen (France) and AfD (Germany) surge as the bloc fractures (Europe set for 2027)",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-craig-eu.html"
+  },
+  {
+   "id": "p-craig-uk",
+   "claim": "A change of UK prime minister before the end of 2027, driven by economic turmoil",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-craig-uk.html"
+  },
+  {
+   "id": "p-tittel-quake",
+   "claim": "A major earthquake (M7+) strikes the US West Coast in 2027",
+   "source": "Joseph Tittel (Spiritman JT)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-tittel-quake.html"
+  },
+  {
+   "id": "p-tittel-leader",
+   "claim": "A sitting world leader dies or is removed unexpectedly in 2027, changing a major country's direction",
+   "source": "Joseph Tittel (Spiritman JT)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-tittel-leader.html"
+  },
+  {
+   "id": "p-salome-blackout",
+   "claim": "Hacker-induced blackouts plunge entire cities into darkness, outages up to 72 hours, in 2027",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-blackout.html"
+  },
+  {
+   "id": "p-salome-ai",
+   "claim": "By Q1 2027 a sovereign wealth fund (Middle East or SE Asia) acquires control of scientific-AI or biotech companies; AI produces its first invention without human intervention",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-31",
+   "path": "prediction/p-salome-ai.html"
+  },
+  {
+   "id": "p-salome-nino",
+   "claim": "El Ni\u00f1o triggers extreme weather in 2027 \u2014 droughts, heatwaves, torrential rain \u2014 causing crop losses and food-supply pressure",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-nino.html"
+  },
+  {
+   "id": "p-peru-11",
+   "claim": "2027 is an '11 Master Year' \u2014 a heightened, high-voltage collective year by numerology (Tip-Off Year Ahead framing)",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-peru-11.html"
+  },
+  {
+   "id": "a-viz27-3",
+   "claim": "VIZIER 2027 #3: Markets \u2014 an expansion leg, not a crash, is the dominant 2027 story; a Jupiter-led rally phase outweighs Saturn restriction. Basis: Jupiter's 2027 transits vs Saturn's Aries/Taurus boundary.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/a-viz27-3.html"
+  },
+  {
+   "id": "a-viz27-4",
+   "claim": "VIZIER 2027 #4: California \u2014 fire-season losses keep property insurance in open political conflict through 2027; at least one more carrier restriction or state-plan expansion. Aries Ingress cast for Sacramento.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/a-viz27-4.html"
+  },
+  {
+   "id": "eco-imf-2027",
+   "claim": "IMF WEO (October 2026): global growth slows to 3.1% in 2026, then rebounds to 3.4% in 2027, with US growth at 2.3% in both years and global inflation easing from 4.7% (2026) to 4.1% (2027)",
+   "source": "IMF \u2014 World Economic Outlook",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/eco-imf-2027.html"
+  },
+  {
+   "id": "h-ecl-2027a",
+   "claim": "Annular solar eclipse crosses Chile, Argentina and the Atlantic",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-02-06",
+   "path": "prediction/h-ecl-2027a.html"
+  },
+  {
+   "id": "h-ecl-2027l",
+   "claim": "Penumbral lunar eclipses of February and July 2027 (a quiet pair \u2014 logged because the catalogue is the catalogue)",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-07-18",
+   "path": "prediction/h-ecl-2027l.html"
+  },
+  {
+   "id": "p-salome-health",
+   "claim": "A new epidemiological threat emerges in SE Asia or sub-Saharan Africa in Q2-Q3 2027",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-30",
+   "path": "prediction/p-salome-health.html"
+  },
+  {
+   "id": "p-salome-water",
+   "claim": "AI-linked water rationing: severe water restrictions in southern Europe or the US Southwest in Q3 2027, driven by drought, ageing pipes and data-centre cooling demand",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-30",
+   "path": "prediction/p-salome-water.html"
+  },
+  {
+   "id": "p-salome-lithium",
+   "claim": "A large Direct Lithium Extraction facility reaches full capacity in H2 2027, threatening traditional lithium-triangle (Chile/Argentina/Bolivia) investment",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-lithium.html"
+  },
+  {
+   "id": "p-salome-qday",
+   "claim": "'Q-Day': a quantum breakthrough forces a US/Europe rush to post-quantum encryption from Q3 2027 \u2014 'no state secret, no bank account, no password safe'",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-qday.html"
+  },
+  {
+   "id": "a-viz27-2",
+   "claim": "VIZIER 2027 #2: Pacific Rim seismic or volcanic event of regional significance in H2 2027, inside an eclipse-activation window. Basis: Aug 2027 eclipse path + outer-planet aspects to Pacific-rim ingress charts.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/a-viz27-2.html"
+  },
+  {
+   "id": "a-avg-miller",
+   "claim": "Astrology Zone (Average member) 2027 outlook: Jupiter's Leo transit makes late 2027 a career-expansion window for fire signs; money caution flagged around the August eclipse",
+   "source": "Astrology Average (10-source pilot)",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/a-avg-miller.html"
+  },
+  {
+   "id": "a-viz27-1",
+   "claim": "VIZIER 2027 #1: US leadership/institutional fight peaks around the Aug 2027 eclipse season \u2014 a public confrontation over who governs, within 30 days of the 2 Aug 2027 total eclipse (9\u00b055' Leo). Basis: eclipse on the US Sibley chart's nodal axis region + Mars activation.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-01",
+   "path": "prediction/a-viz27-1.html"
+  },
+  {
+   "id": "h-ecl-2027b",
+   "claim": "Total solar eclipse \u2014 longest land totality of the century (6m 23s) \u2014 crosses Spain, Morocco, Egypt, Saudi Arabia, Yemen",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-08-02",
+   "path": "prediction/h-ecl-2027b.html"
+  },
+  {
+   "id": "f-an10-2027",
+   "claim": "Asteroid 1999 AN10 makes a close approach to Earth",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-08-07",
+   "path": "prediction/f-an10-2027.html"
+  },
+  {
+   "id": "f-elvis27",
+   "claim": "The sealed autopsy report for Elvis Presley is made public (50 years after his death)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/f-elvis27.html"
+  },
+  {
+   "id": "h-ecl-2027p",
+   "claim": "Penumbral lunar eclipse visible from the Pacific and the Americas, August 2027",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-08-17",
+   "path": "prediction/h-ecl-2027p.html"
+  },
+  {
+   "id": "eco-fed-2027",
+   "claim": "Fed SEP (September 2026): the median dot holds at 4.1% through end-2027 \u2014 zero cuts in 2027 (June's SEP had projected 3.6% by then)",
+   "source": "Federal Reserve \u2014 SEP / Dot Plot",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/eco-fed-2027.html"
+  }
+ ]
+}

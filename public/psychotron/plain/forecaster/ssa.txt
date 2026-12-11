@@ -1,0 +1,12 @@
+PSYCHOTRON — Forecaster ssa
+Permanent address: https://d-the-designer.com/psychotron/forecaster/ssa.html
+
+SSA — Office of the Chief Actuary / Board of Trustees (Actuarial Data, HARD)
+The actuarial core: annual Trustees Reports, life tables, 75-year projections. Base-rate infrastructure for every health, demographic and insurance claim on the site. Depletion dates slip a quarter at a time — and every slip is logged.
+
+Record: 3 total, 1 came true, 0 did not happen, 0 partly right, 2 still to come, 0 too vague.
+
+Predictions:
+- [Came true] 2026 Trustees: the 75-year actuarial deficit of the combined funds widens to 4.42% of taxable payroll (from 3.82% in the 2025 report) (due 2026-12-31) https://d-the-designer.com/psychotron/prediction/act-ssa-deficit.html
+- [Still to come] 2026 Trustees: the OASI (retirement) fund alone depletes in Q4 2032 — one quarter EARLIER than the 2025 report projected (due 2032-12-31) https://d-the-designer.com/psychotron/prediction/act-ssa-oasi.html
+- [Still to come] 2026 Trustees Report: the combined OASDI trust funds pay 100% of scheduled benefits until Q3 2034; at depletion, continuing income pays ~83% (intermediate assumptions) (due 2034-09-30) https://d-the-designer.com/psychotron/prediction/act-ssa-oasdi.html

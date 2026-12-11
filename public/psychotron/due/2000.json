@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2000",
+ "key": "2000",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "t-toffler-paperclothes",
+   "claim": "Throw-away clothing (Future Shock, 1970): disposable paper garments, worn once and discarded like tissues, become normal dress in the throw-away society",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2000-12-31",
+   "path": "prediction/t-toffler-paperclothes.html"
+  }
+ ]
+}

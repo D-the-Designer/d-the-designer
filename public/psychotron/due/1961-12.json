@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1961-12",
+ "key": "1961-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-thorp-roulette",
+   "claim": "Roulette can be predicted (1961): a wearable computer built with Claude Shannon \u2014 the first of its kind \u2014 times the ball and the wheel and forecasts which eighth of the wheel the ball will land in, for an expected edge of about 44%",
+   "source": "Edward O. Thorp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "1961-12-31",
+   "path": "prediction/st-thorp-roulette.html"
+  }
+ ]
+}

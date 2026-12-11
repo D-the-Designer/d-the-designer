@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1988",
+ "key": "1988",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-thorp-fund",
+   "claim": "The method transfers to markets (1969-1988): Princeton/Newport Partners, run on statistical edges and careful bet sizing, compounds at roughly 19% a year before fees for nineteen years \u2014 76 straight winning quarters, no losing quarter",
+   "source": "Edward O. Thorp",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "1988-12-31",
+   "path": "prediction/st-thorp-fund.html"
+  }
+ ]
+}

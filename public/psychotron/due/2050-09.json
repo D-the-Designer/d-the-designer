@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2050-09",
+ "key": "2050-09",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ipcc-arctic",
+   "claim": "The Arctic Ocean is practically ice-free in September at least once before 2050 under all assessed scenarios (IPCC AR6)",
+   "source": "IPCC",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2050-09-30",
+   "path": "prediction/h-ipcc-arctic.html"
+  }
+ ]
+}

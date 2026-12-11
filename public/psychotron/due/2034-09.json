@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2034-09",
+ "key": "2034-09",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "act-ssa-oasdi",
+   "claim": "2026 Trustees Report: the combined OASDI trust funds pay 100% of scheduled benefits until Q3 2034; at depletion, continuing income pays ~83% (intermediate assumptions)",
+   "source": "SSA \u2014 Office of the Chief Actuary / Board of Trustees",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2034-09-30",
+   "path": "prediction/act-ssa-oasdi.html"
+  }
+ ]
+}

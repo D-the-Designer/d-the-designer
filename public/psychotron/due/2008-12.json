@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2008-12",
+ "key": "2008-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-thorp-madoff",
+   "claim": "Madoff's returns cannot be real (1991): checking Bernard Madoff's reported options trades for a client, Thorp concludes many of the trades could not have happened at all \u2014 the track record is fabricated",
+   "source": "Edward O. Thorp",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2008-12-31",
+   "path": "prediction/st-thorp-madoff.html"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2028-07",
+ "key": "2028-07",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "h-la-2028",
+   "claim": "Los Angeles hosts the Summer Olympic Games",
+   "source": "US Federal Government",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2028-07-30",
+   "path": "prediction/h-la-2028.html"
+  },
+  {
+   "id": "h-ecl-2028",
+   "claim": "Total solar eclipse crosses Australia and New Zealand, totality over Sydney",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2028-07-22",
+   "path": "prediction/h-ecl-2028.html"
+  }
+ ]
+}

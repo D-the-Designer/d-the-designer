@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction a-viz-anchor-satnep
+Permanent address: https://d-the-designer.com/psychotron/prediction/a-viz-anchor-satnep.html
+
+Claim: COMPUTED ANCHOR: Saturn conjunct Neptune at 0°44' Aries, 20 February 2026 (golden-test fact for the verification pipeline)
+Said by: VIZIER — House Mundane Astrologer (ASTRO)
+Date made: 2026-11-14
+Comes due: 2026-02-20 to 2026-02-20
+Checked on: 2026-02-20
+Places: Worldwide
+Topics: Space
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: Occurred as computed by Swiss Ephemeris and cross-checked. This row scores the astronomy layer only — interpretations are scored separately, above.
+Original source: none on record
+
+Record ID: a-viz-anchor-satnep

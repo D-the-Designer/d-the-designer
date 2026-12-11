@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-thorp-roulette
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-thorp-roulette.html
+
+Claim: Roulette can be predicted (1961): a wearable computer built with Claude Shannon — the first of its kind — times the ball and the wheel and forecasts which eighth of the wheel the ball will land in, for an expected edge of about 44%
+Said by: Edward O. Thorp (HARD)
+Date made: 1961-06-01
+Comes due: 1961-06-01 to 1961-12-31
+Checked on: 1961-12-31
+Places: United States
+Topics: Tech/AI, Culture/Celebrity
+Confidence as stated: unstated
+Result so far: Partial (Partly right)
+What happened: It worked in Las Vegas tests — the physics and the prediction were real. It never became a working money system: the earpiece wires kept breaking, and the pair stopped before the casinos noticed. The claim was prediction, and prediction worked; the full system did not ship: Partial.
+Original source: https://finabase.io/learn/articles/edward-thorp-quant-pioneer
+
+Record ID: st-thorp-roulette

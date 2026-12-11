@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-08",
+ "key": "2026-08",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "h-ecl-2026",
+   "claim": "Total solar eclipse crosses Greenland, Iceland and Spain",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-08-12",
+   "path": "prediction/h-ecl-2026.html"
+  },
+  {
+   "id": "h-ecl-2026p",
+   "claim": "Partial lunar eclipse visible from the Americas, Europe and Africa",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-08-28",
+   "path": "prediction/h-ecl-2026p.html"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-tetlock-gjp
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-tetlock-gjp.html
+
+Claim: The Good Judgment Project (IARPA tournament, 2011-2015): trained volunteer forecasters — the top 2% dubbed superforecasters — will beat intelligence analysts who have classified information by roughly 30%, and beat every rival university team by a wide margin
+Said by: Philip Tetlock — Good Judgment Project / Superforecasters (HARD)
+Date made: 2011-01-01
+Comes due: 2011-01-01 to 2015-12-31
+Checked on: 2015-12-31
+Places: Worldwide, United States
+Topics: Elections/Politics, War/Security
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: The Good Judgment Project won the tournament so decisively that the organisers dropped the other teams two years early. Its forecasters beat the control group of analysts by about 60% in year one and about 78% in year two on accuracy scores. Method — training, teams, frequent updating, keeping score — beat secrets: Hit.
+Original source: https://www.psychologicalscience.org/news/minds-business/superforecasters-the-art-of-accurate-predictions.html
+
+Record ID: st-tetlock-gjp

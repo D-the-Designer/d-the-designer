@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-02",
+ "key": "2027-02",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ecl-2027a",
+   "claim": "Annular solar eclipse crosses Chile, Argentina and the Atlantic",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-02-06",
+   "path": "prediction/h-ecl-2027a.html"
+  }
+ ]
+}

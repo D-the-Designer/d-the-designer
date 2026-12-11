@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2039",
+ "key": "2039",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "x-demo-ageing",
+   "claim": "Ageing becomes the dominant political-economic pressure across the developed world + China in the 2030s: old-age dependency ratios climb every year of the decade, pension/health costs force fiscal restructuring",
+   "source": "Demographic Transition Models",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2039-12-31",
+   "path": "prediction/x-demo-ageing.html"
+  },
+  {
+   "id": "x-kondratiev-ai",
+   "claim": "AI is the sixth wave's lead carrier sector: AI-centred capital formation becomes the largest single driver of advanced-economy investment growth in the 2030s",
+   "source": "Kondratiev Long Waves",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2039-12-31",
+   "path": "prediction/x-kondratiev-ai.html"
+  },
+  {
+   "id": "s-kurzweil-nanobots",
+   "claim": "In the 2030s, medical nanobots travelling in the bloodstream connect the human neocortex to the cloud \u2014 people think with an added, synthetic layer of brain (The Singularity Is Near, 2005; restated 2024)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2039-12-31",
+   "path": "prediction/s-kurzweil-nanobots.html"
+  }
+ ]
+}

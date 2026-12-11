@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-thorp-fund
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-thorp-fund.html
+
+Claim: The method transfers to markets (1969-1988): Princeton/Newport Partners, run on statistical edges and careful bet sizing, compounds at roughly 19% a year before fees for nineteen years — 76 straight winning quarters, no losing quarter
+Said by: Edward O. Thorp (HARD)
+Date made: 1969-01-01
+Comes due: 1969-01-01 to 1988-12-31
+Checked on: 1988-12-31
+Places: United States
+Topics: Economy/Jobs
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: The run is as Thorp reports it in his memoir (the figures were never independently audited, and the record labels them that way); the fund ended after a federal raid on its offices, not a losing streak. Casino method, market proof: Hit, source-flagged.
+Original source: https://finabase.io/learn/articles/edward-thorp-quant-pioneer
+
+Record ID: st-thorp-fund

@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2061",
+ "key": "2061",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "f-cannabis-rev",
+   "claim": "Cannabis is legal in a majority of countries \u2014 REVISED by FutureTimeline from 2050 to 2061 after five more years of data",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Retconned",
+   "verdictPlain": "Retconned",
+   "windowEnd": "2061-12-31",
+   "path": "prediction/f-cannabis-rev.html"
+  }
+ ]
+}

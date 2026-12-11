@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2029-01",
+ "key": "2029-01",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "a-viz-ic2a",
+   "claim": "P-IC2 Build-out check: by Jan 2029, advanced compute is visibly MORE concentrated (state + a few firms) than in 2026. Basis: Uranus trine Pluto, five exact passes Jul 2026 - May 2028.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-01-31",
+   "path": "prediction/a-viz-ic2a.html"
+  },
+  {
+   "id": "p-craig-trump",
+   "claim": "Trump faces impeachment attempts but is not removed from office",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2029-01-20",
+   "path": "prediction/p-craig-trump.html"
+  }
+ ]
+}

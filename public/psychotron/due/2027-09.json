@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-09",
+ "key": "2027-09",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "p-salome-health",
+   "claim": "A new epidemiological threat emerges in SE Asia or sub-Saharan Africa in Q2-Q3 2027",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-30",
+   "path": "prediction/p-salome-health.html"
+  },
+  {
+   "id": "p-salome-water",
+   "claim": "AI-linked water rationing: severe water restrictions in southern Europe or the US Southwest in Q3 2027, driven by drought, ageing pipes and data-centre cooling demand",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-30",
+   "path": "prediction/p-salome-water.html"
+  },
+  {
+   "id": "a-viz27-1",
+   "claim": "VIZIER 2027 #1: US leadership/institutional fight peaks around the Aug 2027 eclipse season \u2014 a public confrontation over who governs, within 30 days of the 2 Aug 2027 total eclipse (9\u00b055' Leo). Basis: eclipse on the US Sibley chart's nodal axis region + Mars activation.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-01",
+   "path": "prediction/a-viz27-1.html"
+  }
+ ]
+}

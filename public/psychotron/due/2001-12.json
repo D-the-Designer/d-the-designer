@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2001-12",
+ "key": "2001-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "g-benter-model",
+   "claim": "The long game (1985-2001): a statistical model weighing 100+ factors per horse beats the Hong Kong betting public over the long run \u2014 turning a starting stake of about $150,000 into profits approaching a billion dollars",
+   "source": "Bill Benter (horse-racing model)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2001-12-31",
+   "path": "prediction/g-benter-model.html"
+  }
+ ]
+}

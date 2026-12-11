@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction g-theo-popular
+Permanent address: https://d-the-designer.com/psychotron/prediction/g-theo-popular.html
+
+Claim: The harder half of the same bet: Trump also wins the national popular vote in 2024 — a separate market where Théo held about $7 million of shares, against the near-universal expectation that Harris would win the popular vote even if she lost the election
+Said by: Théo — the Polymarket whale (HARD)
+Date made: 2024-10-01
+Comes due: 2024-11-05 to 2024-11-05
+Checked on: 2024-11-05
+Places: United States
+Topics: Elections/Politics
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: Trump won the popular vote — the first Republican to do so in 20 years. This was the leg most forecasters would have called wrong in advance, which is why it is logged separately from the Electoral College leg: Hit, at a low base rate.
+Original source: https://nypost.com/2024/11/13/business/polymarket-whale-earned-85m-on-donald-trump-win/
+
+Record ID: g-theo-popular

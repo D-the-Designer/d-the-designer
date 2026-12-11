@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-03",
+ "key": "2026-03",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "sw-panel-sc25",
+   "claim": "NOAA/NASA/ISES Solar Cycle Prediction Panel (2019): Solar Cycle 25 peaks at a smoothed sunspot number of ~115 in July 2025 (stated range 105-125, peak between Nov 2024 and Mar 2026)",
+   "source": "NOAA SWPC \u2014 Solar Cycle Prediction Panel",
+   "lane": "HARD",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-03-31",
+   "path": "prediction/sw-panel-sc25.html"
+  },
+  {
+   "id": "p-mayell-satellite",
+   "claim": "'A yellow sun is shining on a satellite \u2014 satellites in the news' (Seaholly, Jan 2026)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-03-31",
+   "path": "prediction/p-mayell-satellite.html"
+  },
+  {
+   "id": "h-ecl-2026l",
+   "claim": "Total lunar eclipse visible across the Americas, the Pacific and East Asia",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-03-03",
+   "path": "prediction/h-ecl-2026l.html"
+  }
+ ]
+}

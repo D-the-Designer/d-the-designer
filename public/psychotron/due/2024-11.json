@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2024-11",
+ "key": "2024-11",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "g-theo-trump",
+   "claim": "The 2024 US presidential election: Donald Trump wins the Electoral College \u2014 Th\u00e9o's bet, built from August 2024 across multiple Polymarket accounts, tens of millions of dollars, after his own commissioned 'who will your neighbour vote for?' polls said the standard polls were missing Trump voters",
+   "source": "Th\u00e9o \u2014 the Polymarket whale",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/g-theo-trump.html"
+  },
+  {
+   "id": "g-theo-popular",
+   "claim": "The harder half of the same bet: Trump also wins the national popular vote in 2024 \u2014 a separate market where Th\u00e9o held about $7 million of shares, against the near-universal expectation that Harris would win the popular vote even if she lost the election",
+   "source": "Th\u00e9o \u2014 the Polymarket whale",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/g-theo-popular.html"
+  },
+  {
+   "id": "g-markets-2024",
+   "claim": "The markets' 2024 call: on the morning before election day, Polymarket prices Trump at about a 59% chance of winning the presidency against Harris at about 41% \u2014 leaning Trump while poll-based averages called the race even",
+   "source": "Prediction Markets (Polymarket / Kalshi)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/g-markets-2024.html"
+  }
+ ]
+}

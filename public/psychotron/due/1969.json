@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1969",
+ "key": "1969",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-cayce-atlantis",
+   "claim": "Edgar Cayce reading (attributed via A.R.E.): Atlantis rises again near Bimini in 1968-69",
+   "source": "Baba Vanga (attributed)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "1969-12-31",
+   "path": "prediction/p-cayce-atlantis.html"
+  }
+ ]
+}

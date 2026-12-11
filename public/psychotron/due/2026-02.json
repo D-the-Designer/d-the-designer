@@ -1,0 +1,37 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-02",
+ "key": "2026-02",
+ "count": 3,
+ "predictions": [
+  {
+   "id": "f-winteroly",
+   "claim": "Italy hosts the Winter Olympics (Milano Cortina 2026)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-02-22",
+   "path": "prediction/f-winteroly.html"
+  },
+  {
+   "id": "h-ecl-2026a",
+   "claim": "Annular solar eclipse visible only from Antarctica and the southern oceans",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-02-17",
+   "path": "prediction/h-ecl-2026a.html"
+  },
+  {
+   "id": "a-viz-anchor-satnep",
+   "claim": "COMPUTED ANCHOR: Saturn conjunct Neptune at 0\u00b044' Aries, 20 February 2026 (golden-test fact for the verification pipeline)",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-02-20",
+   "path": "prediction/a-viz-anchor-satnep.html"
+  }
+ ]
+}

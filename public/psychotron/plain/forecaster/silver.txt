@@ -1,0 +1,13 @@
+PSYCHOTRON — Forecaster silver
+Permanent address: https://d-the-designer.com/psychotron/forecaster/silver.html
+
+Nate Silver — Silver Bulletin (Statisticians & Superforecasters, HARD)
+The statistician who made election forecasting a public sport: 49 of 50 states in 2008, all 50 in 2012, a lonely 28% for Trump in 2016 when rivals said near-zero, and the FLIPR model at Silver Bulletin since 2024. He also plays poker — the statistician and the gambler in one person, which is rather the point of this section.
+
+Record: 4 total, 3 came true, 0 did not happen, 1 partly right, 0 still to come, 0 too vague.
+
+Predictions:
+- [Came true] The 2008 presidential election, Silver's final model: Obama beats McCain, about 349 electoral votes to 189 — and the right winner in 49 of 50 states (due 2008-11-04) https://d-the-designer.com/psychotron/prediction/st-silver-2008.html
+- [Came true] The 2012 presidential election: Silver gives Obama about a 91% chance on election eve and the right winner in all 50 states plus DC — while much television coverage calls the race too close to call (due 2012-11-06) https://d-the-designer.com/psychotron/prediction/st-silver-2012.html
+- [Partly right] The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning — far higher than rival forecasts (some said 1-2%) — and treats a Trump win as a real possibility, not a rounding error (due 2016-11-08) https://d-the-designer.com/psychotron/prediction/st-silver-2016.html
+- [Came true] The 2026 midterms, Silver Bulletin's FLIPR model, final reading: Democrats are strong favourites for both chambers — about a 96% chance of the House and about an 82% chance of the Senate (due 2026-11-03) https://d-the-designer.com/psychotron/prediction/st-silver-2026.html

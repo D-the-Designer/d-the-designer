@@ -1,0 +1,127 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2030-12",
+ "key": "2030-12",
+ "count": 12,
+ "predictions": [
+  {
+   "id": "s-vinge-2030",
+   "claim": "Superhuman intelligence within thirty years (1993): 'I will be surprised if this event occurs before 2005 or after 2030' \u2014 machines (or machine-linked people) greater than human in intellect, by one of four roads: waking computers, waking networks, intimate human-computer links, or improved human brains",
+   "source": "Vernor Vinge",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/s-vinge-2030.html"
+  },
+  {
+   "id": "x-turchin-endtimes",
+   "claim": "End Times (2023): US disintegration pressure persists through the 2020s until inequality and elite overproduction are actually reduced \u2014 no return to stability on the old trajectory",
+   "source": "Peter Turchin / Cliodynamics",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/x-turchin-endtimes.html"
+  },
+  {
+   "id": "p-mayell-heartland",
+   "claim": "Permanent drought settles over the US Heartland: a cactus over the breadbasket, no water from the pipes (vision window 2025-2030)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-mayell-heartland.html"
+  },
+  {
+   "id": "p-mayell-rail",
+   "claim": "The rise of rail around the globe; oil-fuelled travel banned in many places (long-window vision from 2016 reading)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-mayell-rail.html"
+  },
+  {
+   "id": "f-citybans",
+   "claim": "Many cities are banning fossil fuel-powered vehicles from their centres (2025-2030 trend call)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/f-citybans.html"
+  },
+  {
+   "id": "f-kivalina",
+   "claim": "Kivalina, Alaska faces relocation as coastal erosion intensifies (2025-2030 window)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/f-kivalina.html"
+  },
+  {
+   "id": "x-turchin-psi2030",
+   "claim": "The US instability window does not close before 2030: at least one further instability spike (mass protest wave, political violence surge, or institutional rupture) in 2027-2030",
+   "source": "Peter Turchin / Cliodynamics",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/x-turchin-psi2030.html"
+  },
+  {
+   "id": "f-reef28",
+   "claim": "The Orbital Reef commercial space station is operational",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/f-reef28.html"
+  },
+  {
+   "id": "a-viz-ic1b",
+   "claim": "P-IC1 Wave 2: the insurance crisis generalises into employer cover and balance-sheet lines, Apr 2028 - Dec 2030. Basis: Saturn in Taurus square Pluto in Aquarius (Jun/Nov 2028, Mar 2029).",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/a-viz-ic1b.html"
+  },
+  {
+   "id": "h-ca-zev30",
+   "claim": "California ACC II milestone: 68% of new cars sold are zero-emission by 2030",
+   "source": "California (CARB / State)",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/h-ca-zev30.html"
+  },
+  {
+   "id": "s-diamandis-aidoc",
+   "claim": "AI diagnosis beats the average human doctor across many fields of medicine by about 2030 \u2014 good enough that regulators let AI diagnose on its own in at least one major field",
+   "source": "Peter Diamandis",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/s-diamandis-aidoc.html"
+  },
+  {
+   "id": "s-diamandis-healthspan",
+   "claim": "His own test: the $101 million XPRIZE Healthspan (launched 2023) crowns a winner by 2030 whose treatment measurably restores muscle, memory-thinking and immune function to what they were about 20 years earlier, in older adults",
+   "source": "Peter Diamandis",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/s-diamandis-healthspan.html"
+  }
+ ]
+}

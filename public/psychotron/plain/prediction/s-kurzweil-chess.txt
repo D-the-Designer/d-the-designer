@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction s-kurzweil-chess
+Permanent address: https://d-the-designer.com/psychotron/prediction/s-kurzweil-chess.html
+
+Claim: A computer beats the world chess champion by 1998 (The Age of Intelligent Machines, 1990)
+Said by: Ray Kurzweil (FUTURIST)
+Date made: 1990-01-01
+Comes due: 1997-01-01 to 1998-12-31
+Checked on: 1998-12-31
+Places: Worldwide
+Topics: Tech/AI
+Confidence as stated: dated prediction in print
+Result so far: Hit (Came true)
+What happened: IBM's Deep Blue beat Garry Kasparov in May 1997, inside the window. One of the early dated calls that built Kurzweil's reputation — specific, falsifiable, right: Hit.
+Original source: https://www.thevizrepublic.com/api/viz-html/458ae6b4-c772-40a2-95cb-72c8ca536319
+
+Record ID: s-kurzweil-chess

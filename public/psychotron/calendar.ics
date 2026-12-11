@@ -1,0 +1,1235 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PSYCHOTRON//Check dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:x-khaldun@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:21001231
+SUMMARY:Check: Asabiyyah cycle (Muqaddimah\, 1377): dynasties/regimes decay over ~3-4 generations (~120 years) as solidarity dissolves i
+DESCRIPTION:Ibn Khaldun — Asabiyyah Cycle (1377) — Too vague. https://d-the-designer.com/psychotron/prediction/x-khaldun.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-thorp-roulette@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19611231
+SUMMARY:Check: Roulette can be predicted (1961): a wearable computer built with Claude Shannon — the first of its kind — times the ball
+DESCRIPTION:Edward O. Thorp — Partly right. https://d-the-designer.com/psychotron/prediction/st-thorp-roulette.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-thorp-blackjack@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19621231
+SUMMARY:Check: Blackjack can be beaten (Beat the Dealer\, 1962): by counting the cards already dealt and betting more when the remaining
+DESCRIPTION:Edward O. Thorp — Came true. https://d-the-designer.com/psychotron/prediction/st-thorp-blackjack.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-cayce-atlantis@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19691231
+SUMMARY:Check: Edgar Cayce reading (attributed via A.R.E.): Atlantis rises again near Bimini in 1968-69
+DESCRIPTION:Baba Vanga (attributed) — Did not happen. https://d-the-designer.com/psychotron/prediction/p-cayce-atlantis.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-thorp-fund@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19881231
+SUMMARY:Check: The method transfers to markets (1969-1988): Princeton/Newport Partners\, run on statistical edges and careful bet sizing
+DESCRIPTION:Edward O. Thorp — Came true. https://d-the-designer.com/psychotron/prediction/st-thorp-fund.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-paperclothes@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20001231
+SUMMARY:Check: Throw-away clothing (Future Shock\, 1970): disposable paper garments\, worn once and discarded like tissues\, become normal
+DESCRIPTION:Alvin & Heidi Toffler — Did not happen. https://d-the-designer.com/psychotron/prediction/t-toffler-paperclothes.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-undersea@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Life moves into the sea (Future Shock\, 1970\, quoting Scripps' Dr F. N. Spiess): within fifty years people will occupy an
+DESCRIPTION:Alvin & Heidi Toffler — Did not happen. https://d-the-designer.com/psychotron/prediction/t-toffler-undersea.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-tetlock-experts@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20031231
+SUMMARY:Check: Expert Political Judgment (the 1984-2003 study\, published 2005): 284 experts making 28\,000 dated predictions about polit
+DESCRIPTION:Philip Tetlock — Good Judgment Project / Superforecasters — Came true. https://d-the-designer.com/psychotron/prediction/st-tetlock-experts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-benter-model@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20011231
+SUMMARY:Check: The long game (1985-2001): a statistical model weighing 100+ factors per horse beats the Hong Kong betting public over t
+DESCRIPTION:Bill Benter (horse-racing model) — Came true. https://d-the-designer.com/psychotron/prediction/g-benter-model.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-walters-bears@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19860126
+SUMMARY:Check: Super Bowl XX (26 January 1986): the Chicago Bears beat the New England Patriots — a reported multimillion-dollar Walter
+DESCRIPTION:Billy Walters (sports gambler) — Came true. https://d-the-designer.com/psychotron/prediction/g-walters-bears.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-overload@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20101231
+SUMMARY:Check: Information overload and 'future shock' (Future Shock\, 1970): too much change and too much information\, arriving too fas
+DESCRIPTION:Alvin & Heidi Toffler — Came true. https://d-the-designer.com/psychotron/prediction/t-toffler-overload.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-demass@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Demassification (The Third Wave\, 1980): mass media fragments into many small-audience channels\, and mass production give
+DESCRIPTION:Alvin & Heidi Toffler — Came true. https://d-the-designer.com/psychotron/prediction/t-toffler-demass.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-thorp-madoff@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20081231
+SUMMARY:Check: Madoff's returns cannot be real (1991): checking Bernard Madoff's reported options trades for a client\, Thorp concludes 
+DESCRIPTION:Edward O. Thorp — Came true. https://d-the-designer.com/psychotron/prediction/st-thorp-madoff.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-howe-gate@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: The Fourth Turning (1997): America will 'pass through a great gate in history' before 2025 — the Crisis resolves into a 
+DESCRIPTION:Strauss–Howe Generational Cycle — Partly right. https://d-the-designer.com/psychotron/prediction/x-howe-gate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-chess@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19981231
+SUMMARY:Check: A computer beats the world chess champion by 1998 (The Age of Intelligent Machines\, 1990)
+DESCRIPTION:Ray Kurzweil — Came true. https://d-the-designer.com/psychotron/prediction/s-kurzweil-chess.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-nostradamus-1999@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:19990731
+SUMMARY:Check: Nostradamus interpreters' reading: 'the King of Terror' descends in July 1999 (Century 10\, Quatrain 72) — mass-casualty 
+DESCRIPTION:Baba Vanga (attributed) — Did not happen. https://d-the-designer.com/psychotron/prediction/p-nostradamus-1999.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-prosumer@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: The 'prosumer' economy (The Third Wave\, 1980): the split between producer and consumer heals — people increasingly make\,
+DESCRIPTION:Alvin & Heidi Toffler — Came true. https://d-the-designer.com/psychotron/prediction/t-toffler-prosumer.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-benter-tripletrio@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20011106
+SUMMARY:Check: Happy Valley\, Hong Kong\, 6 November 2001: Benter's model picks the first three finishers (in any order) in each of three
+DESCRIPTION:Bill Benter (horse-racing model) — Came true. https://d-the-designer.com/psychotron/prediction/g-benter-tripletrio.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-howe-1997@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20101231
+SUMMARY:Check: The Fourth Turning (1997): 'Around the year 2005\, a sudden spark will catalyze a Crisis mood' — a new Fourth Turning (Cr
+DESCRIPTION:Strauss–Howe Generational Cycle — Partly right. https://d-the-designer.com/psychotron/prediction/x-howe-1997.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-vinge-2030@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: Superhuman intelligence within thirty years (1993): 'I will be surprised if this event occurs before 2005 or after 2030'
+DESCRIPTION:Vernor Vinge — Still to come. https://d-the-designer.com/psychotron/prediction/s-vinge-2030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-walters-usc@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20070101
+SUMMARY:Check: Rose Bowl\, 1 January 2007: USC defeats Michigan — Walters' reported $2.2 million winning bet
+DESCRIPTION:Billy Walters (sports gambler) — Came true. https://d-the-designer.com/psychotron/prediction/g-walters-usc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-silver-2008@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20081104
+SUMMARY:Check: The 2008 presidential election\, Silver's final model: Obama beats McCain\, about 349 electoral votes to 189 — and the rig
+DESCRIPTION:Nate Silver — Silver Bulletin — Came true. https://d-the-designer.com/psychotron/prediction/st-silver-2008.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-walters-saints@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20100207
+SUMMARY:Check: Super Bowl XLIV (7 Feb 2010): the New Orleans Saints beat the Indianapolis Colts — Walters' bet on the underdog Saints\, 
+DESCRIPTION:Billy Walters (sports gambler) — Came true. https://d-the-designer.com/psychotron/prediction/g-walters-saints.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-tetlock-gjp@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20151231
+SUMMARY:Check: The Good Judgment Project (IARPA tournament\, 2011-2015): trained volunteer forecasters — the top 2% dubbed superforecast
+DESCRIPTION:Philip Tetlock — Good Judgment Project / Superforecasters — Came true. https://d-the-designer.com/psychotron/prediction/st-tetlock-gjp.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-camping-1@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20110521
+SUMMARY:Check: The Rapture and end of the world occur on 21 May 2011
+DESCRIPTION:Harold Camping — Did not happen. https://d-the-designer.com/psychotron/prediction/p-camping-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-camping-2@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20111021
+SUMMARY:Check: Revised date: the world ends on 21 October 2011 (May was a 'spiritual' judgement)
+DESCRIPTION:Harold Camping — Did not happen. https://d-the-designer.com/psychotron/prediction/p-camping-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-silver-2012@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20121106
+SUMMARY:Check: The 2012 presidential election: Silver gives Obama about a 91% chance on election eve and the right winner in all 50 sta
+DESCRIPTION:Nate Silver — Silver Bulletin — Came true. https://d-the-designer.com/psychotron/prediction/st-silver-2012.html
+END:VEVENT
+BEGIN:VEVENT
+UID:t-toffler-cottage@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: The 'electronic cottage' (The Third Wave\, 1980): work returns to the home — a large share of knowledge workers do their 
+DESCRIPTION:Alvin & Heidi Toffler — Came true. https://d-the-designer.com/psychotron/prediction/t-toffler-cottage.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-silver-2016@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161108
+SUMMARY:Check: The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning — far higher tha
+DESCRIPTION:Nate Silver — Silver Bulletin — Partly right. https://d-the-designer.com/psychotron/prediction/st-silver-2016.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-turchin-2010@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: US and Western European political instability rises sharply to a peak around 2020 (forecast published in Nature\, Feb 201
+DESCRIPTION:Peter Turchin / Cliodynamics — Came true. https://d-the-designer.com/psychotron/prediction/x-turchin-2010.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-lifeexp@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Life expectancy reaches about 100 years by 2019 (The Age of Spiritual Machines\, 1999)
+DESCRIPTION:Ray Kurzweil — Did not happen. https://d-the-designer.com/psychotron/prediction/s-kurzweil-lifeexp.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-kondratiev@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20401231
+SUMMARY:Check: Long-wave periodisation: the ICT-centred fifth wave's downswing gives way to a sixth-wave upswing (health\, biotech\, clea
+DESCRIPTION:Kondratiev Long Waves — Partly right. https://d-the-designer.com/psychotron/prediction/x-kondratiev.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-braincompute@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A $1\,000 personal computer matches the raw computing power of a human brain by about 2020 (The Age of Spiritual Machines
+DESCRIPTION:Ray Kurzweil — Partly right. https://d-the-designer.com/psychotron/prediction/s-kurzweil-braincompute.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-dalio-bigcycle@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: The US-led world order is in late Big-Cycle decline while China rises as challenger: debt debasement pressure\, internal 
+DESCRIPTION:Ray Dalio — Big Cycle — Still to come. https://d-the-designer.com/psychotron/prediction/x-dalio-bigcycle.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-dalio-debt@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Late long-debt-cycle resolution in democracies leans inflationary: money creation\, not austerity\, does the deleveraging 
+DESCRIPTION:Ray Dalio — Big Cycle — Still to come. https://d-the-designer.com/psychotron/prediction/x-dalio-debt.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-dalio-dollar@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: The dollar's share of global reserves continues its long decline through the 2020s-2030s as the late-cycle reserve curre
+DESCRIPTION:Ray Dalio — Big Cycle — Still to come. https://d-the-designer.com/psychotron/prediction/x-dalio-dollar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-un-india@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20231231
+SUMMARY:Check: India surpasses China as the world's most populous country
+DESCRIPTION:UN Population Division — Came true. https://d-the-designer.com/psychotron/prediction/h-un-india.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-turchin-endtimes@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: End Times (2023): US disintegration pressure persists through the 2020s until inequality and elite overproduction are ac
+DESCRIPTION:Peter Turchin / Cliodynamics — Still to come. https://d-the-designer.com/psychotron/prediction/x-turchin-endtimes.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sw-panel-sc25@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260331
+SUMMARY:Check: NOAA/NASA/ISES Solar Cycle Prediction Panel (2019): Solar Cycle 25 peaks at a smoothed sunspot number of ~115 in July 20
+DESCRIPTION:NOAA SWPC — Solar Cycle Prediction Panel — Did not happen. https://d-the-designer.com/psychotron/prediction/sw-panel-sc25.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-theo-trump@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: The 2024 US presidential election: Donald Trump wins the Electoral College — Théo's bet\, built from August 2024 across m
+DESCRIPTION:Théo — the Polymarket whale — Came true. https://d-the-designer.com/psychotron/prediction/g-theo-trump.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-theo-popular@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: The harder half of the same bet: Trump also wins the national popular vote in 2024 — a separate market where Théo held a
+DESCRIPTION:Théo — the Polymarket whale — Came true. https://d-the-designer.com/psychotron/prediction/g-theo-popular.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-markets-2024@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: The markets' 2024 call: on the morning before election day\, Polymarket prices Trump at about a 59% chance of winning the
+DESCRIPTION:Prediction Markets (Polymarket / Kalshi) — Came true. https://d-the-designer.com/psychotron/prediction/g-markets-2024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-gta-past@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Grand Theft Auto VI is launched in 2025
+DESCRIPTION:FutureTimeline — Did not happen. https://d-the-designer.com/psychotron/prediction/f-gta-past.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-heartland@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: Permanent drought settles over the US Heartland: a cactus over the breadbasket\, no water from the pipes (vision window 2
+DESCRIPTION:Jeanne Mayell + Read the Future group — Still to come. https://d-the-designer.com/psychotron/prediction/p-mayell-heartland.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-rail@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: The rise of rail around the globe\; oil-fuelled travel banned in many places (long-window vision from 2016 reading)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-rail.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-vanga-2025@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Attributed to Baba Vanga: a devastating war begins in Europe in 2025\, starting the fall of humanity
+DESCRIPTION:Baba Vanga (attributed) — Did not happen. https://d-the-designer.com/psychotron/prediction/p-vanga-2025.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-avg-gregory@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Pam Gregory (Average member): 2025-2027 is a 'chrysalis' breakdown phase — old systems visibly failing before a 2026-203
+DESCRIPTION:Astrology Average (10-source pilot) — Partly right. https://d-the-designer.com/psychotron/prediction/a-avg-gregory.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-howe-climax@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20321231
+SUMMARY:Check: The current Fourth Turning (from 2008) reaches its climax and resolution: old order destroyed and rebuilt\, culminating b
+DESCRIPTION:Strauss–Howe Generational Cycle — Still to come. https://d-the-designer.com/psychotron/prediction/x-howe-climax.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-tv-internet@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: All television is becoming internet-based: streaming fully displaces broadcast/cable as the default delivery (2025-2035 
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-tv-internet.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-citybans@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: Many cities are banning fossil fuel-powered vehicles from their centres (2025-2030 trend call)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-citybans.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-kivalina@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: Kivalina\, Alaska faces relocation as coastal erosion intensifies (2025-2030 window)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-kivalina.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-unemploy@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Technological unemployment rises rapidly as AI/automation displaces whole job categories (2025-2050 trend call)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-unemploy.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-snap@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: It becomes apparent the government withheld emergency SNAP funds because resources were directed elsewhere (group readin
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-snap.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-cold@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: A big cold snap hits the northeast USA in November 2025 (reader Baba)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-cold.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-whiteout@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: White-out conditions in Montana and the upper Midwest\, November 2025 (reader Teri)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-whiteout.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-market@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Stock market is up for the end of the year 2025 (reader Andy)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-market.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-twoecon@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: There are two economies in the US: one for the wealthy\, soaring\, and one for everyone else (Mayell\, for Nov/Dec 2025)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-twoecon.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-earlywinter@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: An early winter in the northern hemisphere\, November 2025 (reader Seaholly)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-earlywinter.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-ice@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: 'I see ice and frozen leaves — winter is coming early in parts of the northern hemisphere' (Seaholly\, for November 2025)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-ice.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-tariffs@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: An unexpected effect of the tariffs in place shows up in November 2025 (reader Baba)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-tariffs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-notebook@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: The economy is uncertain\; people are not buying things (Mayell\, for Nov/Dec 2025)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-notebook.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-genesis@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251130
+SUMMARY:Check: Financial issues for a prominent corporation — bankruptcy and/or closure (reader GradualGoddess\, predicted Jan 2025 for 
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-genesis.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-spending@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Consumer spending is up into the end of 2025 (reader Andrew Posey) — filed by the archive alongside 'people are not buyi
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-spending.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-japan@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Japan has an earthquake and tsunami (reader Seaholly\, predicted Aug 2025 for December 2025)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-japan.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-meager@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Christmas and the holidays are meagre in 2025\; non-spending becomes a resistance practice (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-meager.html
+END:VEVENT
+BEGIN:VEVENT
+UID:stk-consensus-2025@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: The December 2024 ritual: strategists' median S&P 500 target for year-end 2025 was ~6\,500 (most big firms clustered at 6
+DESCRIPTION:Wall Street Strategists — S&P 500 Year-End Targets — Did not happen. https://d-the-designer.com/psychotron/prediction/stk-consensus-2025.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ca-zev26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: California Advanced Clean Cars II milestone: 35% of new cars sold in California are zero-emission (2026 model year)
+DESCRIPTION:California (CARB / State) — Still to come. https://d-the-designer.com/psychotron/prediction/h-ca-zev26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-gtavi@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Grand Theft Auto VI is launched
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/h-gtavi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-trillionaire@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: The world's first trillionaire emerges (Elon Musk\, on paper wealth)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-trillionaire.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-women@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: By 2026\, at the latest 2028\, a new power rises in the people with two women on top (US leadership)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Still to come. https://d-the-designer.com/psychotron/prediction/p-mayell-women.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-tittel-cyber@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: A major cyberattack disrupts US infrastructure in 2026\, with outages blamed on a foreign actor
+DESCRIPTION:Joseph Tittel (Spiritman JT) — Partly right. https://d-the-designer.com/psychotron/prediction/p-tittel-cyber.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-mercury@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Mercury retrograde periods in 2026 bring the usual Tip-Off cautions on contracts and travel (astro claim\, mechanically c
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-mercury.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-vanga-contact@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Attributed to Baba Vanga: alien contact / a 'new light in the sky' during a major sporting event\, 2026
+DESCRIPTION:Baba Vanga (attributed) — Still to come. https://d-the-designer.com/psychotron/prediction/p-vanga-contact.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic1a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: P-IC1 Wave 1: an insurance-withdrawal wave — 2+ wave events (top-10 carrier exits a state/line\, or a state last-resort p
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic1a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic2a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20290131
+SUMMARY:Check: P-IC2 Build-out check: by Jan 2029\, advanced compute is visibly MORE concentrated (state + a few firms) than in 2026. Ba
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic2a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-avg-panel26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Astrology Podcast year-ahead panel consensus for 2026: the Saturn-Neptune conjunction in Aries (Feb 2026) marks dissolut
+DESCRIPTION:Astrology Average (10-source pilot) — Partly right. https://d-the-designer.com/psychotron/prediction/a-avg-panel26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-sagrada@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Construction of the Sagrada Família in Barcelona is complete
+DESCRIPTION:FutureTimeline — Partly right. https://d-the-designer.com/psychotron/prediction/f-sagrada.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-orion@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: First crewed flight of NASA's Orion spacecraft (Artemis II lunar flyby)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-orion.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-qubits@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: A quantum computer with 10\,000+ physical qubits is demonstrated
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-qubits.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-50tb@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: 50TB hard drives reach the consumer/prosumer market
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-50tb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-h2steel@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Hydrogen-based steelmaking reaches industrial scale
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-h2steel.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-robothands@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Robotic hands reach near-human dexterity in commercial systems
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-robothands.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome26-arctic@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: A possible direct conflict between NATO and Russia in the Arctic in 2026
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome26-arctic.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome26-solar@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Severe solar storms cause communications failures in 2026
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Partly right. https://d-the-designer.com/psychotron/prediction/p-salome26-solar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-artemis2@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Artemis II: first crewed Orion flight loops the Moon and returns (no landing)
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-artemis2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-imf-us2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: IMF World Economic Outlook (October 2026): US real GDP growth of 2.3% in 2026
+DESCRIPTION:IMF — World Economic Outlook — Still to come. https://d-the-designer.com/psychotron/prediction/eco-imf-us2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-satellite@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260331
+SUMMARY:Check: 'A yellow sun is shining on a satellite — satellites in the news' (Seaholly\, Jan 2026)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-satellite.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-winteroly@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260222
+SUMMARY:Check: Italy hosts the Winter Olympics (Milano Cortina 2026)
+DESCRIPTION:FutureTimeline — Came true. https://d-the-designer.com/psychotron/prediction/f-winteroly.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2026a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260217
+SUMMARY:Check: Annular solar eclipse visible only from Antarctica and the southern oceans
+DESCRIPTION:NASA — Came true. https://d-the-designer.com/psychotron/prediction/h-ecl-2026a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-anchor-satnep@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260220
+SUMMARY:Check: COMPUTED ANCHOR: Saturn conjunct Neptune at 0°44' Aries\, 20 February 2026 (golden-test fact for the verification pipelin
+DESCRIPTION:VIZIER — House Mundane Astrologer — Came true. https://d-the-designer.com/psychotron/prediction/a-viz-anchor-satnep.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2026l@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260303
+SUMMARY:Check: Total lunar eclipse visible across the Americas\, the Pacific and East Asia
+DESCRIPTION:NASA — Came true. https://d-the-designer.com/psychotron/prediction/h-ecl-2026l.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-anchor-uranus@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260426
+SUMMARY:Check: COMPUTED ANCHOR: Uranus final ingress into Gemini\, 26 April 2026
+DESCRIPTION:VIZIER — House Mundane Astrologer — Came true. https://d-the-designer.com/psychotron/prediction/a-viz-anchor-uranus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome26-iran@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260731
+SUMMARY:Check: Rising tension between Iran and Israel around mid-2026 (from his December 2025 list of ten for 2026)
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Partly right. https://d-the-designer.com/psychotron/prediction/p-salome26-iran.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wx-csu-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Check: CSU April 2026 Atlantic hurricane forecast: 13 named storms\, 6 hurricanes\, 2 major hurricanes — a somewhat below-average
+DESCRIPTION:Colorado State University — Hurricane Forecast (Klotzbach) — Still to come. https://d-the-designer.com/psychotron/prediction/wx-csu-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:act-ssa-deficit@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: 2026 Trustees: the 75-year actuarial deficit of the combined funds widens to 4.42% of taxable payroll (from 3.82% in the
+DESCRIPTION:SSA — Office of the Chief Actuary / Board of Trustees — Came true. https://d-the-designer.com/psychotron/prediction/act-ssa-deficit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-wcup-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260719
+SUMMARY:Check: FIFA World Cup hosted jointly by Canada\, Mexico and the United States
+DESCRIPTION:US Federal Government — Came true. https://d-the-designer.com/psychotron/prediction/h-wcup-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-wcup-hit@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260719
+SUMMARY:Check: The FIFA World Cup is hosted jointly in Canada\, Mexico and the United States in 2026
+DESCRIPTION:FutureTimeline — Came true. https://d-the-designer.com/psychotron/prediction/f-wcup-hit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-us-250@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260704
+SUMMARY:Check: United States Semiquincentennial: 250th anniversary of independence\, 4 July 2026
+DESCRIPTION:US Federal Government — Came true. https://d-the-designer.com/psychotron/prediction/h-us-250.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-anchor-uxn@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260715
+SUMMARY:Check: COMPUTED ANCHOR: Uranus sextile Neptune\, exact 15 July 2026 (one of the golden-test aspects in the verification suite)
+DESCRIPTION:VIZIER — House Mundane Astrologer — Came true. https://d-the-designer.com/psychotron/prediction/a-viz-anchor-uxn.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260812
+SUMMARY:Check: Total solar eclipse crosses Greenland\, Iceland and Spain
+DESCRIPTION:NASA — Came true. https://d-the-designer.com/psychotron/prediction/h-ecl-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2026p@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260828
+SUMMARY:Check: Partial lunar eclipse visible from the Americas\, Europe and Africa
+DESCRIPTION:NASA — Came true. https://d-the-designer.com/psychotron/prediction/h-ecl-2026p.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-bepi-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: BepiColombo (ESA/JAXA\, launched 2018) enters orbit around Mercury
+DESCRIPTION:ESA — Still to come. https://d-the-designer.com/psychotron/prediction/h-bepi-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pol-sabato-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Check: Crystal Ball FINAL 2026 ratings: Democrats favored to capture BOTH chambers — House 239 at least Leans Democratic vs 196
+DESCRIPTION:Sabato's Crystal Ball (UVA Center for Politics) — Came true. https://d-the-designer.com/psychotron/prediction/pol-sabato-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pol-cook-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Check: Cook's final 2026 Senate map: Democrats need a net +4 for the majority\, and all six Toss-Up races are Republican-held — 
+DESCRIPTION:Cook Political Report — Partly right. https://d-the-designer.com/psychotron/prediction/pol-cook-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:g-markets-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Check: The markets' 2026 midterm call: before polls closed on 3 November 2026\, Kalshi and Polymarket give Democrats about a 93-
+DESCRIPTION:Prediction Markets (Polymarket / Kalshi) — Came true. https://d-the-designer.com/psychotron/prediction/g-markets-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-silver-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Check: The 2026 midterms\, Silver Bulletin's FLIPR model\, final reading: Democrats are strong favourites for both chambers — abo
+DESCRIPTION:Nate Silver — Silver Bulletin — Came true. https://d-the-designer.com/psychotron/prediction/st-silver-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-peru-venus@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261113
+SUMMARY:Check: Tip-Off astro claim check: Venus stations direct on 13 November 2026 (station dates published in Peru's forecast materia
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/a-peru-venus.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-h6@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: H6 (horary\, shape not schedule): the two-tier shape — enclave/state mainframes above\, backup infrastructure and rationin
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-h6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wx-ofa-2627@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Check: Old Farmer's Almanac\, winter 2026-27: a mostly MILD US winter — but colder and snowier than normal from central New Engl
+DESCRIPTION:The Old Farmer's Almanac — Still to come. https://d-the-designer.com/psychotron/prediction/wx-ofa-2627.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-threads-mrpool-starlink@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Check: On 9 and 10 December 2026\, every phone on the planet will be hit with a loud\, unmistakable\, ear-piercing alert signal\, t
+DESCRIPTION:Mr. Pool (@looP_rM_3117211) — Did not happen. https://d-the-designer.com/psychotron/prediction/p-threads-mrpool-starlink.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wx-farmers-2627@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270320
+SUMMARY:Check: Farmers' Almanac\, winter 2026-27 ('Snow\, Sleet\, and Surprises'): an active\, wet southern storm track — heavier than norm
+DESCRIPTION:Farmers' Almanac — Still to come. https://d-the-designer.com/psychotron/prediction/wx-farmers-2627.html
+END:VEVENT
+BEGIN:VEVENT
+UID:stk-consensus-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: The December 2025 ritual: Wall Street strategists' average S&P 500 target for year-end 2026 is 7\,555 (median 7\,500\; rang
+DESCRIPTION:Wall Street Strategists — S&P 500 Year-End Targets — Still to come. https://d-the-designer.com/psychotron/prediction/stk-consensus-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:stk-oppenheimer-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Oppenheimer (Stoltzfus) sets the Street-high S&P 500 target for year-end 2026: 8\,100
+DESCRIPTION:Oppenheimer — John Stoltzfus (Street-high caller) — Still to come. https://d-the-designer.com/psychotron/prediction/stk-oppenheimer-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-fed-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: Fed SEP (September 2026): the median participant puts the federal funds rate at 4.1% at end-2026 — one more hike after S
+DESCRIPTION:Federal Reserve — SEP / Dot Plot — Still to come. https://d-the-designer.com/psychotron/prediction/eco-fed-2026.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-eu-battery27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: EU mandates user-replaceable batteries in portable devices
+DESCRIPTION:European Union — Still to come. https://d-the-designer.com/psychotron/prediction/h-eu-battery27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-mmx-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: JAXA MMX probe arrives at Mars and lands on Phobos to collect regolith samples
+DESCRIPTION:JAXA — Still to come. https://d-the-designer.com/psychotron/prediction/h-mmx-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-roman-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Nancy Grace Roman Space Telescope launched and fully operational
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-roman-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ska-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Square Kilometre Array begins science operations
+DESCRIPTION:US Federal Government — Still to come. https://d-the-designer.com/psychotron/prediction/h-ska-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-eu-russia27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: The EU ends all energy imports from Russia
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-eu-russia27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-flights27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Direct commercial flights from Sydney to London and New York begin
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-flights27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-barcodes27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: 2D barcodes (QR-style) are ubiquitous in retail\, displacing the 1D barcode at point of sale
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-barcodes27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-bougainville27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Bougainville becomes an independent country
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-bougainville27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-craig-eu@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: The EU enters a collapse-level crisis\; Le Pen (France) and AfD (Germany) surge as the bloc fractures (Europe set for 202
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-craig-eu.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-craig-taiwan@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: Taiwan crisis explodes into open confrontation
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-craig-taiwan.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-craig-trump@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20290120
+SUMMARY:Check: Trump faces impeachment attempts but is not removed from office
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-craig-trump.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-craig-uk@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: A change of UK prime minister before the end of 2027\, driven by economic turmoil
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-craig-uk.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-tittel-quake@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: A major earthquake (M7+) strikes the US West Coast in 2027
+DESCRIPTION:Joseph Tittel (Spiritman JT) — Still to come. https://d-the-designer.com/psychotron/prediction/p-tittel-quake.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-tittel-leader@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: A sitting world leader dies or is removed unexpectedly in 2027\, changing a major country's direction
+DESCRIPTION:Joseph Tittel (Spiritman JT) — Still to come. https://d-the-designer.com/psychotron/prediction/p-tittel-leader.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-blackout@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Hacker-induced blackouts plunge entire cities into darkness\, outages up to 72 hours\, in 2027
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-blackout.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-ai@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Check: By Q1 2027 a sovereign wealth fund (Middle East or SE Asia) acquires control of scientific-AI or biotech companies\; AI p
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-ai.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-nino@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: El Niño triggers extreme weather in 2027 — droughts\, heatwaves\, torrential rain — causing crop losses and food-supply pr
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-nino.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-11@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: 2027 is an '11 Master Year' — a heightened\, high-voltage collective year by numerology (Tip-Off Year Ahead framing)
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz27-3@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: VIZIER 2027 #3: Markets — an expansion leg\, not a crash\, is the dominant 2027 story\; a Jupiter-led rally phase outweighs
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz27-3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz27-4@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: VIZIER 2027 #4: California — fire-season losses keep property insurance in open political conflict through 2027\; at leas
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz27-4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-turchin-psi2030@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: The US instability window does not close before 2030: at least one further instability spike (mass protest wave\, politic
+DESCRIPTION:Peter Turchin / Cliodynamics — Still to come. https://d-the-designer.com/psychotron/prediction/x-turchin-psi2030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-plato@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20311231
+SUMMARY:Check: ESA's PLATO exoplanet observatory is launched and operational
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-plato.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-eu-russia-ft@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20291231
+SUMMARY:Check: EU REPowerEU target: full independence from Russian fossil fuels well before 2030 — the policy the futurist lane also da
+DESCRIPTION:European Union — Still to come. https://d-the-designer.com/psychotron/prediction/h-eu-russia-ft.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-imf-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: IMF WEO (October 2026): global growth slows to 3.1% in 2026\, then rebounds to 3.4% in 2027\, with US growth at 2.3% in bo
+DESCRIPTION:IMF — World Economic Outlook — Still to come. https://d-the-designer.com/psychotron/prediction/eco-imf-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2027a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270206
+SUMMARY:Check: Annular solar eclipse crosses Chile\, Argentina and the Atlantic
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2027l@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270718
+SUMMARY:Check: Penumbral lunar eclipses of February and July 2027 (a quiet pair — logged because the catalogue is the catalogue)
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027l.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-health@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270930
+SUMMARY:Check: A new epidemiological threat emerges in SE Asia or sub-Saharan Africa in Q2-Q3 2027
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-health.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-water@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270930
+SUMMARY:Check: AI-linked water rationing: severe water restrictions in southern Europe or the US Southwest in Q3 2027\, driven by drough
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-water.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-lithium@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: A large Direct Lithium Extraction facility reaches full capacity in H2 2027\, threatening traditional lithium-triangle (C
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-lithium.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-salome-qday@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: 'Q-Day': a quantum breakthrough forces a US/Europe rush to post-quantum encryption from Q3 2027 — 'no state secret\, no b
+DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-qday.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz27-2@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: VIZIER 2027 #2: Pacific Rim seismic or volcanic event of regional significance in H2 2027\, inside an eclipse-activation 
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz27-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-avg-miller@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Astrology Zone (Average member) 2027 outlook: Jupiter's Leo transit makes late 2027 a career-expansion window for fire s
+DESCRIPTION:Astrology Average (10-source pilot) — Still to come. https://d-the-designer.com/psychotron/prediction/a-avg-miller.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz27-1@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270901
+SUMMARY:Check: VIZIER 2027 #1: US leadership/institutional fight peaks around the Aug 2027 eclipse season — a public confrontation over
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz27-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2027b@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270802
+SUMMARY:Check: Total solar eclipse — longest land totality of the century (6m 23s) — crosses Spain\, Morocco\, Egypt\, Saudi Arabia\, Yemen
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-an10-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270807
+SUMMARY:Check: Asteroid 1999 AN10 makes a close approach to Earth
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-an10-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-elvis27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: The sealed autopsy report for Elvis Presley is made public (50 years after his death)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-elvis27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2027p@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270817
+SUMMARY:Check: Penumbral lunar eclipse visible from the Pacific and the Americas\, August 2027
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027p.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-fed-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Check: Fed SEP (September 2026): the median dot holds at 4.1% through end-2027 — zero cuts in 2027 (June's SEP had projected 3.
+DESCRIPTION:Federal Reserve — SEP / Dot Plot — Still to come. https://d-the-designer.com/psychotron/prediction/eco-fed-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-artemis4-2028@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: Artemis IV returns astronauts to the lunar surface
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-artemis4-2028.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-china28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: China's economy surpasses that of the United States in nominal GDP
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-china28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-delhi28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: Delhi becomes the most populous city in the world
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-delhi28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-reef28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: The Orbital Reef commercial space station is operational
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-reef28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-mrna28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20331231
+SUMMARY:Check: mRNA-based vaccines for cancer and heart disease reach clinical use
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-mrna28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-nm28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: 1.4 nm semiconductor nodes begin mass production
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-nm28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-extinct28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: Resurrection of several extinct species has been achieved (de-extinction births)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-extinct28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-craig-war28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: An unexpected war begins in 2028 that forecasters are not watching
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-craig-war28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-demo-fertility@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Sub-replacement fertility becomes the majority condition of world population by the early 2030s (most humans live in bel
+DESCRIPTION:Demographic Transition Models — Still to come. https://d-the-designer.com/psychotron/prediction/x-demo-fertility.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-comet28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: ESA Comet Interceptor is launched toward a pristine comet
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-comet28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-neo28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: NASA NEO Surveyor launches to hunt potentially hazardous asteroids
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-neo28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-psdisc28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: Sony ends physical PlayStation game discs
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-psdisc28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-type26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: The Royal Navy's Type 26 Global Combat Ship enters service
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-type26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-accelerator28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: China builds the world's largest particle accelerator (CEPC construction under way)
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-accelerator28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-papers28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Check: British newspapers are going out of circulation — print editions effectively end as a mass medium
+DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-papers28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2028a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280126
+SUMMARY:Check: Annular solar eclipse crosses Ecuador\, Peru\, Brazil\, then Portugal and Spain
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2028a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic1b@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: P-IC1 Wave 2: the insurance crisis generalises into employer cover and balance-sheet lines\, Apr 2028 - Dec 2030. Basis: 
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic1b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-la-2028@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280730
+SUMMARY:Check: Los Angeles hosts the Summer Olympic Games
+DESCRIPTION:US Federal Government — Still to come. https://d-the-designer.com/psychotron/prediction/h-la-2028.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2028@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280722
+SUMMARY:Check: Total solar eclipse crosses Australia and New Zealand\, totality over Sydney
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2028.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sw-swpc-sc26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20321231
+SUMMARY:Check: SWPC solar-cycle progression: Solar Cycle 26 begins sometime between January 2029 and December 2032 (the Cycle 25 minimu
+DESCRIPTION:NOAA SWPC — Solar Cycle Prediction Panel — Still to come. https://d-the-designer.com/psychotron/prediction/sw-swpc-sc26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-agi2029@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20291231
+SUMMARY:Check: Artificial intelligence passes a proper Turing test and reaches human-level ability across the board by 2029 (first set 
+DESCRIPTION:Ray Kurzweil — Still to come. https://d-the-designer.com/psychotron/prediction/s-kurzweil-agi2029.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-lev@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Longevity escape velocity in the early 2030s (sharpened to about 2032 in recent statements): medicine starts adding more
+DESCRIPTION:Ray Kurzweil — Still to come. https://d-the-designer.com/psychotron/prediction/s-kurzweil-lev.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ca-zev30@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: California ACC II milestone: 68% of new cars sold are zero-emission by 2030
+DESCRIPTION:California (CARB / State) — Still to come. https://d-the-designer.com/psychotron/prediction/h-ca-zev30.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ipcc-15@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Global warming reaches 1.5°C above pre-industrial (multi-year average) in the early 2030s under current-policy scenarios
+DESCRIPTION:IPCC — Still to come. https://d-the-designer.com/psychotron/prediction/h-ipcc-15.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-demo-ageing@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20391231
+SUMMARY:Check: Ageing becomes the dominant political-economic pressure across the developed world + China in the 2030s: old-age depende
+DESCRIPTION:Demographic Transition Models — Still to come. https://d-the-designer.com/psychotron/prediction/x-demo-ageing.html
+END:VEVENT
+BEGIN:VEVENT
+UID:x-kondratiev-ai@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20391231
+SUMMARY:Check: AI is the sixth wave's lead carrier sector: AI-centred capital formation becomes the largest single driver of advanced-e
+DESCRIPTION:Kondratiev Long Waves — Still to come. https://d-the-designer.com/psychotron/prediction/x-kondratiev-ai.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ipcc-arctic@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20500930
+SUMMARY:Check: The Arctic Ocean is practically ice-free in September at least once before 2050 under all assessed scenarios (IPCC AR6)
+DESCRIPTION:IPCC — Still to come. https://d-the-designer.com/psychotron/prediction/h-ipcc-arctic.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-nanobots@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20391231
+SUMMARY:Check: In the 2030s\, medical nanobots travelling in the bloodstream connect the human neocortex to the cloud — people think wit
+DESCRIPTION:Ray Kurzweil — Still to come. https://d-the-designer.com/psychotron/prediction/s-kurzweil-nanobots.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-diamandis-aidoc@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: AI diagnosis beats the average human doctor across many fields of medicine by about 2030 — good enough that regulators l
+DESCRIPTION:Peter Diamandis — Still to come. https://d-the-designer.com/psychotron/prediction/s-diamandis-aidoc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-diamandis-lev@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: Longevity escape velocity within the next decade (stated 2025): 'survive the next 10 years' — for every year you stay al
+DESCRIPTION:Peter Diamandis — Still to come. https://d-the-designer.com/psychotron/prediction/s-diamandis-lev.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-diamandis-healthspan@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: His own test: the $101 million XPRIZE Healthspan (launched 2023) crowns a winner by 2030 whose treatment measurably rest
+DESCRIPTION:Peter Diamandis — Still to come. https://d-the-designer.com/psychotron/prediction/s-diamandis-healthspan.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-europa-2030@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20300630
+SUMMARY:Check: Europa Clipper (launched Oct 2024) arrives at Jupiter and begins Europa flybys
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-europa-2030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic2b@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20321231
+SUMMARY:Check: P-IC2 Event: a compute-consolidation event — consumer computing tier gutted to a metered institutional terminal model — 
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic2b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2030@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301125
+SUMMARY:Check: Total solar eclipse crosses Botswana\, South Africa and Australia
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-iss-2031@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20310131
+SUMMARY:Check: ISS is deorbited into the South Pacific (Point Nemo) — planned end of station\, January 2031
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-iss-2031.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-juice-2031@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20310930
+SUMMARY:Check: ESA JUICE spacecraft (launched Apr 2023) arrives at Jupiter to study Ganymede\, Callisto\, Europa
+DESCRIPTION:ESA — Still to come. https://d-the-designer.com/psychotron/prediction/h-juice-2031.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-cbo-ss@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: US Social Security OASI trust fund reaches depletion — automatic benefit cut of roughly a fifth — in the early 2030s abs
+DESCRIPTION:CBO — Still to come. https://d-the-designer.com/psychotron/prediction/h-cbo-ss.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic1c@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20340827
+SUMMARY:Check: P-IC1 Wave 3: home insurance becomes the headline political crisis\, with the mortgage knock-on (no cover\, no loan)\, Jul 
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic1c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic3a@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20340827
+SUMMARY:Check: P-IC3 First moves: managed retreat formalises — enacted+funded buyout/no-rebuild programmes at scale\, Jul 2032 - Aug 203
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic3a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:act-ssa-oasi@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20321231
+SUMMARY:Check: 2026 Trustees: the OASI (retirement) fund alone depletes in Q4 2032 — one quarter EARLIER than the 2025 report projected
+DESCRIPTION:SSA — Office of the Chief Actuary / Board of Trustees — Still to come. https://d-the-designer.com/psychotron/prediction/act-ssa-oasi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-cbo-medicare@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20381231
+SUMMARY:Check: Medicare Hospital Insurance trust fund reaches depletion in the mid-2030s absent legislation (Trustees/CBO long-term out
+DESCRIPTION:CBO — Still to come. https://d-the-designer.com/psychotron/prediction/h-cbo-medicare.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-cbo-debt@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20361231
+SUMMARY:Check: US federal debt held by the public reaches 100% of GDP around 2035 on current law (CBO long-term outlook trajectory)
+DESCRIPTION:CBO — Still to come. https://d-the-designer.com/psychotron/prediction/h-cbo-debt.html
+END:VEVENT
+BEGIN:VEVENT
+UID:act-ssa-oasdi@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20340930
+SUMMARY:Check: 2026 Trustees Report: the combined OASDI trust funds pay 100% of scheduled benefits until Q3 2034\; at depletion\, continu
+DESCRIPTION:SSA — Office of the Chief Actuary / Board of Trustees — Still to come. https://d-the-designer.com/psychotron/prediction/act-ssa-oasdi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ca-zev35@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: California bans sale of new gasoline-only cars: 100% zero-emission new-car sales from 2035
+DESCRIPTION:California (CARB / State) — Still to come. https://d-the-designer.com/psychotron/prediction/h-ca-zev35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-eu-car35@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20351231
+SUMMARY:Check: EU ban on sale of new CO2-emitting cars takes effect in 2035 (e-fuels exception)
+DESCRIPTION:European Union — Still to come. https://d-the-designer.com/psychotron/prediction/h-eu-car35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-diamandis-abundance@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20371231
+SUMMARY:Check: Abundance (2012): within about 25 years\, converging technologies (networks\, AI\, cheap energy\, 3D printing\, medicine) mee
+DESCRIPTION:Peter Diamandis — Still to come. https://d-the-designer.com/psychotron/prediction/s-diamandis-abundance.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-un-9b@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20371231
+SUMMARY:Check: World population reaches 9 billion (UN medium variant)
+DESCRIPTION:UN Population Division — Still to come. https://d-the-designer.com/psychotron/prediction/h-un-9b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-viz-ic3b@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20401231
+SUMMARY:Check: P-IC3 Formal policy: an enacted federal-scale withdrawal-of-habitation / rewilding-style act by end-2040 (review to Dec 
+DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic3b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:s-kurzweil-2045@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20451231
+SUMMARY:Check: The Singularity arrives about 2045: machine intelligence vastly beyond the human kind merges with us\, and people become\,
+DESCRIPTION:Ray Kurzweil — Still to come. https://d-the-designer.com/psychotron/prediction/s-kurzweil-2045.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ecl-2045@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20450812
+SUMMARY:Check: Coast-to-coast US total solar eclipse\, California to Florida ('Great American Eclipse' sequel)
+DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2045.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-ipcc-sea@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20501231
+SUMMARY:Check: Global mean sea level rises 0.15-0.30 m above the 2020 baseline by 2050 across IPCC AR6 scenarios (likely range\, scenari
+DESCRIPTION:IPCC — Still to come. https://d-the-designer.com/psychotron/prediction/h-ipcc-sea.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f-cannabis-rev@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20611231
+SUMMARY:Check: Cannabis is legal in a majority of countries — REVISED by FutureTimeline from 2050 to 2061 after five more years of data
+DESCRIPTION:FutureTimeline — Retconned. https://d-the-designer.com/psychotron/prediction/f-cannabis-rev.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h-un-peak@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20901231
+SUMMARY:Check: World population peaks at roughly 10.3-10.4 billion in the mid-2080s\, then declines (UN WPP medium variant)
+DESCRIPTION:UN Population Division — Still to come. https://d-the-designer.com/psychotron/prediction/h-un-peak.html
+END:VEVENT
+END:VCALENDAR

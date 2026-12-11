@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1986-01",
+ "key": "1986-01",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "g-walters-bears",
+   "claim": "Super Bowl XX (26 January 1986): the Chicago Bears beat the New England Patriots \u2014 a reported multimillion-dollar Walters bet on the Bears, early in his computer-assisted run",
+   "source": "Billy Walters (sports gambler)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "1986-01-26",
+   "path": "prediction/g-walters-bears.html"
+  }
+ ]
+}

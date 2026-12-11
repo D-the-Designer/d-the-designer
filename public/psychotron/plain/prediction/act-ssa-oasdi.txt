@@ -1,0 +1,15 @@
+PSYCHOTRON — Prediction act-ssa-oasdi
+Permanent address: https://d-the-designer.com/psychotron/prediction/act-ssa-oasdi.html
+
+Claim: 2026 Trustees Report: the combined OASDI trust funds pay 100% of scheduled benefits until Q3 2034; at depletion, continuing income pays ~83% (intermediate assumptions)
+Said by: SSA — Office of the Chief Actuary / Board of Trustees (HARD)
+Date made: 2026-06-10
+Comes due: 2034-07-01 to 2034-09-30
+Checked on: 2034-09-30
+Places: United States
+Topics: Demographics, Economy/Jobs, Insurance
+Confidence as stated: Trustees intermediate assumptions
+Result so far: Pending (Still to come)
+Original source: https://www.ssa.gov/OACT/tr/2026/II_A_highlights.html
+
+Record ID: act-ssa-oasdi

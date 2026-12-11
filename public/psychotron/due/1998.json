@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1998",
+ "key": "1998",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "s-kurzweil-chess",
+   "claim": "A computer beats the world chess champion by 1998 (The Age of Intelligent Machines, 1990)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "1998-12-31",
+   "path": "prediction/s-kurzweil-chess.html"
+  }
+ ]
+}

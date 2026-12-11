@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2016",
+ "key": "2016",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-silver-2016",
+   "claim": "The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning \u2014 far higher than rival forecasts (some said 1-2%) \u2014 and treats a Trump win as a real possibility, not a rounding error",
+   "source": "Nate Silver \u2014 Silver Bulletin",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-11-08",
+   "path": "prediction/st-silver-2016.html"
+  }
+ ]
+}

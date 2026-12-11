@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction st-silver-2016
+Permanent address: https://d-the-designer.com/psychotron/prediction/st-silver-2016.html
+
+Claim: The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning — far higher than rival forecasts (some said 1-2%) — and treats a Trump win as a real possibility, not a rounding error
+Said by: Nate Silver — Silver Bulletin (HARD)
+Date made: 2016-11-08
+Comes due: 2016-11-08 to 2016-11-08
+Checked on: 2016-11-08
+Places: United States
+Topics: Elections/Politics
+Confidence as stated: unstated
+Result so far: Partial (Partly right)
+What happened: Trump won — the 28% event happened. A probability is not a pick: the model still favoured Clinton, so this cannot be a Hit; but against a field that priced Trump near zero, keeping him at better than 1-in-4 was the best-calibrated public call of that cycle. Partial — and the reason probabilities, not picks, are what get graded here.
+Original source: https://www.cjr.org/analysis/five-thirty-eight-nate-silver-election-polling-model.php
+
+Record ID: st-silver-2016

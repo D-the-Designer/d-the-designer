@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2050-12",
+ "key": "2050-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ipcc-sea",
+   "claim": "Global mean sea level rises 0.15-0.30 m above the 2020 baseline by 2050 across IPCC AR6 scenarios (likely range, scenario-dependent)",
+   "source": "IPCC",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2050-12-31",
+   "path": "prediction/h-ipcc-sea.html"
+  }
+ ]
+}

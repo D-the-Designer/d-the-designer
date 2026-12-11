@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2045-12",
+ "key": "2045-12",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "s-kurzweil-2045",
+   "claim": "The Singularity arrives about 2045: machine intelligence vastly beyond the human kind merges with us, and people become, in his words, a million times more capable (The Singularity Is Near, 2005; date held in 2024)",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2045-12-31",
+   "path": "prediction/s-kurzweil-2045.html"
+  }
+ ]
+}

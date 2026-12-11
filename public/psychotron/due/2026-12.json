@@ -1,0 +1,227 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-12",
+ "key": "2026-12",
+ "count": 22,
+ "predictions": [
+  {
+   "id": "h-ca-zev26",
+   "claim": "California Advanced Clean Cars II milestone: 35% of new cars sold in California are zero-emission (2026 model year)",
+   "source": "California (CARB / State)",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/h-ca-zev26.html"
+  },
+  {
+   "id": "h-gtavi",
+   "claim": "Grand Theft Auto VI is launched",
+   "source": "FutureTimeline",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/h-gtavi.html"
+  },
+  {
+   "id": "p-tittel-cyber",
+   "claim": "A major cyberattack disrupts US infrastructure in 2026, with outages blamed on a foreign actor",
+   "source": "Joseph Tittel (Spiritman JT)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-tittel-cyber.html"
+  },
+  {
+   "id": "p-peru-mercury",
+   "claim": "Mercury retrograde periods in 2026 bring the usual Tip-Off cautions on contracts and travel (astro claim, mechanically checkable)",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-peru-mercury.html"
+  },
+  {
+   "id": "p-vanga-contact",
+   "claim": "Attributed to Baba Vanga: alien contact / a 'new light in the sky' during a major sporting event, 2026",
+   "source": "Baba Vanga (attributed)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-vanga-contact.html"
+  },
+  {
+   "id": "a-avg-panel26",
+   "claim": "Astrology Podcast year-ahead panel consensus for 2026: the Saturn-Neptune conjunction in Aries (Feb 2026) marks dissolution of old structures + a contested new beginning in US politics",
+   "source": "Astrology Average (10-source pilot)",
+   "lane": "ASTRO",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/a-avg-panel26.html"
+  },
+  {
+   "id": "f-sagrada",
+   "claim": "Construction of the Sagrada Fam\u00edlia in Barcelona is complete",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-sagrada.html"
+  },
+  {
+   "id": "f-orion",
+   "claim": "First crewed flight of NASA's Orion spacecraft (Artemis II lunar flyby)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-orion.html"
+  },
+  {
+   "id": "f-qubits",
+   "claim": "A quantum computer with 10,000+ physical qubits is demonstrated",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-qubits.html"
+  },
+  {
+   "id": "f-50tb",
+   "claim": "50TB hard drives reach the consumer/prosumer market",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-50tb.html"
+  },
+  {
+   "id": "f-h2steel",
+   "claim": "Hydrogen-based steelmaking reaches industrial scale",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-h2steel.html"
+  },
+  {
+   "id": "f-robothands",
+   "claim": "Robotic hands reach near-human dexterity in commercial systems",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/f-robothands.html"
+  },
+  {
+   "id": "p-salome26-arctic",
+   "claim": "A possible direct conflict between NATO and Russia in the Arctic in 2026",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-salome26-arctic.html"
+  },
+  {
+   "id": "p-salome26-solar",
+   "claim": "Severe solar storms cause communications failures in 2026",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-salome26-solar.html"
+  },
+  {
+   "id": "h-artemis2",
+   "claim": "Artemis II: first crewed Orion flight loops the Moon and returns (no landing)",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/h-artemis2.html"
+  },
+  {
+   "id": "eco-imf-us2026",
+   "claim": "IMF World Economic Outlook (October 2026): US real GDP growth of 2.3% in 2026",
+   "source": "IMF \u2014 World Economic Outlook",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/eco-imf-us2026.html"
+  },
+  {
+   "id": "act-ssa-deficit",
+   "claim": "2026 Trustees: the 75-year actuarial deficit of the combined funds widens to 4.42% of taxable payroll (from 3.82% in the 2025 report)",
+   "source": "SSA \u2014 Office of the Chief Actuary / Board of Trustees",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/act-ssa-deficit.html"
+  },
+  {
+   "id": "h-bepi-2026",
+   "claim": "BepiColombo (ESA/JAXA, launched 2018) enters orbit around Mercury",
+   "source": "ESA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/h-bepi-2026.html"
+  },
+  {
+   "id": "p-threads-mrpool-starlink",
+   "claim": "On 9 and 10 December 2026, every phone on the planet will be hit with a loud, unmistakable, ear-piercing alert signal, transmitted directly from Starlink satellites, bypassing traditional media channels",
+   "source": "Mr. Pool (@looP_rM_3117211)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-12-10",
+   "path": "prediction/p-threads-mrpool-starlink.html"
+  },
+  {
+   "id": "stk-consensus-2026",
+   "claim": "The December 2025 ritual: Wall Street strategists' average S&P 500 target for year-end 2026 is 7,555 (median 7,500; range 7,000-8,100 across 21 firms, Bloomberg-compiled), from a 2025 close of 6,845.50",
+   "source": "Wall Street Strategists \u2014 S&P 500 Year-End Targets",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/stk-consensus-2026.html"
+  },
+  {
+   "id": "stk-oppenheimer-2026",
+   "claim": "Oppenheimer (Stoltzfus) sets the Street-high S&P 500 target for year-end 2026: 8,100",
+   "source": "Oppenheimer \u2014 John Stoltzfus (Street-high caller)",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/stk-oppenheimer-2026.html"
+  },
+  {
+   "id": "eco-fed-2026",
+   "claim": "Fed SEP (September 2026): the median participant puts the federal funds rate at 4.1% at end-2026 \u2014 one more hike after September's move (June's SEP had said 3.8%)",
+   "source": "Federal Reserve \u2014 SEP / Dot Plot",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/eco-fed-2026.html"
+  }
+ ]
+}

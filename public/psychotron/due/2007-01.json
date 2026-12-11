@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2007-01",
+ "key": "2007-01",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "g-walters-usc",
+   "claim": "Rose Bowl, 1 January 2007: USC defeats Michigan \u2014 Walters' reported $2.2 million winning bet",
+   "source": "Billy Walters (sports gambler)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2007-01-01",
+   "path": "prediction/g-walters-usc.html"
+  }
+ ]
+}

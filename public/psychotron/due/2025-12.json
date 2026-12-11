@@ -1,0 +1,117 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2025-12",
+ "key": "2025-12",
+ "count": 11,
+ "predictions": [
+  {
+   "id": "t-toffler-cottage",
+   "claim": "The 'electronic cottage' (The Third Wave, 1980): work returns to the home \u2014 a large share of knowledge workers do their jobs from home, linked to employers and each other by computers and telecommunications",
+   "source": "Alvin & Heidi Toffler",
+   "lane": "FUTURIST",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/t-toffler-cottage.html"
+  },
+  {
+   "id": "f-gta-past",
+   "claim": "Grand Theft Auto VI is launched in 2025",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/f-gta-past.html"
+  },
+  {
+   "id": "p-vanga-2025",
+   "claim": "Attributed to Baba Vanga: a devastating war begins in Europe in 2025, starting the fall of humanity",
+   "source": "Baba Vanga (attributed)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-vanga-2025.html"
+  },
+  {
+   "id": "p-mayell-snap",
+   "claim": "It becomes apparent the government withheld emergency SNAP funds because resources were directed elsewhere (group reading, for late 2025)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-snap.html"
+  },
+  {
+   "id": "p-mayell-market",
+   "claim": "Stock market is up for the end of the year 2025 (reader Andy)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-market.html"
+  },
+  {
+   "id": "p-mayell-twoecon",
+   "claim": "There are two economies in the US: one for the wealthy, soaring, and one for everyone else (Mayell, for Nov/Dec 2025)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-twoecon.html"
+  },
+  {
+   "id": "p-mayell-notebook",
+   "claim": "The economy is uncertain; people are not buying things (Mayell, for Nov/Dec 2025)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-notebook.html"
+  },
+  {
+   "id": "p-mayell-spending",
+   "claim": "Consumer spending is up into the end of 2025 (reader Andrew Posey) \u2014 filed by the archive alongside 'people are not buying things'",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-spending.html"
+  },
+  {
+   "id": "p-mayell-japan",
+   "claim": "Japan has an earthquake and tsunami (reader Seaholly, predicted Aug 2025 for December 2025)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-japan.html"
+  },
+  {
+   "id": "p-mayell-meager",
+   "claim": "Christmas and the holidays are meagre in 2025; non-spending becomes a resistance practice (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-mayell-meager.html"
+  },
+  {
+   "id": "stk-consensus-2025",
+   "claim": "The December 2024 ritual: strategists' median S&P 500 target for year-end 2025 was ~6,500 (most big firms clustered at 6,400-6,700)",
+   "source": "Wall Street Strategists \u2014 S&P 500 Year-End Targets",
+   "lane": "HARD",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/stk-consensus-2025.html"
+  }
+ ]
+}

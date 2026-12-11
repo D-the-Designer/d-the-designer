@@ -1,0 +1,137 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2035",
+ "key": "2035",
+ "count": 13,
+ "predictions": [
+  {
+   "id": "x-dalio-bigcycle",
+   "claim": "The US-led world order is in late Big-Cycle decline while China rises as challenger: debt debasement pressure, internal conflict and external rivalry intensify through the 2020s-2030s",
+   "source": "Ray Dalio \u2014 Big Cycle",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/x-dalio-bigcycle.html"
+  },
+  {
+   "id": "x-dalio-debt",
+   "claim": "Late long-debt-cycle resolution in democracies leans inflationary: money creation, not austerity, does the deleveraging work in the 2020s-2030s",
+   "source": "Ray Dalio \u2014 Big Cycle",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/x-dalio-debt.html"
+  },
+  {
+   "id": "x-dalio-dollar",
+   "claim": "The dollar's share of global reserves continues its long decline through the 2020s-2030s as the late-cycle reserve currency is debased and diversified away from",
+   "source": "Ray Dalio \u2014 Big Cycle",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/x-dalio-dollar.html"
+  },
+  {
+   "id": "f-tv-internet",
+   "claim": "All television is becoming internet-based: streaming fully displaces broadcast/cable as the default delivery (2025-2035 trend call)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/f-tv-internet.html"
+  },
+  {
+   "id": "f-unemploy",
+   "claim": "Technological unemployment rises rapidly as AI/automation displaces whole job categories (2025-2050 trend call)",
+   "source": "FutureTimeline",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/f-unemploy.html"
+  },
+  {
+   "id": "a-viz-h6",
+   "claim": "H6 (horary, shape not schedule): the two-tier shape \u2014 enclave/state mainframes above, backup infrastructure and rationing below \u2014 is substantially the shape of what is coming. Scored on corollaries (i) a P-IC2 event, (ii) a P-IC1 wave beyond the 2023-26 baseline, (iii) no restoration of ever-cheaper abundant consumer computing. Interim review 2030, final 2035.",
+   "source": "VIZIER \u2014 House Mundane Astrologer",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/a-viz-h6.html"
+  },
+  {
+   "id": "x-demo-fertility",
+   "claim": "Sub-replacement fertility becomes the majority condition of world population by the early 2030s (most humans live in below-replacement countries)",
+   "source": "Demographic Transition Models",
+   "lane": "PSYCHOHISTORY",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/x-demo-fertility.html"
+  },
+  {
+   "id": "s-kurzweil-lev",
+   "claim": "Longevity escape velocity in the early 2030s (sharpened to about 2032 in recent statements): medicine starts adding more than a year of life expectancy for every year you live, so a person in good health stops losing ground to ageing",
+   "source": "Ray Kurzweil",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/s-kurzweil-lev.html"
+  },
+  {
+   "id": "h-ipcc-15",
+   "claim": "Global warming reaches 1.5\u00b0C above pre-industrial (multi-year average) in the early 2030s under current-policy scenarios",
+   "source": "IPCC",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/h-ipcc-15.html"
+  },
+  {
+   "id": "s-diamandis-lev",
+   "claim": "Longevity escape velocity within the next decade (stated 2025): 'survive the next 10 years' \u2014 for every year you stay alive, science gives you back more than a year, if you are in reasonable health and can reach the treatments",
+   "source": "Peter Diamandis",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/s-diamandis-lev.html"
+  },
+  {
+   "id": "h-cbo-ss",
+   "claim": "US Social Security OASI trust fund reaches depletion \u2014 automatic benefit cut of roughly a fifth \u2014 in the early 2030s absent legislation",
+   "source": "CBO",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/h-cbo-ss.html"
+  },
+  {
+   "id": "h-ca-zev35",
+   "claim": "California bans sale of new gasoline-only cars: 100% zero-emission new-car sales from 2035",
+   "source": "California (CARB / State)",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/h-ca-zev35.html"
+  },
+  {
+   "id": "h-eu-car35",
+   "claim": "EU ban on sale of new CO2-emitting cars takes effect in 2035 (e-fuels exception)",
+   "source": "European Union",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2035-12-31",
+   "path": "prediction/h-eu-car35.html"
+  }
+ ]
+}

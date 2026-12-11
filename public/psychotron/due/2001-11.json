@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2001-11",
+ "key": "2001-11",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "g-benter-tripletrio",
+   "claim": "Happy Valley, Hong Kong, 6 November 2001: Benter's model picks the first three finishers (in any order) in each of three races \u2014 the Triple Trio, over 10 million combinations \u2014 on a ticket covering some 51,000 combinations",
+   "source": "Bill Benter (horse-racing model)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2001-11-06",
+   "path": "prediction/g-benter-tripletrio.html"
+  }
+ ]
+}

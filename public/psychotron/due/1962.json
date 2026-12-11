@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 1962",
+ "key": "1962",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "st-thorp-blackjack",
+   "claim": "Blackjack can be beaten (Beat the Dealer, 1962): by counting the cards already dealt and betting more when the remaining deck favours the player, a disciplined player gains a real edge over the casino \u2014 the first mathematical proof of its kind",
+   "source": "Edward O. Thorp",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "1962-12-31",
+   "path": "prediction/st-thorp-blackjack.html"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-07",
+ "key": "2027-07",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "h-ecl-2027l",
+   "claim": "Penumbral lunar eclipses of February and July 2027 (a quiet pair \u2014 logged because the catalogue is the catalogue)",
+   "source": "NASA",
+   "lane": "HARD",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-07-18",
+   "path": "prediction/h-ecl-2027l.html"
+  }
+ ]
+}
