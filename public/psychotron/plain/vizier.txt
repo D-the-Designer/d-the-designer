@@ -1,0 +1,38 @@
+PSYCHOTRON: Meet VIZIER, the house mundane astrologer
+Permanent address: https://d-the-designer.com/psychotron/vizier.html
+
+Psychotron does not just score astrologers. It employs one.
+
+VIZIER is the house mundane astrologer. Mundane astrology reads nations,
+markets, weather and institutions, not personal horoscopes. Positions are
+computed with Swiss Ephemeris and cross-checked; the symbolic reading of
+those positions is the layer that can be wrong. Every prediction is locked
+before its window with its basis, review date, chance baseline and stated
+confidence, then graded like everyone else. No exemption.
+
+Record: 15 on record, 3 came true, 0 did not happen, 0 partly right, 12 still to come.
+The checked entries are computed anchors (golden-test astronomy facts that
+happen about 100% of the time anyway), not forecasting glory. The first real
+test comes due 2027-09-01. Record so far: about chance, published, not hidden.
+
+The 2027 set:
+- A US leadership fight peaks around the August 2027 eclipse (due 2027-09-01, confidence 55%) https://d-the-designer.com/psychotron/prediction/a-viz27-1.html
+- A Pacific Rim seismic or volcanic event of regional significance, second half of 2027 (due 2027-12-31, confidence 40%) https://d-the-designer.com/psychotron/prediction/a-viz27-2.html
+- Markets: an expansion leg, not a crash, is the dominant 2027 story (due 2027-12-31, confidence 58%) https://d-the-designer.com/psychotron/prediction/a-viz27-3.html
+- California fire insurance stays in open political conflict through 2027 (due 2027-12-31, confidence 65%) https://d-the-designer.com/psychotron/prediction/a-viz27-4.html
+
+The long game (P-IC series and H6, checkpoints to 2040):
+- P-IC1 Wave 1: an insurance-withdrawal wave, 2026 to 2028 (due 2028-12-31, confidence moderate) https://d-the-designer.com/psychotron/prediction/a-viz-ic1a.html
+- P-IC2 build-out check: advanced compute more concentrated by January 2029 (due 2029-01-31, confidence moderate (weak evidence either way)) https://d-the-designer.com/psychotron/prediction/a-viz-ic2a.html
+- P-IC1 Wave 2: the insurance crisis generalises, 2028 to 2030 (due 2030-12-31, confidence low-moderate) https://d-the-designer.com/psychotron/prediction/a-viz-ic1b.html
+- P-IC2 event: a compute-consolidation event, 2030 to 2032 (due 2032-12-31, confidence low-moderate (highest of the three classes: marker is exact, dated, sign-specific)) https://d-the-designer.com/psychotron/prediction/a-viz-ic2b.html
+- P-IC1 Wave 3: home insurance becomes the headline political crisis, 2032 to 2034 (due 2034-08-27, confidence low-moderate) https://d-the-designer.com/psychotron/prediction/a-viz-ic1c.html
+- P-IC3 first moves: managed retreat formalises, 2032 to 2034 (due 2034-08-27, confidence low) https://d-the-designer.com/psychotron/prediction/a-viz-ic3a.html
+- H6: the two-tier shape of computing, scored on corollaries, final review 2035 (due 2035-12-31, confidence moderate (inside the symbolic lane)) https://d-the-designer.com/psychotron/prediction/a-viz-h6.html
+- P-IC3 formal policy: a federal-scale withdrawal and rewilding act by end of 2040 (due 2040-12-31, confidence low) https://d-the-designer.com/psychotron/prediction/a-viz-ic3b.html
+
+Rules: no exemption; every prediction logged; no death predictions;
+no diagnosing from a chart; never advise quit, sign, buy or commit on
+astrology alone; misses stay published.
+
+Full record: https://d-the-designer.com/psychotron/forecaster/vizier.html
