@@ -1,0 +1,13 @@
+PSYCHOTRON — Forecaster socialrv
+Permanent address: https://d-the-designer.com/psychotron/forecaster/socialrv.html
+
+Social RV (Methods Audit, HARD)
+Methods audit source, not a forecaster: a blind-target remote viewing practice platform (founder Chase McCarty; prototype built for the 2025 SF UAP hackathon psionics track, public launch announced May 2025, so nothing exists to backfill for 2016 to 2024). Viewers get a coordinate, upload impressions, the session locks, then an AI judge ranks the real target against nine decoys. Targets are existing photos, places, objects and events, not future events. No dated future-event prediction calls are published, and the platform does not appear to run prediction groups; individual sessions are partly gated or account-only, with private sessions counted in aggregates only, and the raw dataset is offered to researchers on request. The checkable claims are therefore aggregate statistics from its live statistics page, graded here in the HARD lane as claims about the method itself. The 4 entries here were read 2026-12-12; the statistics page updates continuously, so the headline rate entry carries that read date for future recheck as the dataset grows. Homepage figures lag the statistics page. No peer review.
+
+Record: 4 total, 0 came true, 0 did not happen, 4 partly right, 0 still to come, 0 too vague.
+
+Predictions:
+- [Partly right] Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows (due 2026-12-12) https://d-the-designer.com/psychotron/prediction/p-socialrv-bf01.html
+- [Partly right] Social RV platform: standout viewers beat chance individually, led by Viewer1111 at 66.4 percent top-half over 6,051 sessions, among 163 viewers with at least 20 judged sessions, as read 2026-12-12 (due 2026-12-12) https://d-the-designer.com/psychotron/prediction/p-socialrv-bf02.html
+- [Partly right] Social RV: the platform is the largest open community of remote viewers online, 6,000+ users, 15,000+ sessions, 300+ targets, $200k+ funded toward psi research, as read 2026-12-12 (due 2026-12-12) https://d-the-designer.com/psychotron/prediction/p-socialrv-bf03.html
+- [Partly right] Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12 (due 2026-12-12) https://d-the-designer.com/psychotron/prediction/p-socialrv-bf04.html
