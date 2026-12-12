@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction p-reddit-bf27
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-reddit-bf27.html
+
+Claim: u/Psychic_Man (r/remoteviewing): ARV session says SPY closes down tomorrow
+Said by: Reddit r/remoteviewing (PSYCHIC)
+Date made: 2026-10-28
+Comes due: 2026-10-29 to 2026-10-29
+Checked on: 2026-10-29
+Places: United States
+Topics: Economy/Jobs
+Confidence as stated: unstated
+Result so far: Hit (Came true)
+What happened: SPY closed at 769.36 on 29 October 2026, down 0.38 percent. The author stated a self-reported 6 of 6 streak on prior SPY ARV posts, not independently verified in extraction. The source URL is the archive query used in extraction because the archive returned an image URL, not a permalink. Entered together with the same author's next-day miss, the following entry, so the hit is not cherry-picked. Historical backfill extracted 2026-12-12 from public material only; checkable-core sample, not a representative sample. Captured via a public archive; live Reddit status was not verified in extraction.
+Original source: https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1xhrctb,1xiluvz&fields=id,author,title,selftext,created_utc,subreddit,url
+
+Record ID: p-reddit-bf27
