@@ -3,16 +3,16 @@
  "snapshot": "2026-12-12",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 447,
-  "sources": 62,
+  "predictions": 500,
+  "sources": 65,
   "editions": 3,
-  "hits": 77,
-  "misses": 71,
-  "partials": 97,
+  "hits": 80,
+  "misses": 101,
+  "partials": 105,
   "pending": 159,
   "retconned": 1,
-  "total": 447,
-  "vague": 42
+  "total": 500,
+  "vague": 54
  },
  "predictions": [
   {
@@ -458,6 +458,19 @@
    "plainPath": "plain/prediction/p-peru-bf02.txt"
   },
   {
+   "id": "p-ndc-bf07",
+   "claim": "Eagle1 DreamBot run titled Aliens Choose Jesus, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-01-26",
+   "windowEnd": "2016-01-26",
+   "path": "prediction/p-ndc-bf07.html",
+   "plainPath": "plain/prediction/p-ndc-bf07.txt"
+  },
+  {
    "id": "p-mayell-bf01",
    "claim": "The Denver Broncos win the Super Bowl, February 2016 (Mayell)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -484,6 +497,149 @@
    "plainPath": "plain/prediction/p-mayell-bf04.txt"
   },
   {
+   "id": "p-reddit-bf01",
+   "claim": "u/flamingoy: Robert Mugabe dies in mid-February 2016 and his wife succeeds him (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-01-11",
+   "windowEnd": "2016-02-29",
+   "path": "prediction/p-reddit-bf01.html",
+   "plainPath": "plain/prediction/p-reddit-bf01.txt"
+  },
+  {
+   "id": "p-ndc-bf08",
+   "claim": "Eagle1 DreamBot run titled Dreading Charlie's Loss, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-02-10",
+   "windowEnd": "2016-02-10",
+   "path": "prediction/p-ndc-bf08.html",
+   "plainPath": "plain/prediction/p-ndc-bf08.txt"
+  },
+  {
+   "id": "p-reddit-bf03",
+   "claim": "u/BugEyedGoblin: Bashar al-Assad steps down as president of Syria within 3 months",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-02-10",
+   "windowEnd": "2016-05-10",
+   "path": "prediction/p-reddit-bf03.html",
+   "plainPath": "plain/prediction/p-reddit-bf03.txt"
+  },
+  {
+   "id": "p-ndc-bf06",
+   "claim": "Eagle1 DreamBot run: trending words horses, attacking imply a Trojan-horse-like attack",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-02-14",
+   "windowEnd": "2016-03-31",
+   "path": "prediction/p-ndc-bf06.html",
+   "plainPath": "plain/prediction/p-ndc-bf06.txt"
+  },
+  {
+   "id": "p-reddit-bf04",
+   "claim": "u/RightClickSaveWorld: Marco Rubio becomes president from the 2016 election, via one of three scenarios (political analysis, no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-02-18",
+   "windowEnd": "2017-01-20",
+   "path": "prediction/p-reddit-bf04.html",
+   "plainPath": "plain/prediction/p-reddit-bf04.txt"
+  },
+  {
+   "id": "p-ndc-bf01",
+   "claim": "Eagle1 DreamBot run: trending words headed by Japanese, attacks, invasion, collapse imply a Japanese attack, invasion or collapse event in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-02-21",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf01.html",
+   "plainPath": "plain/prediction/p-ndc-bf01.txt"
+  },
+  {
+   "id": "p-ndc-bf09",
+   "claim": "Eagle1 DreamBot run titled The Guard is Saved, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-02-25",
+   "windowEnd": "2016-02-25",
+   "path": "prediction/p-ndc-bf09.html",
+   "plainPath": "plain/prediction/p-ndc-bf09.txt"
+  },
+  {
+   "id": "p-ndc-bf10",
+   "claim": "*AD dreams of a dirty bomb (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-03-07",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf10.html",
+   "plainPath": "plain/prediction/p-ndc-bf10.txt"
+  },
+  {
+   "id": "p-reddit-bf05",
+   "claim": "u/gotzil: a magnitude 7.5 or greater earthquake in San Francisco within the next month",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-04-18",
+   "windowEnd": "2016-05-18",
+   "path": "prediction/p-reddit-bf05.html",
+   "plainPath": "plain/prediction/p-reddit-bf05.txt"
+  },
+  {
+   "id": "p-reddit-bf06",
+   "claim": "u/danceswithwool: Stephen Hawking dies in 2016",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-04-25",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf06.html",
+   "plainPath": "plain/prediction/p-reddit-bf06.txt"
+  },
+  {
+   "id": "p-ndc-bf02",
+   "claim": "Maysea dreams of gunmen shooting people in a courtyard by brick buildings, with celebrities present",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-05-26",
+   "windowEnd": "2016-06-30",
+   "path": "prediction/p-ndc-bf02.html",
+   "plainPath": "plain/prediction/p-ndc-bf02.txt"
+  },
+  {
    "id": "p-farsight-bf01",
    "claim": "June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -495,6 +651,45 @@
    "windowEnd": "2016-06-30",
    "path": "prediction/p-farsight-bf01.html",
    "plainPath": "plain/prediction/p-farsight-bf01.txt"
+  },
+  {
+   "id": "p-ndc-bf12",
+   "claim": "Kelley dreams of an economic downturn (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-06-06",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf12.html",
+   "plainPath": "plain/prediction/p-ndc-bf12.txt"
+  },
+  {
+   "id": "p-ndc-bf03",
+   "claim": "JAWSAWTIKAL dreams of a volcanic eruption, the biggest in over 20 years, plume at least 20 miles high, in a caldera possibly in Iceland or Japan, happening soon",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-06-10",
+   "windowEnd": "2017-06-10",
+   "path": "prediction/p-ndc-bf03.html",
+   "plainPath": "plain/prediction/p-ndc-bf03.txt"
+  },
+  {
+   "id": "p-ndc-bf11",
+   "claim": "ybul0229 dreams of a fighter theft (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-06-13",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf11.html",
+   "plainPath": "plain/prediction/p-ndc-bf11.txt"
   },
   {
    "id": "p-hp-bf03",
@@ -510,6 +705,19 @@
    "plainPath": "plain/prediction/p-hp-bf03.txt"
   },
   {
+   "id": "p-reddit-bf07",
+   "claim": "u/Italics_RS: England's next prime minister will be a woman",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2016-06-24",
+   "windowEnd": "2016-07-13",
+   "path": "prediction/p-reddit-bf07.html",
+   "plainPath": "plain/prediction/p-reddit-bf07.txt"
+  },
+  {
    "id": "p-farsight-bf02",
    "claim": "July 2016 lead event is political protests and unrest (Allgire, Smith, PrinCess Jeanee, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -523,6 +731,32 @@
    "plainPath": "plain/prediction/p-farsight-bf02.txt"
   },
   {
+   "id": "p-ndc-bf04",
+   "claim": "heavendreamer dreams Trump is shot (title-level entry; thread not opened in full)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-07-17",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf04.html",
+   "plainPath": "plain/prediction/p-ndc-bf04.txt"
+  },
+  {
+   "id": "p-ndc-bf05",
+   "claim": "Eagle1 DreamBot run: trending words firing, eagle, death, explosion, gas imply a major explosion with deaths, possibly an attack on America or a gas explosion, in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-07-29",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf05.html",
+   "plainPath": "plain/prediction/p-ndc-bf05.txt"
+  },
+  {
    "id": "p-farsight-bf03",
    "claim": "August 2016 lead events are war and earthquakes (Farsight viewers, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -534,6 +768,19 @@
    "windowEnd": "2016-08-31",
    "path": "prediction/p-farsight-bf03.html",
    "plainPath": "plain/prediction/p-farsight-bf03.txt"
+  },
+  {
+   "id": "p-reddit-bf08",
+   "claim": "u/DieWalkure: Russia is about to make war with Ukraine",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-08-10",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf08.html",
+   "plainPath": "plain/prediction/p-reddit-bf08.txt"
   },
   {
    "id": "p-farsight-bf04",
@@ -1225,6 +1472,19 @@
    "plainPath": "plain/prediction/p-farsight-bf13.txt"
   },
   {
+   "id": "p-ndc-bf13",
+   "claim": "Eagle1 DreamBot run titled Cargo Dream, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2018-04-15",
+   "windowEnd": "2018-04-15",
+   "path": "prediction/p-ndc-bf13.html",
+   "plainPath": "plain/prediction/p-ndc-bf13.txt"
+  },
+  {
    "id": "p-mayell-bf24",
    "claim": "More lava fire in Hawaii, then another volcano, one in Italy, and Yellowstone rumblings, from May 2018 (reader Christina)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -1301,6 +1561,19 @@
    "windowEnd": "2018-12-25",
    "path": "prediction/p-mayell-bf26.html",
    "plainPath": "plain/prediction/p-mayell-bf26.txt"
+  },
+  {
+   "id": "p-ndc-bf14",
+   "claim": "Eagle1 DreamBot run titled Christmas is #2!, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2018-12-25",
+   "windowEnd": "2018-12-25",
+   "path": "prediction/p-ndc-bf14.html",
+   "plainPath": "plain/prediction/p-ndc-bf14.txt"
   },
   {
    "id": "x-turchin-2010",
@@ -1485,6 +1758,58 @@
    "plainPath": "plain/prediction/p-hp-bf26.txt"
   },
   {
+   "id": "p-reddit-bf09",
+   "claim": "u/DocCannery84: the Australian Labor Party forms a minority government at the next election",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2019-01-08",
+   "windowEnd": "2019-05-18",
+   "path": "prediction/p-reddit-bf09.html",
+   "plainPath": "plain/prediction/p-reddit-bf09.txt"
+  },
+  {
+   "id": "p-reddit-bf10",
+   "claim": "u/blackbriar73: Ruth Bader Ginsburg never again sets foot in the US Supreme Court",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2019-01-12",
+   "windowEnd": "2020-09-30",
+   "path": "prediction/p-reddit-bf10.html",
+   "plainPath": "plain/prediction/p-reddit-bf10.txt"
+  },
+  {
+   "id": "p-ndc-bf15",
+   "claim": "Eagle1 DreamBot run titled Higher, Faster, Deeper, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2019-01-17",
+   "windowEnd": "2019-01-17",
+   "path": "prediction/p-ndc-bf15.html",
+   "plainPath": "plain/prediction/p-ndc-bf15.txt"
+  },
+  {
+   "id": "p-ndc-bf16",
+   "claim": "Maat dreams of farm flooding and grocery store gestapo (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2019-04-03",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-ndc-bf16.html",
+   "plainPath": "plain/prediction/p-ndc-bf16.txt"
+  },
+  {
    "id": "p-peru-bf09",
    "claim": "A 5D New Earth energy template came online in June 2019, raising personal responsibility in every soul, ahead of the 2020 transition",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -1535,6 +1860,19 @@
    "windowEnd": "2019-12-31",
    "path": "prediction/p-hp-bf27.html",
    "plainPath": "plain/prediction/p-hp-bf27.txt"
+  },
+  {
+   "id": "p-ndc-bf18",
+   "claim": "Eagle1 DreamBot run: trending words headed by virus and explosion imply an outbreak within months",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2019-10-03",
+   "windowEnd": "2020-03-31",
+   "path": "prediction/p-ndc-bf18.html",
+   "plainPath": "plain/prediction/p-ndc-bf18.txt"
   },
   {
    "id": "p-mayell-bf31",
@@ -1875,6 +2213,58 @@
    "plainPath": "plain/prediction/p-peru-bf10.txt"
   },
   {
+   "id": "p-reddit-bf11",
+   "claim": "u/NatureSing: a global currency reset event happens in 2020 (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2020-01-13",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-reddit-bf11.html",
+   "plainPath": "plain/prediction/p-reddit-bf11.txt"
+  },
+  {
+   "id": "p-reddit-bf12",
+   "claim": "u/sortamelted: an earthquake greater than magnitude 6 in the Pacific Northwest in 2020 (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2020-01-23",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-reddit-bf12.html",
+   "plainPath": "plain/prediction/p-reddit-bf12.txt"
+  },
+  {
+   "id": "p-ndc-bf17",
+   "claim": "DreamerOracle dreams of 4, 8s, interpreted by the dreamer as about 31 to 32 weeks to a financial collapse or crash, around February to March 2020",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2019-07-21",
+   "windowEnd": "2020-03-31",
+   "path": "prediction/p-ndc-bf17.html",
+   "plainPath": "plain/prediction/p-ndc-bf17.txt"
+  },
+  {
+   "id": "p-reddit-bf13",
+   "claim": "u/WhippedPuddle: the Queen dies on 28 February 2020",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2020-01-24",
+   "windowEnd": "2020-02-28",
+   "path": "prediction/p-reddit-bf13.html",
+   "plainPath": "plain/prediction/p-reddit-bf13.txt"
+  },
+  {
    "id": "p-peru-bf11",
    "claim": "March to June 2020 will be among the most intense and testing months; June to Sept 2020 will ease slightly; Sept 2020 to Mar 2021 people will create life anew on all levels",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -1899,6 +2289,19 @@
    "windowEnd": "2025-12-31",
    "path": "prediction/p-peru-bf13.html",
    "plainPath": "plain/prediction/p-peru-bf13.txt"
+  },
+  {
+   "id": "p-ndc-bf19",
+   "claim": "Eagle1, in discussion of a DreamBot run on military deployment and the Queen, suggests Charles and the Queen might both die of corona",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2020-03-24",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-ndc-bf19.html",
+   "plainPath": "plain/prediction/p-ndc-bf19.txt"
   },
   {
    "id": "p-peru-bf12",
@@ -1938,6 +2341,19 @@
    "windowEnd": "2020-04-30",
    "path": "prediction/p-farsight-bf15.html",
    "plainPath": "plain/prediction/p-farsight-bf15.txt"
+  },
+  {
+   "id": "p-ndc-bf20",
+   "claim": "Eagle1 DreamBot run: trending words article, eggs, effect, number, larger imply eggs affecting a large number of people",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2020-04-05",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-ndc-bf20.html",
+   "plainPath": "plain/prediction/p-ndc-bf20.txt"
   },
   {
    "id": "p-farsight-bf16",
@@ -2055,6 +2471,19 @@
    "windowEnd": "2040-12-31",
    "path": "prediction/p-peru-bf17.html",
    "plainPath": "plain/prediction/p-peru-bf17.txt"
+  },
+  {
+   "id": "p-ndc-bf21",
+   "claim": "DreamerOracle Prediction-prefixed thread titled Kitchener Plan, with no checkable event visible at title level (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2021-01-15",
+   "windowEnd": "2021-01-15",
+   "path": "prediction/p-ndc-bf21.html",
+   "plainPath": "plain/prediction/p-ndc-bf21.txt"
   },
   {
    "id": "p-hp-bf35",
@@ -2187,6 +2616,19 @@
    "plainPath": "plain/prediction/p-hp-bf38.txt"
   },
   {
+   "id": "p-reddit-bf15",
+   "claim": "u/Stage06: Russia attacks Ukraine (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2022-01-22",
+   "windowEnd": "2022-12-31",
+   "path": "prediction/p-reddit-bf15.html",
+   "plainPath": "plain/prediction/p-reddit-bf15.txt"
+  },
+  {
    "id": "p-farsight-bf23",
    "claim": "March 2022 is dominated by evacuations and refugee flows from a war (Shantae, Human News)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -2252,6 +2694,32 @@
    "plainPath": "plain/prediction/p-farsight-bf22.txt"
   },
   {
+   "id": "p-ndc-bf22",
+   "claim": "WWDW predicts the largest dinosaur ever found (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2022-07-12",
+   "windowEnd": "2023-07-12",
+   "path": "prediction/p-ndc-bf22.html",
+   "plainPath": "plain/prediction/p-ndc-bf22.txt"
+  },
+  {
+   "id": "p-reddit-bf14",
+   "claim": "u/Possible_Photo484: on 17 September 2022 a meteorite crashes in the middle of New York City and kills 15 people (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2022-01-21",
+   "windowEnd": "2022-09-17",
+   "path": "prediction/p-reddit-bf14.html",
+   "plainPath": "plain/prediction/p-reddit-bf14.txt"
+  },
+  {
    "id": "h-un-india",
    "claim": "India surpasses China as the world's most populous country",
    "source": "UN Population Division",
@@ -2304,6 +2772,19 @@
    "plainPath": "plain/prediction/p-hp-bf42.txt"
   },
   {
+   "id": "p-ndc-bf23",
+   "claim": "Ridley dreams of war with Arabia, possibly Israel versus Saudi Arabia with possible US involvement",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2023-03-13",
+   "windowEnd": "2024-03-13",
+   "path": "prediction/p-ndc-bf23.html",
+   "plainPath": "plain/prediction/p-ndc-bf23.txt"
+  },
+  {
    "id": "x-turchin-endtimes",
    "claim": "End Times (2023): US disintegration pressure persists through the 2020s until inequality and elite overproduction are actually reduced \u2014 no return to stability on the old trajectory",
    "source": "Peter Turchin / Cliodynamics",
@@ -2315,6 +2796,19 @@
    "windowEnd": "2030-12-31",
    "path": "prediction/x-turchin-endtimes.html",
    "plainPath": "plain/prediction/x-turchin-endtimes.txt"
+  },
+  {
+   "id": "p-ndc-bf24",
+   "claim": "Unseenweaver dreams a sequence: US-Russian submarine collision and naval stand-off, OPEC switching oil trade to Russian currency, Russia giving Iran nuclear technology, Israel attacking Iranian nuclear sites",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2023-07-05",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-ndc-bf24.html",
+   "plainPath": "plain/prediction/p-ndc-bf24.txt"
   },
   {
    "id": "p-hp-bf40",
@@ -2499,6 +2993,97 @@
    "plainPath": "plain/prediction/p-nls-bf12.txt"
   },
   {
+   "id": "p-reddit-bf17",
+   "claim": "u/ImaBlackStarAMA: the Pope has to retire in 2024 to prevent a church split",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-03",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-reddit-bf17.html",
+   "plainPath": "plain/prediction/p-reddit-bf17.txt"
+  },
+  {
+   "id": "p-reddit-bf26",
+   "claim": "u/Human-Emergency4266 (r/remoteviewing): solar flares temporarily knock out the energy grid in January or February 2024",
+   "source": "Reddit r/remoteviewing",
+   "sourceId": "redditremoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-04",
+   "windowEnd": "2024-02-29",
+   "path": "prediction/p-reddit-bf26.html",
+   "plainPath": "plain/prediction/p-reddit-bf26.txt"
+  },
+  {
+   "id": "p-reddit-bf18",
+   "claim": "u/_Loosid_: a magnitude 7 or greater earthquake from the San Andreas fault affects the Los Angeles area on 6 January 2024, from a dream journal",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-05",
+   "windowEnd": "2024-01-06",
+   "path": "prediction/p-reddit-bf18.html",
+   "plainPath": "plain/prediction/p-reddit-bf18.txt"
+  },
+  {
+   "id": "p-reddit-bf19",
+   "claim": "u/JIK05: World War III by June 2024",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-11",
+   "windowEnd": "2024-06-30",
+   "path": "prediction/p-reddit-bf19.html",
+   "plainPath": "plain/prediction/p-reddit-bf19.txt"
+  },
+  {
+   "id": "p-ndc-bf25",
+   "claim": "Ridley dreams of a large grey, possibly military, plane crashing into a town near a Delmar Street in the southern coastal US",
+   "source": "National Dream Center (DreamBase and forums)",
+   "sourceId": "ndc",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-17",
+   "windowEnd": "2025-01-17",
+   "path": "prediction/p-ndc-bf25.html",
+   "plainPath": "plain/prediction/p-ndc-bf25.txt"
+  },
+  {
+   "id": "p-reddit-bf23",
+   "claim": "u/Polarbear_11: Nikki Haley will be president, from an overwhelming feeling",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-23",
+   "windowEnd": "2025-01-20",
+   "path": "prediction/p-reddit-bf23.html",
+   "plainPath": "plain/prediction/p-reddit-bf23.txt"
+  },
+  {
+   "id": "p-reddit-bf22",
+   "claim": "u/URSUS-HORROBLIS: a tsunami of about 37 feet strikes Los Cabos, Baja, between 6 and 12 February 2024, from a precognitive dream",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-16",
+   "windowEnd": "2024-02-12",
+   "path": "prediction/p-reddit-bf22.html",
+   "plainPath": "plain/prediction/p-reddit-bf22.txt"
+  },
+  {
    "id": "p-peru-bf21",
    "claim": "The Russian election in March 2024 will be a deciding factor for the future of world peace",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -2510,6 +3095,19 @@
    "windowEnd": "2024-12-31",
    "path": "prediction/p-peru-bf21.html",
    "plainPath": "plain/prediction/p-peru-bf21.txt"
+  },
+  {
+   "id": "p-reddit-bf20",
+   "claim": "u/skateboarding_bear: Malaysia Airlines Flight 370 returns on 8 March 2024, from intuition",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-15",
+   "windowEnd": "2024-03-08",
+   "path": "prediction/p-reddit-bf20.html",
+   "plainPath": "plain/prediction/p-reddit-bf20.txt"
   },
   {
    "id": "p-peru-bf18",
@@ -2837,6 +3435,58 @@
    "plainPath": "plain/prediction/p-nls-bf08.txt"
   },
   {
+   "id": "p-reddit-bf02",
+   "claim": "u/Aroonroon: in 2025 many European countries end up in civil wars lasting 5 or more years (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2016-01-14",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf02.html",
+   "plainPath": "plain/prediction/p-reddit-bf02.txt"
+  },
+  {
+   "id": "p-reddit-bf16",
+   "claim": "u/IllustriousState6859: Democrats pack the Supreme Court in 2025 (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2022-01-27",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf16.html",
+   "plainPath": "plain/prediction/p-reddit-bf16.txt"
+  },
+  {
+   "id": "p-reddit-bf25",
+   "claim": "u/Express_Composer_338: Elon Musk buys TikTok from Chinese officials, with a content overhaul to follow",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2025-01-14",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-reddit-bf25.html",
+   "plainPath": "plain/prediction/p-reddit-bf25.txt"
+  },
+  {
+   "id": "p-reddit-bf21",
+   "claim": "u/Sad_Lavishness_1225: Trump will be president in January 2025, naming 25 January",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2024-01-15",
+   "windowEnd": "2025-01-25",
+   "path": "prediction/p-reddit-bf21.html",
+   "plainPath": "plain/prediction/p-reddit-bf21.txt"
+  },
+  {
    "id": "p-peru-bf24",
    "claim": "March 2025 is a power month: Venus and Mercury retrograde, a full moon total lunar eclipse, a two-week eclipse doorway, a super new moon solar eclipse, the equinox, and Neptune into Aries",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -2861,6 +3511,19 @@
    "windowEnd": "2026-08-04",
    "path": "prediction/p-farsight-bf29.html",
    "plainPath": "plain/prediction/p-farsight-bf29.txt"
+  },
+  {
+   "id": "p-reddit-bf24",
+   "claim": "u/ghosting012: a tsunami in July 2025, no place named (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "sourceId": "redditpredictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2025-01-02",
+   "windowEnd": "2025-07-31",
+   "path": "prediction/p-reddit-bf24.html",
+   "plainPath": "plain/prediction/p-reddit-bf24.txt"
   },
   {
    "id": "p-peru-bf25",
@@ -3901,6 +4564,32 @@
    "windowEnd": "2026-10-01",
    "path": "prediction/p-obsidian-bf02.html",
    "plainPath": "plain/prediction/p-obsidian-bf02.txt"
+  },
+  {
+   "id": "p-reddit-bf27",
+   "claim": "u/Psychic_Man (r/remoteviewing): ARV session says SPY closes down tomorrow",
+   "source": "Reddit r/remoteviewing",
+   "sourceId": "redditremoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2026-10-28",
+   "windowEnd": "2026-10-29",
+   "path": "prediction/p-reddit-bf27.html",
+   "plainPath": "plain/prediction/p-reddit-bf27.txt"
+  },
+  {
+   "id": "p-reddit-bf28",
+   "claim": "u/Psychic_Man (r/remoteviewing): ARV sessions conflict, but SPY seems to close up tomorrow",
+   "source": "Reddit r/remoteviewing",
+   "sourceId": "redditremoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2026-10-29",
+   "windowEnd": "2026-10-30",
+   "path": "prediction/p-reddit-bf28.html",
+   "plainPath": "plain/prediction/p-reddit-bf28.txt"
   },
   {
    "id": "h-bepi-2026",
@@ -6509,6 +7198,39 @@
    "partials": 6,
    "pending": 7,
    "path": "forecaster/darkpredictions.html"
+  },
+  {
+   "id": "ndc",
+   "name": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "total": 25,
+   "hits": 0,
+   "misses": 10,
+   "partials": 4,
+   "pending": 0,
+   "path": "forecaster/ndc.html"
+  },
+  {
+   "id": "redditpredictions",
+   "name": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "total": 25,
+   "hits": 2,
+   "misses": 18,
+   "partials": 4,
+   "pending": 0,
+   "path": "forecaster/redditpredictions.html"
+  },
+  {
+   "id": "redditremoteviewing",
+   "name": "Reddit r/remoteviewing",
+   "lane": "PSYCHIC",
+   "total": 3,
+   "hits": 1,
+   "misses": 2,
+   "partials": 0,
+   "pending": 0,
+   "path": "forecaster/redditremoteviewing.html"
   }
  ],
  "editions": [
