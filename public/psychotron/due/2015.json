@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2015",
  "key": "2015",
- "count": 1,
+ "count": 3,
  "predictions": [
   {
    "id": "st-tetlock-gjp",
@@ -12,6 +12,26 @@
    "verdictPlain": "Came true",
    "windowEnd": "2015-12-31",
    "path": "prediction/st-tetlock-gjp.html"
+  },
+  {
+   "id": "p-irva-bf03",
+   "claim": "Project Firefly (APP): a yearlong ARV project to create wealth aggressively on FOREX using Kelly wagering, assuming a 60 percent base hit rate, would grow pooled investor funds",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2015-12-31",
+   "path": "prediction/p-irva-bf03.html"
+  },
+  {
+   "id": "p-irva-bf02",
+   "claim": "APP group Winner Winner Chicken Dinner (WWC), manager Scott Williams: 90 percent hit rate over its last 25 non-pass sessions as 2015 ended, cumulative almost 72 percent over more than 100 sessions, beating Rosenblatt's long-standing 80 percent goal",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2015-12-31",
+   "path": "prediction/p-irva-bf02.html"
   }
  ]
 }

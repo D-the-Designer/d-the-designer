@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-12",
  "key": "2026-12",
- "count": 40,
+ "count": 45,
  "predictions": [
   {
    "id": "p-ndc-bf24",
@@ -284,6 +284,16 @@
    "path": "prediction/p-obsidian-bf01.html"
   },
   {
+   "id": "p-irva-bf07",
+   "claim": "Jon Knowles (APP-associated, co-author of Associative Remote Viewing): binary ARV success rates in APP fell from about 60 percent to about 51 percent over time, while unitary ARV shows about 60 percent across roughly 175 trials",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-irva-bf07.html"
+  },
+  {
    "id": "h-bepi-2026",
    "claim": "BepiColombo (ESA/JAXA, launched 2018) enters orbit around Mercury",
    "source": "ESA",
@@ -372,6 +382,46 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2026-12-10",
    "path": "prediction/p-threads-mrpool-starlink.html"
+  },
+  {
+   "id": "p-socialrv-bf01",
+   "claim": "Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows",
+   "source": "Social RV",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf01.html"
+  },
+  {
+   "id": "p-socialrv-bf02",
+   "claim": "Social RV platform: standout viewers beat chance individually, led by Viewer1111 at 66.4 percent top-half over 6,051 sessions, among 163 viewers with at least 20 judged sessions, as read 2026-12-12",
+   "source": "Social RV",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf02.html"
+  },
+  {
+   "id": "p-socialrv-bf03",
+   "claim": "Social RV: the platform is the largest open community of remote viewers online, 6,000+ users, 15,000+ sessions, 300+ targets, $200k+ funded toward psi research, as read 2026-12-12",
+   "source": "Social RV",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf03.html"
+  },
+  {
+   "id": "p-socialrv-bf04",
+   "claim": "Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12",
+   "source": "Social RV",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf04.html"
   },
   {
    "id": "stk-consensus-2026",

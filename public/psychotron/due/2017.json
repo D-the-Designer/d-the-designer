@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2017",
  "key": "2017",
- "count": 20,
+ "count": 21,
  "predictions": [
+  {
+   "id": "p-irva-bf04",
+   "claim": "Applied Precognition Project Institute (APPI), via Rosenblatt: funds under management produced annualized returns of 63 percent in 2015, 155 percent in 2016 and 22 percent in 2017 using all precogs, averaging 215 percent for best performers only",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-irva-bf04.html"
+  },
   {
    "id": "p-reddit-bf04",
    "claim": "u/RightClickSaveWorld: Marco Rubio becomes president from the 2016 election, via one of three scenarios (political analysis, no psychic origin stated)",

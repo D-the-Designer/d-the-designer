@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016",
  "key": "2016",
- "count": 37,
+ "count": 38,
  "predictions": [
   {
    "id": "p-mayell-bf02",
@@ -62,6 +62,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2016-12-31",
    "path": "prediction/p-peru-bf02.html"
+  },
+  {
+   "id": "p-irva-bf01",
+   "claim": "APP umbrella groups, reported by Rosenblatt: overall ARV hit rate of 62 percent across APP groups, highly significant, as of 2016, with 300 members at the time",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-irva-bf01.html"
   },
   {
    "id": "p-ndc-bf07",

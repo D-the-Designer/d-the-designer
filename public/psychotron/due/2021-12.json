@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2021-12",
  "key": "2021-12",
- "count": 6,
+ "count": 7,
  "predictions": [
   {
    "id": "x-turchin-2010",
@@ -32,6 +32,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2021-12-31",
    "path": "prediction/p-hp-bf37.html"
+  },
+  {
+   "id": "p-irva-bf06",
+   "claim": "APP ARV trials, rater reliability study (Katz, Grgic, Tressoldi, Fendley): judging is the weak joint in ARV, with nine judges in 100 percent agreement in only 6 of 86 completed trials with 220 transcripts (6.9 percent), and experienced judges obtaining significantly higher hit rates",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-irva-bf06.html"
   },
   {
    "id": "p-farsight-bf17",

@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2011",
  "key": "2011",
- "count": 2,
+ "count": 3,
  "predictions": [
+  {
+   "id": "p-irva-bf08",
+   "claim": "Greg Kolodziejzyk, cited throughout APP reporting: a 13-year single-operator ARV experiment (1998 to 2011) achieved 52.65 percent correct over 5,677 trials (z = 4.0), 60.3 percent of 285 project questions correct, and 60 percent of 181 capital-risked trades profitable for about $146,587 profit",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2011-09-26",
+   "path": "prediction/p-irva-bf08.html"
+  },
   {
    "id": "p-camping-1",
    "claim": "The Rapture and end of the world occur on 21 May 2011",

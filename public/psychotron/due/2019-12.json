@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2019-12",
  "key": "2019-12",
- "count": 17,
+ "count": 18,
  "predictions": [
   {
    "id": "p-hp-bf15",
@@ -122,6 +122,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2019-12-31",
    "path": "prediction/p-hp-bf26.html"
+  },
+  {
+   "id": "p-irva-bf05",
+   "claim": "APP Sublime RV group (Katz, Smith, Bulgatz, Graff, Lane): associative remote dreaming predicts sporting outcomes above chance, 17 hits in 28 group predictions over a year-long double-blind study, monetary gain a little under 400 percent of initial stake",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-irva-bf05.html"
   },
   {
    "id": "p-hp-bf27",

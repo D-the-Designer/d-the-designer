@@ -81,7 +81,7 @@
   },
   {
    "year": "2011",
-   "count": 2,
+   "count": 3,
    "path": "due/2011.html",
    "jsonPath": "due/2011.json"
   },
@@ -93,19 +93,19 @@
   },
   {
    "year": "2015",
-   "count": 1,
+   "count": 3,
    "path": "due/2015.html",
    "jsonPath": "due/2015.json"
   },
   {
    "year": "2016",
-   "count": 37,
+   "count": 38,
    "path": "due/2016.html",
    "jsonPath": "due/2016.json"
   },
   {
    "year": "2017",
-   "count": 20,
+   "count": 21,
    "path": "due/2017.html",
    "jsonPath": "due/2017.json"
   },
@@ -117,7 +117,7 @@
   },
   {
    "year": "2019",
-   "count": 24,
+   "count": 25,
    "path": "due/2019.html",
    "jsonPath": "due/2019.json"
   },
@@ -129,7 +129,7 @@
   },
   {
    "year": "2021",
-   "count": 12,
+   "count": 13,
    "path": "due/2021.html",
    "jsonPath": "due/2021.json"
   },
@@ -159,7 +159,7 @@
   },
   {
    "year": "2026",
-   "count": 92,
+   "count": 97,
    "path": "due/2026.html",
    "jsonPath": "due/2026.json"
   },
@@ -388,6 +388,12 @@
    "jsonPath": "due/2011-05.json"
   },
   {
+   "month": "2011-09",
+   "count": 1,
+   "path": "due/2011-09.html",
+   "jsonPath": "due/2011-09.json"
+  },
+  {
    "month": "2011-10",
    "count": 1,
    "path": "due/2011-10.html",
@@ -401,7 +407,7 @@
   },
   {
    "month": "2015-12",
-   "count": 1,
+   "count": 3,
    "path": "due/2015-12.html",
    "jsonPath": "due/2015-12.json"
   },
@@ -467,7 +473,7 @@
   },
   {
    "month": "2016-12",
-   "count": 14,
+   "count": 15,
    "path": "due/2016-12.html",
    "jsonPath": "due/2016-12.json"
   },
@@ -503,7 +509,7 @@
   },
   {
    "month": "2017-12",
-   "count": 11,
+   "count": 12,
    "path": "due/2017-12.html",
    "jsonPath": "due/2017-12.json"
   },
@@ -581,7 +587,7 @@
   },
   {
    "month": "2019-12",
-   "count": 17,
+   "count": 18,
    "path": "due/2019-12.html",
    "jsonPath": "due/2019-12.json"
   },
@@ -659,7 +665,7 @@
   },
   {
    "month": "2021-12",
-   "count": 6,
+   "count": 7,
    "path": "due/2021-12.html",
    "jsonPath": "due/2021-12.json"
   },
@@ -845,7 +851,7 @@
   },
   {
    "month": "2026-12",
-   "count": 40,
+   "count": 45,
    "path": "due/2026-12.html",
    "jsonPath": "due/2026-12.json"
   },
