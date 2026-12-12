@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2030",
  "key": "2030",
- "count": 14,
+ "count": 17,
  "predictions": [
   {
    "id": "s-vinge-2030",
@@ -12,6 +12,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2030-12-31",
    "path": "prediction/s-vinge-2030.html"
+  },
+  {
+   "id": "p-peru-bf12",
+   "claim": "Covid-19 in 2020 is only a soft opening to something much bigger, a hard opening still to come, in a decade of more change than the past 10,000 years",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-peru-bf12.html"
   },
   {
    "id": "x-turchin-endtimes",
@@ -62,6 +72,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2030-12-31",
    "path": "prediction/f-kivalina.html"
+  },
+  {
+   "id": "p-hp-bf55",
+   "claim": "NATO weakens and a new world policing body may emerge around 2030; Trump may seek a third term under emergency powers in 2026",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-hp-bf55.html"
+  },
+  {
+   "id": "p-peru-bf28",
+   "claim": "On Monday 29 June 2026 the Large Hadron Collider at CERN will shut down for four years for upgrade, concluding the Jupiter cycle, and with the LHC off time may feel slower and spiritual connection will increase",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2030-06-30",
+   "path": "prediction/p-peru-bf28.html"
   },
   {
    "id": "x-turchin-psi2030",

@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2021-12",
  "key": "2021-12",
- "count": 4,
+ "count": 6,
  "predictions": [
   {
    "id": "x-turchin-2010",
@@ -12,6 +12,26 @@
    "verdictPlain": "Came true",
    "windowEnd": "2021-12-31",
    "path": "prediction/x-turchin-2010.html"
+  },
+  {
+   "id": "p-hp-bf33",
+   "claim": "War between Saudi Arabia and Iran in 2020 to 2021, with an American aircraft carrier struck by a missile",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-hp-bf33.html"
+  },
+  {
+   "id": "p-hp-bf37",
+   "claim": "Another tsunami in Japan in 2021, and earthquakes rock the Himalayas, Iran and America",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-hp-bf37.html"
   },
   {
    "id": "p-farsight-bf17",

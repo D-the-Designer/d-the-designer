@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2022-06",
  "key": "2022-06",
- "count": 3,
+ "count": 4,
  "predictions": [
+  {
+   "id": "p-peru-bf16",
+   "claim": "With the Pentagon UFO report due 25 June 2021, media coverage of otherworldly phenomena is ramping up and the world will slowly open up to extraterrestrial life in the months to come",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2022-06-30",
+   "path": "prediction/p-peru-bf16.html"
+  },
   {
    "id": "p-farsight-bf20",
    "claim": "June 2022 includes mass livestock deaths from heat (Shantae, Human News)",

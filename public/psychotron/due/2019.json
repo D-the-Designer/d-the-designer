@@ -1,8 +1,38 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2019",
  "key": "2019",
- "count": 11,
+ "count": 22,
  "predictions": [
+  {
+   "id": "p-hp-bf03",
+   "claim": "Britain votes to leave the EU and then actually leaves, on a timetable years ahead of the real one",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-03-29",
+   "path": "prediction/p-hp-bf03.html"
+  },
+  {
+   "id": "p-peru-bf04",
+   "claim": "From Dec 2017 until Oct 2019, people will continue to be exposed and brought to justice worldwide for sexual offences, as Jupiter in Scorpio drives truth about sexuality and equality",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-10-31",
+   "path": "prediction/p-peru-bf04.html"
+  },
+  {
+   "id": "p-hp-bf15",
+   "claim": "Denmark and Italy pull out of the EU as the euro crashes, late 2018 into 2019, with riots",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf15.html"
+  },
   {
    "id": "s-kurzweil-lifeexp",
    "claim": "Life expectancy reaches about 100 years by 2019 (The Age of Spiritual Machines, 1999)",
@@ -64,6 +94,76 @@
    "path": "prediction/p-mayell-bf40.html"
   },
   {
+   "id": "p-hp-bf20",
+   "claim": "Theresa May is there till March 2019, not beyond, and does not survive Brexit",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-03-31",
+   "path": "prediction/p-hp-bf20.html"
+  },
+  {
+   "id": "p-hp-bf21",
+   "claim": "David Davis defeats Boris Johnson in a close inner-party fight and eventually becomes prime minister",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf21.html"
+  },
+  {
+   "id": "p-hp-bf22",
+   "claim": "Angela Merkel's position becomes untenable and she resigns in 2019",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf22.html"
+  },
+  {
+   "id": "p-hp-bf23",
+   "claim": "Narendra Modi is re-elected prime minister of India in 2019 with his majority sustained",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf23.html"
+  },
+  {
+   "id": "p-hp-bf24",
+   "claim": "Hard Brexit happens in 2019 with a last-minute deal, initial port chaos then quick recovery, pound soars, housing boom",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf24.html"
+  },
+  {
+   "id": "p-hp-bf25",
+   "claim": "Exceptionally big bush fires cause chaos in Australia in 2019, Canberra most affected",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf25.html"
+  },
+  {
+   "id": "p-hp-bf26",
+   "claim": "Trump gets sick in 2019, possibly a perforated bowel, serious but not life-threatening, briefly unable to work",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf26.html"
+  },
+  {
    "id": "p-mayell-bf38",
    "claim": "A shooting at a masked ball, end of October 2019 (reader Andrew Posey)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -72,6 +172,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2019-10-31",
    "path": "prediction/p-mayell-bf38.html"
+  },
+  {
+   "id": "p-hp-bf27",
+   "claim": "Another UK election late in 2019, Conservatives win, with the rise of a new political party",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-hp-bf27.html"
   },
   {
    "id": "p-mayell-bf31",

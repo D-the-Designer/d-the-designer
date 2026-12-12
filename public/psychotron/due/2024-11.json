@@ -1,8 +1,48 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2024-11",
  "key": "2024-11",
- "count": 3,
+ "count": 7,
  "predictions": [
+  {
+   "id": "p-hp-bf44",
+   "claim": "Something dark happens to Joe Biden and he is pulled from power close to the 2024 election",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf44.html"
+  },
+  {
+   "id": "p-hp-bf45",
+   "claim": "An attempt on a presidential candidate's life in 2024",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf45.html"
+  },
+  {
+   "id": "p-peru-bf20",
+   "claim": "The 2024 US election will be a contentious energy period spurred by peaking solar maximum",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2024-11-30",
+   "path": "prediction/p-peru-bf20.html"
+  },
+  {
+   "id": "p-hp-bf43",
+   "claim": "Trump wins the November 2024 US election",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf43.html"
+  },
   {
    "id": "g-theo-trump",
    "claim": "The 2024 US presidential election: Donald Trump wins the Electoral College \u2014 Th\u00e9o's bet, built from August 2024 across multiple Polymarket accounts, tens of millions of dollars, after his own commissioned 'who will your neighbour vote for?' polls said the standard polls were missing Trump voters",

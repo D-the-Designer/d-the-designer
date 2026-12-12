@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2018-12",
  "key": "2018-12",
- "count": 10,
+ "count": 18,
  "predictions": [
   {
    "id": "p-mayell-bf16",
@@ -12,6 +12,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf16.html"
+  },
+  {
+   "id": "p-hp-bf11",
+   "claim": "Prince Harry and Meghan Markle announce their engagement",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf11.html"
   },
   {
    "id": "p-mayell-bf22",
@@ -84,6 +94,66 @@
    "path": "prediction/p-mayell-bf30.html"
   },
   {
+   "id": "p-hp-bf12",
+   "claim": "Mount Vesuvius erupts and Naples is evacuated in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf12.html"
+  },
+  {
+   "id": "p-hp-bf13",
+   "claim": "Kim Jong-un is deposed by his own people in 2018, goes missing, rumoured in China",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf13.html"
+  },
+  {
+   "id": "p-hp-bf14",
+   "claim": "Terrorists make an airborne chemical-weapon drone attack on a European capital, London or Berlin, in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf14.html"
+  },
+  {
+   "id": "p-hp-bf16",
+   "claim": "A US warship is sunk by a mine or terrorist operation in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf16.html"
+  },
+  {
+   "id": "p-hp-bf18",
+   "claim": "The US rents nuclear weapons to Japan, or Japan hires American missile defence, in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf18.html"
+  },
+  {
+   "id": "p-hp-bf19",
+   "claim": "World flu epidemic in 2018, possibly linked to biological warfare by North Korea or terrorists",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf19.html"
+  },
+  {
    "id": "p-mayell-bf24",
    "claim": "More lava fire in Hawaii, then another volcano, one in Italy, and Yellowstone rumblings, from May 2018 (reader Christina)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -92,6 +162,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf24.html"
+  },
+  {
+   "id": "p-hp-bf17",
+   "claim": "An attempt to impeach Trump in mid-2018 fails and he becomes more popular",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf17.html"
   },
   {
    "id": "p-mayell-bf26",

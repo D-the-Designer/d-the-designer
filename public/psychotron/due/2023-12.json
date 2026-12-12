@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2023-12",
  "key": "2023-12",
- "count": 1,
+ "count": 5,
  "predictions": [
   {
    "id": "h-un-india",
@@ -12,6 +12,46 @@
    "verdictPlain": "Came true",
    "windowEnd": "2023-12-31",
    "path": "prediction/h-un-india.html"
+  },
+  {
+   "id": "p-hp-bf39",
+   "claim": "Putin loses power, possibly dies of a tumour, in 2023",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2023-12-31",
+   "path": "prediction/p-hp-bf39.html"
+  },
+  {
+   "id": "p-hp-bf41",
+   "claim": "Conflict over Taiwan in 2023, triggered by an accidental collision of planes or submarines, escalating towards world war",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2023-12-31",
+   "path": "prediction/p-hp-bf41.html"
+  },
+  {
+   "id": "p-hp-bf42",
+   "claim": "Global food shortages and famine in the third world in 2023, with crop failures and cattle illness, as the year's most important prediction",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2023-12-31",
+   "path": "prediction/p-hp-bf42.html"
+  },
+  {
+   "id": "p-hp-bf40",
+   "claim": "Russia uses a dirty bomb or fakes a nuclear release at a power station, around Dec 2023",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2023-12-31",
+   "path": "prediction/p-hp-bf40.html"
   }
  ]
 }

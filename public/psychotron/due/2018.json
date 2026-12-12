@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2018",
  "key": "2018",
- "count": 13,
+ "count": 23,
  "predictions": [
   {
    "id": "p-mayell-bf16",
@@ -12,6 +12,36 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf16.html"
+  },
+  {
+   "id": "p-hp-bf11",
+   "claim": "Prince Harry and Meghan Markle announce their engagement",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf11.html"
+  },
+  {
+   "id": "p-hp-bf07",
+   "claim": "Kim Jong-un falls from power around Dec 2017 to Jan 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-01-31",
+   "path": "prediction/p-hp-bf07.html"
+  },
+  {
+   "id": "p-hp-bf09",
+   "claim": "Worldwide flu-like epidemic from Dec 2017 into mid-2018, attacking the immune system and killing many in the third world",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-06-30",
+   "path": "prediction/p-hp-bf09.html"
   },
   {
    "id": "p-mayell-bf22",
@@ -94,6 +124,66 @@
    "path": "prediction/p-farsight-bf12.html"
   },
   {
+   "id": "p-hp-bf12",
+   "claim": "Mount Vesuvius erupts and Naples is evacuated in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf12.html"
+  },
+  {
+   "id": "p-hp-bf13",
+   "claim": "Kim Jong-un is deposed by his own people in 2018, goes missing, rumoured in China",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf13.html"
+  },
+  {
+   "id": "p-hp-bf14",
+   "claim": "Terrorists make an airborne chemical-weapon drone attack on a European capital, London or Berlin, in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf14.html"
+  },
+  {
+   "id": "p-hp-bf16",
+   "claim": "A US warship is sunk by a mine or terrorist operation in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf16.html"
+  },
+  {
+   "id": "p-hp-bf18",
+   "claim": "The US rents nuclear weapons to Japan, or Japan hires American missile defence, in 2018",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf18.html"
+  },
+  {
+   "id": "p-hp-bf19",
+   "claim": "World flu epidemic in 2018, possibly linked to biological warfare by North Korea or terrorists",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf19.html"
+  },
+  {
    "id": "p-farsight-bf13",
    "claim": "Mid 2018 lead events, windows April to July 2018 (Farsight viewers, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -112,6 +202,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf24.html"
+  },
+  {
+   "id": "p-hp-bf17",
+   "claim": "An attempt to impeach Trump in mid-2018 fails and he becomes more popular",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-hp-bf17.html"
   },
   {
    "id": "p-farsight-bf14",

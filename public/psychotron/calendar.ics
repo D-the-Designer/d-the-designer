@@ -189,6 +189,24 @@ SUMMARY:Check: A huge cyclone in the Texas panhandle\, 2016
 DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf09.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf01@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161108
+SUMMARY:Check: Jeb Bush wins the US presidency\, then is forced to quit through illness
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf01@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161231
+SUMMARY:Check: Throughout 2016 there will likely be an increase in deaths of major creative artists\, in a 9 Universal Year of completio
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf02@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161231
+SUMMARY:Check: 2016 is a year of completion wrapping up what began in 2008\; people will tie up loose ends and prepare for the new
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf02.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf01@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20160207
 SUMMARY:Check: The Denver Broncos win the Super Bowl\, February 2016 (Mayell)
@@ -205,6 +223,12 @@ UID:p-farsight-bf01@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20160630
 SUMMARY:Check: June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire\, Time-Cross)
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf03@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20190329
+SUMMARY:Check: Britain votes to leave the EU and then actually leaves\, on a timetable years ahead of the real one
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf03.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-farsight-bf02@d-the-designer.com/psychotron
@@ -253,6 +277,12 @@ UID:st-silver-2016@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20161108
 SUMMARY:Check: The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning — far higher tha
 DESCRIPTION:Nate Silver — Silver Bulletin — Partly right. https://d-the-designer.com/psychotron/prediction/st-silver-2016.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf02@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20210120
+SUMMARY:Check: Revised call: Donald Trump wins the US election but becomes ill and is forced to quit
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf02.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf07@d-the-designer.com/psychotron
@@ -333,6 +363,36 @@ SUMMARY:Check: January 2017 lead event\, from December 2016 sessions (Farsight v
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf08.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf05@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Hillary Clinton resigns from politics after documents reveal corruption (2017 list)
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf06@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Denmark and Italy pull out of the EU as the euro crashes in 2017
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf06.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf08@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Large fire at the UK Houses of Parliament in 2017
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf08.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf10@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Assassination and kidnap attempt on the Pope at the Vatican in 2017\, with Swiss guards killed
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf03@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: 2017\, a 1 Universal Year\, lays a foundation the globe will grow from over the next nine years\; the cycle culminates in 2
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf03.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf14@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20210120
 SUMMARY:Check: A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham)
@@ -357,10 +417,46 @@ SUMMARY:Check: A 2017 month's lead event is a major hurricane and flood disaster
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf10.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-peru-bf05@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170930
+SUMMARY:Check: August 2017 was a power month in which the universe shifted when the energy wave from a neutron-star collision impacted 
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf05.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-farsight-bf11@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20171231
 SUMMARY:Check: Late 2017 lead events include mass-casualty shooting violence (Farsight viewers\, Time-Cross)
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf04@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Post-Brexit UK economy thrives\, with a strong pound and a weak euro
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf04.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf11@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Prince Harry and Meghan Markle announce their engagement
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf07@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20180131
+SUMMARY:Check: Kim Jong-un falls from power around Dec 2017 to Jan 2018
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf07.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf09@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20180630
+SUMMARY:Check: Worldwide flu-like epidemic from Dec 2017 into mid-2018\, attacking the immune system and killing many in the third world
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf09.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf04@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191031
+SUMMARY:Check: From Dec 2017 until Oct 2019\, people will continue to be exposed and brought to justice worldwide for sexual offences\, a
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf04.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf21@d-the-designer.com/psychotron
@@ -417,6 +513,48 @@ SUMMARY:Check: Early 2018 lead events\, windows January to March 2018 (Farsight 
 DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf12.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf12@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Mount Vesuvius erupts and Naples is evacuated in 2018
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf12.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf13@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Kim Jong-un is deposed by his own people in 2018\, goes missing\, rumoured in China
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf14@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Terrorists make an airborne chemical-weapon drone attack on a European capital\, London or Berlin\, in 2018
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf14.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf16@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: A US warship is sunk by a mine or terrorist operation in 2018
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf16.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf18@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: The US rents nuclear weapons to Japan\, or Japan hires American missile defence\, in 2018
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf18.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf19@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: World flu epidemic in 2018\, possibly linked to biological warfare by North Korea or terrorists
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf19.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf06@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20291231
+SUMMARY:Check: Solar Cycle 25 is due to hit maximum in the late 2020s\, so there is no clear run for financial markets until then
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Did not happen. https://d-the-designer.com/psychotron/prediction/p-peru-bf06.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-farsight-bf13@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20180731
 SUMMARY:Check: Mid 2018 lead events\, windows April to July 2018 (Farsight viewers\, Time-Cross)
@@ -427,6 +565,24 @@ UID:p-mayell-bf24@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20181231
 SUMMARY:Check: More lava fire in Hawaii\, then another volcano\, one in Italy\, and Yellowstone rumblings\, from May 2018 (reader Christina
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf24.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf17@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: An attempt to impeach Trump in mid-2018 fails and he becomes more popular
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf17.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf08@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: 2020 truly is the dawning of the Age of Aquarius\; from mid-2018 until late 2020 people may face many personal challenges
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf08.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf15@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Denmark and Italy pull out of the EU as the euro crashes\, late 2018 into 2019\, with riots
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf15.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-farsight-bf14@d-the-designer.com/psychotron
@@ -483,6 +639,54 @@ SUMMARY:Check: Trump becomes quiet\, perhaps sick\, in 2019\; Mueller winds down
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf40.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf20@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20190331
+SUMMARY:Check: Theresa May is there till March 2019\, not beyond\, and does not survive Brexit
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf20.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf21@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: David Davis defeats Boris Johnson in a close inner-party fight and eventually becomes prime minister
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf22@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Angela Merkel's position becomes untenable and she resigns in 2019
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf22.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf23@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Narendra Modi is re-elected prime minister of India in 2019 with his majority sustained
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf24@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Hard Brexit happens in 2019 with a last-minute deal\, initial port chaos then quick recovery\, pound soars\, housing boom
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf24.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf25@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Exceptionally big bush fires cause chaos in Australia in 2019\, Canberra most affected
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf25.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Trump gets sick in 2019\, possibly a perforated bowel\, serious but not life-threatening\, briefly unable to work
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf09@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A 5D New Earth energy template came online in June 2019\, raising personal responsibility in every soul\, ahead of the 202
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf09.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf38@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20191031
 SUMMARY:Check: A shooting at a masked ball\, end of October 2019 (reader Andrew Posey)
@@ -493,6 +697,12 @@ UID:p-mayell-bf41@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20201231
 SUMMARY:Check: A major game-changing crash in late 2019/2020\, paradigm-shifting and economically very difficult\, prompting migration fr
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf41.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Another UK election late in 2019\, Conservatives win\, with the rise of a new political party
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf31@d-the-designer.com/psychotron
@@ -603,6 +813,72 @@ SUMMARY:Check: United Airlines declares bankruptcy again\, 2020 (reader Baba)
 DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf54.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201103
+SUMMARY:Check: Trump is re-elected in 2020\, taking unexpected states such as Florida
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf29@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200831
+SUMMARY:Check: Elizabeth Warren is the Democratic presidential contender in 2020\; Biden is discredited by scandal or drops out of the p
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf29.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf30@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Boris Johnson marries Carrie Symonds\, with the announcement in the New Year 2020
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf30.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf31@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Meghan Markle has a baby in 2020
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf31.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf32@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Revolution in China in 2020\, with riots sweeping the mainland
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf32.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf33@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: War between Saudi Arabia and Iran in 2020 to 2021\, with an American aircraft carrier struck by a missile
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf33.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf34@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A member of the British royal family dies in 2020\, and Prince Charles is hit by an egg
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf34.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf10@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: The Australian bushfires of late 2019 to Jan 2020 are a global heart-opening wake-up call with a flow-on effect\; authent
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf11@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20210331
+SUMMARY:Check: March to June 2020 will be among the most intense and testing months\; June to Sept 2020 will ease slightly\; Sept 2020 to
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf13@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Spirituality is about to go mainstream and empaths will be looked to for soul leadership in the months and decades to co
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf12@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: Covid-19 in 2020 is only a soft opening to something much bigger\, a hard opening still to come\, in a decade of more chan
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Still to come. https://d-the-designer.com/psychotron/prediction/p-peru-bf12.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf45@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20200430
 SUMMARY:Check: An important bug is being studied in a lab\, April 2020 (reader Karen)
@@ -621,16 +897,64 @@ SUMMARY:Check: Each month in 2020 brings a major extraterrestrial event affectin
 DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf16.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-peru-bf15@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200930
+SUMMARY:Check: Seven planetary retrogrades occur in Sept 2020: Jupiter\, Pluto\, Chiron\, Saturn\, Uranus\, Neptune and Mars
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-bf15.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf55@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20201031
 SUMMARY:Check: Halloween is cancelled\, October 2020 (reader Baba)
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf55.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-peru-bf14@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Around the 3 Nov 2020 US election\, postal voting will be huge\, polls will vary day to day\, counting could be delayed\, an
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf14.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-farsight-bf26@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20201231
 SUMMARY:Check: December 2020 lead events\, from a six-viewer episode (Farsight viewers\, Human News)
 DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf07@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Jupiter and Saturn will meet in Aquarius in Dec 2020\, a 20-year pairing\, the only conjunction of its type until 2159
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-bf07.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf36@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20221231
+SUMMARY:Check: Two more new viral outbreaks\, different viruses\, possibly from China\, manageable\, in the coming months and years
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf36.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf37@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: Another tsunami in Japan in 2021\, and earthquakes rock the Himalayas\, Iran and America
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf37.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf17@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20401231
+SUMMARY:Check: 2021 to 2040 are bridging years in which the old guard dismantles\, with disruption and inspiring newness\, dimensions thi
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Still to come. https://d-the-designer.com/psychotron/prediction/p-peru-bf17.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf35@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20210831
+SUMMARY:Check: The world returns to normality about summer 2021\, with air travel restored
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf16@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220630
+SUMMARY:Check: With the Pentagon UFO report due 25 June 2021\, media coverage of otherworldly phenomena is ramping up and the world will
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf16.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-farsight-bf25@d-the-designer.com/psychotron
@@ -675,6 +999,12 @@ SUMMARY:Check: December 2021 includes a major industrial explosion destroying a 
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf19.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf38@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20221231
+SUMMARY:Check: Russia takes some moves against Ukraine in 2022 and Britain is drawn into a new conflict
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf38.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-farsight-bf23@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20220331
 SUMMARY:Check: March 2022 is dominated by evacuations and refugee flows from a war (Shantae\, Human News)
@@ -711,10 +1041,34 @@ SUMMARY:Check: India surpasses China as the world's most populous country
 DESCRIPTION:UN Population Division — Came true. https://d-the-designer.com/psychotron/prediction/h-un-india.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf39@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20231231
+SUMMARY:Check: Putin loses power\, possibly dies of a tumour\, in 2023
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf39.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf41@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20231231
+SUMMARY:Check: Conflict over Taiwan in 2023\, triggered by an accidental collision of planes or submarines\, escalating towards world war
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf41.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf42@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20231231
+SUMMARY:Check: Global food shortages and famine in the third world in 2023\, with crop failures and cattle illness\, as the year's most i
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Too vague. https://d-the-designer.com/psychotron/prediction/p-hp-bf42.html
+END:VEVENT
+BEGIN:VEVENT
 UID:x-turchin-endtimes@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20301231
 SUMMARY:Check: End Times (2023): US disintegration pressure persists through the 2020s until inequality and elite overproduction are ac
 DESCRIPTION:Peter Turchin / Cliodynamics — Still to come. https://d-the-designer.com/psychotron/prediction/x-turchin-endtimes.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf40@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20231231
+SUMMARY:Check: Russia uses a dirty bomb or fakes a nuclear release at a power station\, around Dec 2023
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf40.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-farsight-bf28@d-the-designer.com/psychotron
@@ -729,10 +1083,88 @@ SUMMARY:Check: UFOs and drones will show themselves more in 2024\, with larger c
 DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf30.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf44@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: Something dark happens to Joe Biden and he is pulled from power close to the 2024 election
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Partly right. https://d-the-designer.com/psychotron/prediction/p-hp-bf44.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf45@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: An attempt on a presidential candidate's life in 2024
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf45.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf46@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: Rishi Sunak ceases to be UK prime minister in 2024
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf46.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf47@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: A real cure for cancer is discovered in 2024\, working within three years\, tied to AI
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf47.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf48@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: Big earthquake all along the US west coast as far as Mexico City in 2024
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf48.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf49@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Harry and Meghan's relationship ultimately results in divorce\, with a 2025 divorce called in Oct 2024
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf49.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf19@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: There will be 5 eclipses in 2024\, the most impactful being the 8 Apr total solar eclipse\, the third total eclipse to cro
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Did not happen. https://d-the-designer.com/psychotron/prediction/p-peru-bf19.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf20@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241130
+SUMMARY:Check: The 2024 US election will be a contentious energy period spurred by peaking solar maximum
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Partly right. https://d-the-designer.com/psychotron/prediction/p-peru-bf20.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf22@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20440131
+SUMMARY:Check: In Jan 2024 Pluto begins its 20-year journey through Aquarius\, bringing unparalleled advances in science and technology 
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Still to come. https://d-the-designer.com/psychotron/prediction/p-peru-bf22.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf23@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Solar Cycle 25 is set to be one of the strongest of the past 100 years\, with two peaks\, one in 2024 and another in 2025\,
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Did not happen. https://d-the-designer.com/psychotron/prediction/p-peru-bf23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf21@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: The Russian election in March 2024 will be a deciding factor for the future of world peace
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Did not happen. https://d-the-designer.com/psychotron/prediction/p-peru-bf21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf18@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Solar Cycle 25 maximum\, estimated around 2025\, will more likely occur in mid-late 2024
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-bf18.html
+END:VEVENT
+BEGIN:VEVENT
 UID:sw-panel-sc25@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20260331
 SUMMARY:Check: NOAA/NASA/ISES Solar Cycle Prediction Panel (2019): Solar Cycle 25 peaks at a smoothed sunspot number of ~115 in July 20
 DESCRIPTION:NOAA SWPC — Solar Cycle Prediction Panel — Did not happen. https://d-the-designer.com/psychotron/prediction/sw-panel-sc25.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf43@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241105
+SUMMARY:Check: Trump wins the November 2024 US election
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf43.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g-theo-trump@d-the-designer.com/psychotron
@@ -819,10 +1251,46 @@ SUMMARY:Check: Technological unemployment rises rapidly as AI/automation displac
 DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-unemploy.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf50@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Pretty much full UFO and Area 51 disclosure is released under Trump in 2025
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf50.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf51@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: A rift between Trump and Elon Musk in 2025
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Came true. https://d-the-designer.com/psychotron/prediction/p-hp-bf51.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf52@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: Emmanuel Macron leaves politics abruptly in 2025
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf52.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf53@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20251231
+SUMMARY:Check: The USA will not put tariffs on the UK in 2025\; it will take tariffs away
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf53.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf24@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20250331
+SUMMARY:Check: March 2025 is a power month: Venus and Mercury retrograde\, a full moon total lunar eclipse\, a two-week eclipse doorway\, 
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-bf24.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-farsight-bf29@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20260804
 SUMMARY:Check: Unprecedented change in the United States and the world over the 15 months from May 2025 (Courtney Brown\, Spotlight)
 DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf29.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf25@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20250930
+SUMMARY:Check: Sept 2025 is one of the most powerful months of 2025\, with two eclipses opening profound doorways of change\; the 7 Sept 
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Too vague. https://d-the-designer.com/psychotron/prediction/p-peru-bf25.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-snap@d-the-designer.com/psychotron
@@ -1029,6 +1497,24 @@ SUMMARY:Check: IMF World Economic Outlook (October 2026): US real GDP growth of 
 DESCRIPTION:IMF — World Economic Outlook — Still to come. https://d-the-designer.com/psychotron/prediction/eco-imf-us2026.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-bf55@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Check: NATO weakens and a new world policing body may emerge around 2030\; Trump may seek a third term under emergency powers in
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Too vague. https://d-the-designer.com/psychotron/prediction/p-hp-bf55.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: 2026\, a 1 Universal Year after 2025's 9 year of endings\, is for solid foundations for a new nine-year cycle\, daily intui
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Still to come. https://d-the-designer.com/psychotron/prediction/p-peru-bf26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-peru-bf27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: 2026 has entered an age of exposure in the Aquarian era\; spirituality will be called to account and go mainstream\, with 
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Still to come. https://d-the-designer.com/psychotron/prediction/p-peru-bf27.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-satellite@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20260331
 SUMMARY:Check: 'A yellow sun is shining on a satellite — satellites in the news' (Seaholly\, Jan 2026)
@@ -1095,6 +1581,12 @@ SUMMARY:Check: The FIFA World Cup is hosted jointly in Canada\, Mexico and the U
 DESCRIPTION:FutureTimeline — Came true. https://d-the-designer.com/psychotron/prediction/f-wcup-hit.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-peru-bf28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20300630
+SUMMARY:Check: On Monday 29 June 2026 the Large Hadron Collider at CERN will shut down for four years for upgrade\, concluding the Jupit
+DESCRIPTION:Elizabeth Peru — The Tip-Off — Came true. https://d-the-designer.com/psychotron/prediction/p-peru-bf28.html
+END:VEVENT
+BEGIN:VEVENT
 UID:h-us-250@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20260704
 SUMMARY:Check: United States Semiquincentennial: 250th anniversary of independence\, 4 July 2026
@@ -1105,6 +1597,12 @@ UID:a-viz-anchor-uxn@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20260715
 SUMMARY:Check: COMPUTED ANCHOR: Uranus sextile Neptune\, exact 15 July 2026 (one of the golden-test aspects in the verification suite)
 DESCRIPTION:VIZIER — House Mundane Astrologer — Came true. https://d-the-designer.com/psychotron/prediction/a-viz-anchor-uxn.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-bf54@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260831
+SUMMARY:Check: A catastrophic gas cloud envelops northern Japan around August 2026
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Did not happen. https://d-the-designer.com/psychotron/prediction/p-hp-bf54.html
 END:VEVENT
 BEGIN:VEVENT
 UID:h-ecl-2026@d-the-designer.com/psychotron

@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2017-09",
  "key": "2017-09",
- "count": 1,
+ "count": 2,
  "predictions": [
   {
    "id": "p-farsight-bf10",
@@ -12,6 +12,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2017-09-30",
    "path": "prediction/p-farsight-bf10.html"
+  },
+  {
+   "id": "p-peru-bf05",
+   "claim": "August 2017 was a power month in which the universe shifted when the energy wave from a neutron-star collision impacted our solar system, followed in early Sept by two of the biggest X-class flares in a decade",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-09-30",
+   "path": "prediction/p-peru-bf05.html"
   }
  ]
 }

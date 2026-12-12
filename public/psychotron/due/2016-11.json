@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-11",
  "key": "2016-11",
- "count": 4,
+ "count": 5,
  "predictions": [
+  {
+   "id": "p-hp-bf01",
+   "claim": "Jeb Bush wins the US presidency, then is forced to quit through illness",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-11-08",
+   "path": "prediction/p-hp-bf01.html"
+  },
   {
    "id": "p-mayell-bf05",
    "claim": "A woman gets a massive vote, November 2016",

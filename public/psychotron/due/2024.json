@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2024",
  "key": "2024",
- "count": 5,
+ "count": 14,
  "predictions": [
   {
    "id": "x-howe-gate",
@@ -22,6 +22,96 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2024-12-31",
    "path": "prediction/p-farsight-bf30.html"
+  },
+  {
+   "id": "p-hp-bf44",
+   "claim": "Something dark happens to Joe Biden and he is pulled from power close to the 2024 election",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf44.html"
+  },
+  {
+   "id": "p-hp-bf45",
+   "claim": "An attempt on a presidential candidate's life in 2024",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf45.html"
+  },
+  {
+   "id": "p-hp-bf46",
+   "claim": "Rishi Sunak ceases to be UK prime minister in 2024",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-hp-bf46.html"
+  },
+  {
+   "id": "p-hp-bf47",
+   "claim": "A real cure for cancer is discovered in 2024, working within three years, tied to AI",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-hp-bf47.html"
+  },
+  {
+   "id": "p-hp-bf48",
+   "claim": "Big earthquake all along the US west coast as far as Mexico City in 2024",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-hp-bf48.html"
+  },
+  {
+   "id": "p-peru-bf19",
+   "claim": "There will be 5 eclipses in 2024, the most impactful being the 8 Apr total solar eclipse, the third total eclipse to cross mainland North America in 7 years",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-peru-bf19.html"
+  },
+  {
+   "id": "p-peru-bf20",
+   "claim": "The 2024 US election will be a contentious energy period spurred by peaking solar maximum",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2024-11-30",
+   "path": "prediction/p-peru-bf20.html"
+  },
+  {
+   "id": "p-peru-bf21",
+   "claim": "The Russian election in March 2024 will be a deciding factor for the future of world peace",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-peru-bf21.html"
+  },
+  {
+   "id": "p-hp-bf43",
+   "claim": "Trump wins the November 2024 US election",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2024-11-05",
+   "path": "prediction/p-hp-bf43.html"
   },
   {
    "id": "g-theo-trump",

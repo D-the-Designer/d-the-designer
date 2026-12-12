@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2020-12",
  "key": "2020-12",
- "count": 18,
+ "count": 28,
  "predictions": [
   {
    "id": "t-toffler-undersea",
@@ -34,6 +34,16 @@
    "path": "prediction/t-toffler-prosumer.html"
   },
   {
+   "id": "p-hp-bf04",
+   "claim": "Post-Brexit UK economy thrives, with a strong pound and a weak euro",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-hp-bf04.html"
+  },
+  {
    "id": "p-mayell-bf21",
    "claim": "Donald Trump will not be impeached; he may go quiet at the end of 2020",
    "source": "Jeanne Mayell + Read the Future group",
@@ -42,6 +52,26 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2020-12-31",
    "path": "prediction/p-mayell-bf21.html"
+  },
+  {
+   "id": "p-peru-bf08",
+   "claim": "2020 truly is the dawning of the Age of Aquarius; from mid-2018 until late 2020 people may face many personal challenges while wrapping up old patterns",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-peru-bf08.html"
+  },
+  {
+   "id": "p-peru-bf09",
+   "claim": "A 5D New Earth energy template came online in June 2019, raising personal responsibility in every soul, ahead of the 2020 transition",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-peru-bf09.html"
   },
   {
    "id": "p-mayell-bf41",
@@ -164,6 +194,56 @@
    "path": "prediction/p-mayell-bf54.html"
   },
   {
+   "id": "p-hp-bf30",
+   "claim": "Boris Johnson marries Carrie Symonds, with the announcement in the New Year 2020",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-hp-bf30.html"
+  },
+  {
+   "id": "p-hp-bf31",
+   "claim": "Meghan Markle has a baby in 2020",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-hp-bf31.html"
+  },
+  {
+   "id": "p-hp-bf32",
+   "claim": "Revolution in China in 2020, with riots sweeping the mainland",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-hp-bf32.html"
+  },
+  {
+   "id": "p-hp-bf34",
+   "claim": "A member of the British royal family dies in 2020, and Prince Charles is hit by an egg",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-hp-bf34.html"
+  },
+  {
+   "id": "p-peru-bf10",
+   "claim": "The Australian bushfires of late 2019 to Jan 2020 are a global heart-opening wake-up call with a flow-on effect; authenticity will be the mantra of 2020",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-peru-bf10.html"
+  },
+  {
    "id": "p-farsight-bf16",
    "claim": "Each month in 2020 brings a major extraterrestrial event affecting Earth humans, forecast a month ahead (Farsight viewers, ET News May to December 2020)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -174,6 +254,16 @@
    "path": "prediction/p-farsight-bf16.html"
   },
   {
+   "id": "p-peru-bf14",
+   "claim": "Around the 3 Nov 2020 US election, postal voting will be huge, polls will vary day to day, counting could be delayed, and Mercury turning direct on election day is good news for eventual clarity and a smooth, respectful transition",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-peru-bf14.html"
+  },
+  {
    "id": "p-farsight-bf26",
    "claim": "December 2020 lead events, from a six-viewer episode (Farsight viewers, Human News)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -182,6 +272,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2020-12-31",
    "path": "prediction/p-farsight-bf26.html"
+  },
+  {
+   "id": "p-peru-bf07",
+   "claim": "Jupiter and Saturn will meet in Aquarius in Dec 2020, a 20-year pairing, the only conjunction of its type until 2159",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-peru-bf07.html"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2022-12",
+ "key": "2022-12",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "p-hp-bf36",
+   "claim": "Two more new viral outbreaks, different viruses, possibly from China, manageable, in the coming months and years",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2022-12-31",
+   "path": "prediction/p-hp-bf36.html"
+  },
+  {
+   "id": "p-hp-bf38",
+   "claim": "Russia takes some moves against Ukraine in 2022 and Britain is drawn into a new conflict",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2022-12-31",
+   "path": "prediction/p-hp-bf38.html"
+  }
+ ]
+}

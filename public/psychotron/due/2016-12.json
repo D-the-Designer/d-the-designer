@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-12",
  "key": "2016-12",
- "count": 4,
+ "count": 6,
  "predictions": [
   {
    "id": "p-mayell-bf09",
@@ -12,6 +12,26 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2016-12-31",
    "path": "prediction/p-mayell-bf09.html"
+  },
+  {
+   "id": "p-peru-bf01",
+   "claim": "Throughout 2016 there will likely be an increase in deaths of major creative artists, in a 9 Universal Year of completion",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-peru-bf01.html"
+  },
+  {
+   "id": "p-peru-bf02",
+   "claim": "2016 is a year of completion wrapping up what began in 2008; people will tie up loose ends and prepare for the new",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-peru-bf02.html"
   },
   {
    "id": "p-mayell-bf07",

@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2017-12",
  "key": "2017-12",
- "count": 7,
+ "count": 11,
  "predictions": [
   {
    "id": "p-mayell-bf11",
@@ -62,6 +62,46 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2017-12-31",
    "path": "prediction/p-mayell-bf20.html"
+  },
+  {
+   "id": "p-hp-bf05",
+   "claim": "Hillary Clinton resigns from politics after documents reveal corruption (2017 list)",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf05.html"
+  },
+  {
+   "id": "p-hp-bf06",
+   "claim": "Denmark and Italy pull out of the EU as the euro crashes in 2017",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf06.html"
+  },
+  {
+   "id": "p-hp-bf08",
+   "claim": "Large fire at the UK Houses of Parliament in 2017",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf08.html"
+  },
+  {
+   "id": "p-hp-bf10",
+   "claim": "Assassination and kidnap attempt on the Pope at the Vatican in 2017, with Swiss guards killed",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf10.html"
   },
   {
    "id": "p-farsight-bf11",

@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2017",
  "key": "2017",
- "count": 13,
+ "count": 18,
  "predictions": [
   {
    "id": "p-mayell-bf10",
@@ -94,6 +94,46 @@
    "path": "prediction/p-farsight-bf08.html"
   },
   {
+   "id": "p-hp-bf05",
+   "claim": "Hillary Clinton resigns from politics after documents reveal corruption (2017 list)",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf05.html"
+  },
+  {
+   "id": "p-hp-bf06",
+   "claim": "Denmark and Italy pull out of the EU as the euro crashes in 2017",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf06.html"
+  },
+  {
+   "id": "p-hp-bf08",
+   "claim": "Large fire at the UK Houses of Parliament in 2017",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf08.html"
+  },
+  {
+   "id": "p-hp-bf10",
+   "claim": "Assassination and kidnap attempt on the Pope at the Vatican in 2017, with Swiss guards killed",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-hp-bf10.html"
+  },
+  {
    "id": "p-mayell-bf19",
    "claim": "A scandal with Russia, February 2017",
    "source": "Jeanne Mayell + Read the Future group",
@@ -122,6 +162,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2017-09-30",
    "path": "prediction/p-farsight-bf10.html"
+  },
+  {
+   "id": "p-peru-bf05",
+   "claim": "August 2017 was a power month in which the universe shifted when the energy wave from a neutron-star collision impacted our solar system, followed in early Sept by two of the biggest X-class flares in a decade",
+   "source": "Elizabeth Peru \u2014 The Tip-Off",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-09-30",
+   "path": "prediction/p-peru-bf05.html"
   },
   {
    "id": "p-farsight-bf11",
