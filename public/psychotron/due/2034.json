@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2034",
  "key": "2034",
- "count": 3,
+ "count": 4,
  "predictions": [
+  {
+   "id": "p-nls-bf12",
+   "claim": "From 2024 to about 2027 or 2028, ups and downs, things break down before they rebuild; from about 2028 the next six years run smoother before another transformation wave",
+   "source": "Joey Yap",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2034-12-31",
+   "path": "prediction/p-nls-bf12.html"
+  },
   {
    "id": "a-viz-ic1c",
    "claim": "P-IC1 Wave 3: home insurance becomes the headline political crisis, with the mortgage knock-on (no cover, no loan), Jul 2032 - Aug 2034. Basis: Saturn in Cancer.",

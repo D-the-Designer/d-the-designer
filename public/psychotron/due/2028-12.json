@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2028-12",
  "key": "2028-12",
- "count": 15,
+ "count": 16,
  "predictions": [
   {
    "id": "p-mayell-women",
@@ -32,6 +32,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2028-12-31",
    "path": "prediction/p-craig-taiwan.html"
+  },
+  {
+   "id": "p-nls-bf10",
+   "claim": "In 2027 to 2028: economic instability, a dramatic housing market decline, political upheaval, and a deeply contested 2028 US presidential election with a recount intensifying distrust",
+   "source": "Pamela Aaralyn",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2028-12-31",
+   "path": "prediction/p-nls-bf10.html"
   },
   {
    "id": "h-artemis4-2028",

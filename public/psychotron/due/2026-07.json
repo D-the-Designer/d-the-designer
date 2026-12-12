@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-07",
  "key": "2026-07",
- "count": 5,
+ "count": 8,
  "predictions": [
   {
    "id": "p-salome26-iran",
@@ -32,6 +32,36 @@
    "verdictPlain": "Came true",
    "windowEnd": "2026-07-19",
    "path": "prediction/f-wcup-hit.html"
+  },
+  {
+   "id": "p-dark-bf12",
+   "claim": "Ebola cases rise and spread in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf12.html"
+  },
+  {
+   "id": "p-dark-bf13",
+   "claim": "A Category 5 hurricane or typhoon in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf13.html"
+  },
+  {
+   "id": "p-dark-bf14",
+   "claim": "A government shuts down the internet in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf14.html"
   },
   {
    "id": "h-us-250",

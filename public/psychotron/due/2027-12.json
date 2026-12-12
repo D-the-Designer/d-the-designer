@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-12",
  "key": "2027-12",
- "count": 26,
+ "count": 32,
  "predictions": [
   {
    "id": "a-avg-gregory",
@@ -204,6 +204,56 @@
    "path": "prediction/eco-imf-2027.html"
   },
   {
+   "id": "p-dark-bf20",
+   "claim": "Crypto markets rally all year in 2027, with publicly available profitable AI trading bots leaving sellers behind",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-dark-bf20.html"
+  },
+  {
+   "id": "p-dark-bf21",
+   "claim": "Argentina and India suffer currency collapse in 2027, with the public urged toward Bitcoin and silver",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-dark-bf21.html"
+  },
+  {
+   "id": "p-dark-bf22",
+   "claim": "Everyone leaves TikTok for a new app in 2027 that pays better, does not use AI, and has free speech",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-dark-bf22.html"
+  },
+  {
+   "id": "p-dark-bf23",
+   "claim": "Multiple bank failures in 2027 lead to increased use of crypto and silver",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-dark-bf23.html"
+  },
+  {
+   "id": "p-dark-bf24",
+   "claim": "Full-length AI TV shows and movies dominate in 2027",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-dark-bf24.html"
+  },
+  {
    "id": "p-salome-lithium",
    "claim": "A large Direct Lithium Extraction facility reaches full capacity in H2 2027, threatening traditional lithium-triangle (Chile/Argentina/Bolivia) investment",
    "source": "Athos Salom\u00e9 ('Living Nostradamus')",
@@ -252,6 +302,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-12-31",
    "path": "prediction/f-elvis27.html"
+  },
+  {
+   "id": "p-obsidian-bf18",
+   "claim": "Finland Independence Day Presidential Palace reception in Helsinki will take place on 2027-12-06 at 20:00 EET, with crowds, greeting lines and subdued voices (Evan Kocjan, Bryan Boodhoo and Derek; analysis by Sean Patrick Hazlett)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-06",
+   "path": "prediction/p-obsidian-bf18.html"
   },
   {
    "id": "eco-fed-2027",

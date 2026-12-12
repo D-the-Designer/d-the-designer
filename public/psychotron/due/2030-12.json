@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2030-12",
  "key": "2030-12",
- "count": 14,
+ "count": 16,
  "predictions": [
   {
    "id": "s-vinge-2030",
@@ -32,6 +32,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2030-12-31",
    "path": "prediction/x-turchin-endtimes.html"
+  },
+  {
+   "id": "p-nls-bf14",
+   "claim": "The Ukraine war will not come to an easy end, will not end until the death of Putin, who will be followed by a female leader of Russia; a final agreement will leave Russia keeping some territories, with no nuclear conflict",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-nls-bf14.html"
   },
   {
    "id": "p-mayell-heartland",
@@ -82,6 +92,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2030-12-31",
    "path": "prediction/p-hp-bf55.html"
+  },
+  {
+   "id": "p-nls-bf13",
+   "claim": "A very tough stretch runs until about 2030, then things begin to change (birth pangs, not an ending)",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2030-12-31",
+   "path": "prediction/p-nls-bf13.html"
   },
   {
    "id": "x-turchin-psi2030",

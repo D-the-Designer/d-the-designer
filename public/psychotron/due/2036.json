@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2036",
  "key": "2036",
- "count": 1,
+ "count": 2,
  "predictions": [
+  {
+   "id": "p-nls-bf18",
+   "claim": "A window of greatest risk from a comet swarm Earth passes through, 2032 to 2036, with a possible cataclysm of fire in Vedic texts",
+   "source": "Heather Ensworth",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2036-12-31",
+   "path": "prediction/p-nls-bf18.html"
+  },
   {
    "id": "h-cbo-debt",
    "claim": "US federal debt held by the public reaches 100% of GDP around 2035 on current law (CBO long-term outlook trajectory)",

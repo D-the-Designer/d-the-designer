@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2025-12",
  "key": "2025-12",
- "count": 20,
+ "count": 22,
  "predictions": [
   {
    "id": "t-toffler-cottage",
@@ -122,6 +122,26 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2025-12-31",
    "path": "prediction/p-hp-bf53.html"
+  },
+  {
+   "id": "p-nls-bf02",
+   "claim": "A big, unexpected earth movement connected with Japan, affecting the whole Pacific plate and world economies, in his running age of 71 (roughly 2025)",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-nls-bf02.html"
+  },
+  {
+   "id": "p-nls-bf08",
+   "claim": "Humanity exited the Kali Yuga in March 2025 and 2025 is the biggest year of shifts",
+   "source": "Heather Ensworth",
+   "lane": "ASTRO",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-nls-bf08.html"
   },
   {
    "id": "p-mayell-snap",

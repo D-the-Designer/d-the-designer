@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-11",
  "key": "2026-11",
- "count": 14,
+ "count": 17,
  "predictions": [
   {
    "id": "wx-csu-2026",
@@ -12,6 +12,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2026-11-30",
    "path": "prediction/wx-csu-2026.html"
+  },
+  {
+   "id": "p-dark-bf16",
+   "claim": "Cryptocurrency makes a major upward move most people will miss, in November 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-30",
+   "path": "prediction/p-dark-bf16.html"
+  },
+  {
+   "id": "p-dark-bf17",
+   "claim": "A Trump-related health scare puts the world on edge in November 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-11-30",
+   "path": "prediction/p-dark-bf17.html"
   },
   {
    "id": "p-farsight-bf31",
@@ -32,6 +52,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-11-08",
    "path": "prediction/p-farsight-bf32.html"
+  },
+  {
+   "id": "p-obsidian-bf10",
+   "claim": "Sweeping midterm elections; the viewer did not name the winning party (Derek)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/p-obsidian-bf10.html"
   },
   {
    "id": "pol-sabato-2026",

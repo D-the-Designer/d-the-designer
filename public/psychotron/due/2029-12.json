@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2029-12",
  "key": "2029-12",
- "count": 3,
+ "count": 4,
  "predictions": [
   {
    "id": "p-peru-bf06",
@@ -32,6 +32,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2029-12-31",
    "path": "prediction/s-kurzweil-agi2029.html"
+  },
+  {
+   "id": "p-nls-bf17",
+   "claim": "2029 is another important year for the next stage of a fast, chaotic shift (a cosmic spring / Age of Aquarius); he does not see an apocalypse",
+   "source": "Matias De Stefano",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2029-12-31",
+   "path": "prediction/p-nls-bf17.html"
   }
  ]
 }

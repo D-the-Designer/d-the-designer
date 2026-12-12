@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026",
  "key": "2026",
- "count": 61,
+ "count": 88,
  "predictions": [
   {
    "id": "p-farsight-bf28",
@@ -12,6 +12,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-12-31",
    "path": "prediction/p-farsight-bf28.html"
+  },
+  {
+   "id": "p-nls-bf01",
+   "claim": "Israel will ultimately strike Iran and will go into Lebanon, escalating both conflicts",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-nls-bf01.html"
   },
   {
    "id": "sw-panel-sc25",
@@ -214,6 +224,66 @@
    "path": "prediction/p-peru-bf27.html"
   },
   {
+   "id": "p-nls-bf03",
+   "claim": "Her guides call 2026 the year of reckoning, when results become more visible, with change stretching to about 2032",
+   "source": "Nicky Alan",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf03.html"
+  },
+  {
+   "id": "p-nls-bf05",
+   "claim": "By 2026 you will begin to see the light at the end of the tunnel (speaking for the Pleiadians)",
+   "source": "Wendy Kennedy (Pleiadians)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf05.html"
+  },
+  {
+   "id": "p-nls-bf06",
+   "claim": "The Mandela effect will be big in 2026, with people experiencing shifted realities",
+   "source": "Nikki Dutta",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf06.html"
+  },
+  {
+   "id": "p-nls-bf07",
+   "claim": "2026 is a year of very positive energy and 2027 a return to normal",
+   "source": "Dr. Katy Jane",
+   "lane": "ASTRO",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf07.html"
+  },
+  {
+   "id": "p-dark-bf01",
+   "claim": "A well-known rapper dies in January 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-01-31",
+   "path": "prediction/p-dark-bf01.html"
+  },
+  {
+   "id": "p-dark-bf02",
+   "claim": "The US president has a serious fall or injury in January 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-01-31",
+   "path": "prediction/p-dark-bf02.html"
+  },
+  {
    "id": "p-mayell-satellite",
    "claim": "'A yellow sun is shining on a satellite \u2014 satellites in the news' (Seaholly, Jan 2026)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -254,6 +324,26 @@
    "path": "prediction/a-viz-anchor-satnep.html"
   },
   {
+   "id": "p-dark-bf03",
+   "claim": "Several banks collapse and/or the stock market crashes in March 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-03-31",
+   "path": "prediction/p-dark-bf03.html"
+  },
+  {
+   "id": "p-dark-bf04",
+   "claim": "The largest anti-war protests in history in March 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-03-31",
+   "path": "prediction/p-dark-bf04.html"
+  },
+  {
    "id": "h-ecl-2026l",
    "claim": "Total lunar eclipse visible across the Americas, the Pacific and East Asia",
    "source": "NASA",
@@ -262,6 +352,36 @@
    "verdictPlain": "Came true",
    "windowEnd": "2026-03-03",
    "path": "prediction/h-ecl-2026l.html"
+  },
+  {
+   "id": "p-dark-bf05",
+   "claim": "Oil breaks $100 a barrel in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf05.html"
+  },
+  {
+   "id": "p-dark-bf06",
+   "claim": "A nuclear disaster in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf06.html"
+  },
+  {
+   "id": "p-dark-bf07",
+   "claim": "Thousands of flights cancelled in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf07.html"
   },
   {
    "id": "a-viz-anchor-uranus",
@@ -284,6 +404,26 @@
    "path": "prediction/p-salome26-iran.html"
   },
   {
+   "id": "p-dark-bf08",
+   "claim": "A successful attack on the USA in May 2026 that media will deny",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-05-31",
+   "path": "prediction/p-dark-bf08.html"
+  },
+  {
+   "id": "p-dark-bf09",
+   "claim": "Early hurricane activity in May 2026 setting up a big season",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-05-31",
+   "path": "prediction/p-dark-bf09.html"
+  },
+  {
    "id": "wx-csu-2026",
    "claim": "CSU April 2026 Atlantic hurricane forecast: 13 named storms, 6 hurricanes, 2 major hurricanes \u2014 a somewhat below-average season (~75% of the 1991-2020 average), on an expected robust El Ni\u00f1o",
    "source": "Colorado State University \u2014 Hurricane Forecast (Klotzbach)",
@@ -292,6 +432,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2026-11-30",
    "path": "prediction/wx-csu-2026.html"
+  },
+  {
+   "id": "p-dark-bf10",
+   "claim": "Serious crash or crashes at the Monaco Grand Prix in June 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-06-30",
+   "path": "prediction/p-dark-bf10.html"
+  },
+  {
+   "id": "p-dark-bf11",
+   "claim": "Power cuts off during a World Cup match in June 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-06-30",
+   "path": "prediction/p-dark-bf11.html"
   },
   {
    "id": "act-ssa-deficit",
@@ -324,6 +484,36 @@
    "path": "prediction/f-wcup-hit.html"
   },
   {
+   "id": "p-dark-bf12",
+   "claim": "Ebola cases rise and spread in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf12.html"
+  },
+  {
+   "id": "p-dark-bf13",
+   "claim": "A Category 5 hurricane or typhoon in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf13.html"
+  },
+  {
+   "id": "p-dark-bf14",
+   "claim": "A government shuts down the internet in July 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-07-31",
+   "path": "prediction/p-dark-bf14.html"
+  },
+  {
    "id": "h-us-250",
    "claim": "United States Semiquincentennial: 250th anniversary of independence, 4 July 2026",
    "source": "US Federal Government",
@@ -354,6 +544,16 @@
    "path": "prediction/p-hp-bf54.html"
   },
   {
+   "id": "p-dark-bf15",
+   "claim": "A new UK prime minister, worse than the last, in August 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-08-31",
+   "path": "prediction/p-dark-bf15.html"
+  },
+  {
    "id": "h-ecl-2026",
    "claim": "Total solar eclipse crosses Greenland, Iceland and Spain",
    "source": "NASA",
@@ -374,6 +574,36 @@
    "path": "prediction/h-ecl-2026p.html"
   },
   {
+   "id": "p-nls-bf04",
+   "claim": "Things go up and down, then come back to a kind of balance next September (September 2026)",
+   "source": "Nicky Alan",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-09-30",
+   "path": "prediction/p-nls-bf04.html"
+  },
+  {
+   "id": "p-obsidian-bf01",
+   "claim": "An A-10 aircraft is shot down in the coming 90-day window, crew unaccounted for, probably in the Middle East (Evan Kocjan)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-obsidian-bf01.html"
+  },
+  {
+   "id": "p-obsidian-bf02",
+   "claim": "A high-profile political figure is assassinated by a professional operation, with a falsified official report and redactions (Bryan Boodhoo)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-10-01",
+   "path": "prediction/p-obsidian-bf02.html"
+  },
+  {
    "id": "h-bepi-2026",
    "claim": "BepiColombo (ESA/JAXA, launched 2018) enters orbit around Mercury",
    "source": "ESA",
@@ -382,6 +612,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2026-12-31",
    "path": "prediction/h-bepi-2026.html"
+  },
+  {
+   "id": "p-dark-bf16",
+   "claim": "Cryptocurrency makes a major upward move most people will miss, in November 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-30",
+   "path": "prediction/p-dark-bf16.html"
+  },
+  {
+   "id": "p-dark-bf17",
+   "claim": "A Trump-related health scare puts the world on edge in November 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-11-30",
+   "path": "prediction/p-dark-bf17.html"
   },
   {
    "id": "p-farsight-bf31",
@@ -402,6 +652,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-11-08",
    "path": "prediction/p-farsight-bf32.html"
+  },
+  {
+   "id": "p-obsidian-bf10",
+   "claim": "Sweeping midterm elections; the viewer did not name the winning party (Derek)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-03",
+   "path": "prediction/p-obsidian-bf10.html"
   },
   {
    "id": "pol-sabato-2026",
@@ -542,6 +802,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-12-06",
    "path": "prediction/p-farsight-bf41.html"
+  },
+  {
+   "id": "p-dark-bf19",
+   "claim": "Flooding in New York worsens as the city sinks on reclaimed land, December 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-dark-bf19.html"
   },
   {
    "id": "p-farsight-bf42",

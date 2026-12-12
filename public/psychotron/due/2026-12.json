@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-12",
  "key": "2026-12",
- "count": 31,
+ "count": 38,
  "predictions": [
   {
    "id": "p-farsight-bf28",
@@ -12,6 +12,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-12-31",
    "path": "prediction/p-farsight-bf28.html"
+  },
+  {
+   "id": "p-nls-bf01",
+   "claim": "Israel will ultimately strike Iran and will go into Lebanon, escalating both conflicts",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-nls-bf01.html"
   },
   {
    "id": "h-ca-zev26",
@@ -194,6 +204,46 @@
    "path": "prediction/p-peru-bf27.html"
   },
   {
+   "id": "p-nls-bf03",
+   "claim": "Her guides call 2026 the year of reckoning, when results become more visible, with change stretching to about 2032",
+   "source": "Nicky Alan",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf03.html"
+  },
+  {
+   "id": "p-nls-bf05",
+   "claim": "By 2026 you will begin to see the light at the end of the tunnel (speaking for the Pleiadians)",
+   "source": "Wendy Kennedy (Pleiadians)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf05.html"
+  },
+  {
+   "id": "p-nls-bf06",
+   "claim": "The Mandela effect will be big in 2026, with people experiencing shifted realities",
+   "source": "Nikki Dutta",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf06.html"
+  },
+  {
+   "id": "p-nls-bf07",
+   "claim": "2026 is a year of very positive energy and 2027 a return to normal",
+   "source": "Dr. Katy Jane",
+   "lane": "ASTRO",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-nls-bf07.html"
+  },
+  {
    "id": "act-ssa-deficit",
    "claim": "2026 Trustees: the 75-year actuarial deficit of the combined funds widens to 4.42% of taxable payroll (from 3.82% in the 2025 report)",
    "source": "SSA \u2014 Office of the Chief Actuary / Board of Trustees",
@@ -202,6 +252,16 @@
    "verdictPlain": "Came true",
    "windowEnd": "2026-12-31",
    "path": "prediction/act-ssa-deficit.html"
+  },
+  {
+   "id": "p-obsidian-bf01",
+   "claim": "An A-10 aircraft is shot down in the coming 90-day window, crew unaccounted for, probably in the Middle East (Evan Kocjan)",
+   "source": "Project Obsidian (remote viewing)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-obsidian-bf01.html"
   },
   {
    "id": "h-bepi-2026",
@@ -242,6 +302,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-12-06",
    "path": "prediction/p-farsight-bf41.html"
+  },
+  {
+   "id": "p-dark-bf19",
+   "claim": "Flooding in New York worsens as the city sinks on reclaimed land, December 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-dark-bf19.html"
   },
   {
    "id": "p-farsight-bf42",

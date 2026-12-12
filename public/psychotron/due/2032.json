@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2032",
  "key": "2032",
- "count": 4,
+ "count": 7,
  "predictions": [
   {
    "id": "x-howe-climax",
@@ -12,6 +12,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2032-12-31",
    "path": "prediction/x-howe-climax.html"
+  },
+  {
+   "id": "p-nls-bf15",
+   "claim": "2026 to 2032 is a global initiation: empires dissolve as their values stop matching the soul of the people, humanity is asked to grow up; the US becomes more tolerant after 2033",
+   "source": "Jorge Roque",
+   "lane": "ASTRO",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2032-12-31",
+   "path": "prediction/p-nls-bf15.html"
+  },
+  {
+   "id": "p-nls-bf16",
+   "claim": "2026 to 2032 is the crest of a longer wave, a collective reckoning and correction, not collapse, in which structures built without integrity strain",
+   "source": "Dr. Katy Jane",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2032-12-31",
+   "path": "prediction/p-nls-bf16.html"
   },
   {
    "id": "sw-swpc-sc26",
@@ -32,6 +52,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2032-12-31",
    "path": "prediction/a-viz-ic2b.html"
+  },
+  {
+   "id": "p-nls-bf11",
+   "claim": "2032 is a turning point of open extraterrestrial contact, with craft openly in the skies",
+   "source": "Pamela Aaralyn",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2032-12-31",
+   "path": "prediction/p-nls-bf11.html"
   },
   {
    "id": "act-ssa-oasi",

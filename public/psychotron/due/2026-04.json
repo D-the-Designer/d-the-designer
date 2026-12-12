@@ -1,8 +1,38 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-04",
  "key": "2026-04",
- "count": 1,
+ "count": 4,
  "predictions": [
+  {
+   "id": "p-dark-bf05",
+   "claim": "Oil breaks $100 a barrel in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf05.html"
+  },
+  {
+   "id": "p-dark-bf06",
+   "claim": "A nuclear disaster in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf06.html"
+  },
+  {
+   "id": "p-dark-bf07",
+   "claim": "Thousands of flights cancelled in April 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-04-30",
+   "path": "prediction/p-dark-bf07.html"
+  },
   {
    "id": "a-viz-anchor-uranus",
    "claim": "COMPUTED ANCHOR: Uranus final ingress into Gemini, 26 April 2026",

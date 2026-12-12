@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2026-01",
+ "key": "2026-01",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "p-dark-bf01",
+   "claim": "A well-known rapper dies in January 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-01-31",
+   "path": "prediction/p-dark-bf01.html"
+  },
+  {
+   "id": "p-dark-bf02",
+   "claim": "The US president has a serious fall or injury in January 2026",
+   "source": "Dark Predictions (Derek)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-01-31",
+   "path": "prediction/p-dark-bf02.html"
+  }
+ ]
+}
