@@ -3,16 +3,16 @@
  "snapshot": "2026-12-12",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 500,
-  "sources": 65,
+  "predictions": 512,
+  "sources": 67,
   "editions": 3,
-  "hits": 80,
-  "misses": 101,
-  "partials": 105,
+  "hits": 81,
+  "misses": 102,
+  "partials": 114,
   "pending": 159,
   "retconned": 1,
-  "total": 500,
-  "vague": 54
+  "total": 512,
+  "vague": 55
  },
  "predictions": [
   {
@@ -211,6 +211,19 @@
    "plainPath": "plain/prediction/s-kurzweil-chess.txt"
   },
   {
+   "id": "p-irva-bf08",
+   "claim": "Greg Kolodziejzyk, cited throughout APP reporting: a 13-year single-operator ARV experiment (1998 to 2011) achieved 52.65 percent correct over 5,677 trials (z = 4.0), 60.3 percent of 285 project questions correct, and 60 percent of 181 capital-risked trades profitable for about $146,587 profit",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2012-01-01",
+   "windowEnd": "2011-09-26",
+   "path": "prediction/p-irva-bf08.html",
+   "plainPath": "plain/prediction/p-irva-bf08.txt"
+  },
+  {
    "id": "p-nostradamus-1999",
    "claim": "Nostradamus interpreters' reading: 'the King of Terror' descends in July 1999 (Century 10, Quatrain 72) \u2014 mass-casualty terror event / end-times trigger",
    "source": "Baba Vanga (attributed)",
@@ -367,6 +380,19 @@
    "plainPath": "plain/prediction/st-silver-2012.txt"
   },
   {
+   "id": "p-irva-bf03",
+   "claim": "Project Firefly (APP): a yearlong ARV project to create wealth aggressively on FOREX using Kelly wagering, assuming a 60 percent base hit rate, would grow pooled investor funds",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2014-10-01",
+   "windowEnd": "2015-12-31",
+   "path": "prediction/p-irva-bf03.html",
+   "plainPath": "plain/prediction/p-irva-bf03.txt"
+  },
+  {
    "id": "t-toffler-cottage",
    "claim": "The 'electronic cottage' (The Third Wave, 1980): work returns to the home \u2014 a large share of knowledge workers do their jobs from home, linked to employers and each other by computers and telecommunications",
    "source": "Alvin & Heidi Toffler",
@@ -378,6 +404,32 @@
    "windowEnd": "2025-12-31",
    "path": "prediction/t-toffler-cottage.html",
    "plainPath": "plain/prediction/t-toffler-cottage.txt"
+  },
+  {
+   "id": "p-irva-bf02",
+   "claim": "APP group Winner Winner Chicken Dinner (WWC), manager Scott Williams: 90 percent hit rate over its last 25 non-pass sessions as 2015 ended, cumulative almost 72 percent over more than 100 sessions, beating Rosenblatt's long-standing 80 percent goal",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-04-01",
+   "windowEnd": "2015-12-31",
+   "path": "prediction/p-irva-bf02.html",
+   "plainPath": "plain/prediction/p-irva-bf02.txt"
+  },
+  {
+   "id": "p-irva-bf04",
+   "claim": "Applied Precognition Project Institute (APPI), via Rosenblatt: funds under management produced annualized returns of 63 percent in 2015, 155 percent in 2016 and 22 percent in 2017 using all precogs, averaging 215 percent for best performers only",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2018-01-01",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-irva-bf04.html",
+   "plainPath": "plain/prediction/p-irva-bf04.txt"
   },
   {
    "id": "p-mayell-bf02",
@@ -456,6 +508,19 @@
    "windowEnd": "2016-12-31",
    "path": "prediction/p-peru-bf02.html",
    "plainPath": "plain/prediction/p-peru-bf02.txt"
+  },
+  {
+   "id": "p-irva-bf01",
+   "claim": "APP umbrella groups, reported by Rosenblatt: overall ARV hit rate of 62 percent across APP groups, highly significant, as of 2016, with 300 members at the time",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-01-01",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-irva-bf01.html",
+   "plainPath": "plain/prediction/p-irva-bf01.txt"
   },
   {
    "id": "p-ndc-bf07",
@@ -1758,6 +1823,19 @@
    "plainPath": "plain/prediction/p-hp-bf26.txt"
   },
   {
+   "id": "p-irva-bf05",
+   "claim": "APP Sublime RV group (Katz, Smith, Bulgatz, Graff, Lane): associative remote dreaming predicts sporting outcomes above chance, 17 hits in 28 group predictions over a year-long double-blind study, monetary gain a little under 400 percent of initial stake",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2019-01-01",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-irva-bf05.html",
+   "plainPath": "plain/prediction/p-irva-bf05.txt"
+  },
+  {
    "id": "p-reddit-bf09",
    "claim": "u/DocCannery84: the Australian Labor Party forms a minority government at the next election",
    "source": "Reddit r/predictions",
@@ -2471,6 +2549,19 @@
    "windowEnd": "2040-12-31",
    "path": "prediction/p-peru-bf17.html",
    "plainPath": "plain/prediction/p-peru-bf17.txt"
+  },
+  {
+   "id": "p-irva-bf06",
+   "claim": "APP ARV trials, rater reliability study (Katz, Grgic, Tressoldi, Fendley): judging is the weak joint in ARV, with nine judges in 100 percent agreement in only 6 of 86 completed trials with 220 transcripts (6.9 percent), and experienced judges obtaining significantly higher hit rates",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2021-01-01",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-irva-bf06.html",
+   "plainPath": "plain/prediction/p-irva-bf06.txt"
   },
   {
    "id": "p-ndc-bf21",
@@ -4566,6 +4657,19 @@
    "plainPath": "plain/prediction/p-obsidian-bf02.txt"
   },
   {
+   "id": "p-irva-bf07",
+   "claim": "Jon Knowles (APP-associated, co-author of Associative Remote Viewing): binary ARV success rates in APP fell from about 60 percent to about 51 percent over time, while unitary ARV shows about 60 percent across roughly 175 trials",
+   "source": "IRVA Applied Precognition Project (APP)",
+   "sourceId": "irvaapp",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-10-01",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-irva-bf07.html",
+   "plainPath": "plain/prediction/p-irva-bf07.txt"
+  },
+  {
    "id": "p-reddit-bf27",
    "claim": "u/Psychic_Man (r/remoteviewing): ARV session says SPY closes down tomorrow",
    "source": "Reddit r/remoteviewing",
@@ -5149,6 +5253,58 @@
    "windowEnd": "2026-12-10",
    "path": "prediction/p-threads-mrpool-starlink.html",
    "plainPath": "plain/prediction/p-threads-mrpool-starlink.txt"
+  },
+  {
+   "id": "p-socialrv-bf01",
+   "claim": "Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows",
+   "source": "Social RV",
+   "sourceId": "socialrv",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf01.html",
+   "plainPath": "plain/prediction/p-socialrv-bf01.txt"
+  },
+  {
+   "id": "p-socialrv-bf02",
+   "claim": "Social RV platform: standout viewers beat chance individually, led by Viewer1111 at 66.4 percent top-half over 6,051 sessions, among 163 viewers with at least 20 judged sessions, as read 2026-12-12",
+   "source": "Social RV",
+   "sourceId": "socialrv",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf02.html",
+   "plainPath": "plain/prediction/p-socialrv-bf02.txt"
+  },
+  {
+   "id": "p-socialrv-bf03",
+   "claim": "Social RV: the platform is the largest open community of remote viewers online, 6,000+ users, 15,000+ sessions, 300+ targets, $200k+ funded toward psi research, as read 2026-12-12",
+   "source": "Social RV",
+   "sourceId": "socialrv",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf03.html",
+   "plainPath": "plain/prediction/p-socialrv-bf03.txt"
+  },
+  {
+   "id": "p-socialrv-bf04",
+   "claim": "Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12",
+   "source": "Social RV",
+   "sourceId": "socialrv",
+   "lane": "HARD",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-socialrv-bf04.html",
+   "plainPath": "plain/prediction/p-socialrv-bf04.txt"
   },
   {
    "id": "wx-farmers-2627",
@@ -7231,6 +7387,28 @@
    "partials": 0,
    "pending": 0,
    "path": "forecaster/redditremoteviewing.html"
+  },
+  {
+   "id": "socialrv",
+   "name": "Social RV",
+   "lane": "HARD",
+   "total": 4,
+   "hits": 0,
+   "misses": 0,
+   "partials": 4,
+   "pending": 0,
+   "path": "forecaster/socialrv.html"
+  },
+  {
+   "id": "irvaapp",
+   "name": "IRVA Applied Precognition Project (APP)",
+   "lane": "HARD",
+   "total": 8,
+   "hits": 1,
+   "misses": 1,
+   "partials": 5,
+   "pending": 0,
+   "path": "forecaster/irvaapp.html"
   }
  ],
  "editions": [
