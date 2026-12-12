@@ -3,16 +3,16 @@
  "snapshot": "2026-12-12",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 260,
-  "sources": 50,
+  "predictions": 304,
+  "sources": 51,
   "editions": 3,
-  "hits": 60,
-  "misses": 23,
-  "partials": 49,
+  "hits": 62,
+  "misses": 24,
+  "partials": 70,
   "pending": 123,
   "retconned": 1,
-  "total": 260,
-  "vague": 4
+  "total": 304,
+  "vague": 24
  },
  "predictions": [
   {
@@ -445,6 +445,71 @@
    "plainPath": "plain/prediction/p-mayell-bf04.txt"
   },
   {
+   "id": "p-farsight-bf01",
+   "claim": "June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-05-30",
+   "windowEnd": "2016-06-30",
+   "path": "prediction/p-farsight-bf01.html",
+   "plainPath": "plain/prediction/p-farsight-bf01.txt"
+  },
+  {
+   "id": "p-farsight-bf02",
+   "claim": "July 2016 lead event is political protests and unrest (Allgire, Smith, PrinCess Jeanee, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-06-01",
+   "windowEnd": "2016-07-31",
+   "path": "prediction/p-farsight-bf02.html",
+   "plainPath": "plain/prediction/p-farsight-bf02.txt"
+  },
+  {
+   "id": "p-farsight-bf03",
+   "claim": "August 2016 lead events are war and earthquakes (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-07-31",
+   "windowEnd": "2016-08-31",
+   "path": "prediction/p-farsight-bf03.html",
+   "plainPath": "plain/prediction/p-farsight-bf03.txt"
+  },
+  {
+   "id": "p-farsight-bf04",
+   "claim": "September 2016 lead event, from August 2016 sessions by four viewers (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-08-01",
+   "windowEnd": "2016-09-30",
+   "path": "prediction/p-farsight-bf04.html",
+   "plainPath": "plain/prediction/p-farsight-bf04.txt"
+  },
+  {
+   "id": "p-farsight-bf05",
+   "claim": "October 2016 lead event, from September 2016 sessions (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-09-01",
+   "windowEnd": "2016-10-31",
+   "path": "prediction/p-farsight-bf05.html",
+   "plainPath": "plain/prediction/p-farsight-bf05.txt"
+  },
+  {
    "id": "p-mayell-bf05",
    "claim": "A woman gets a massive vote, November 2016",
    "source": "Jeanne Mayell + Read the Future group",
@@ -469,6 +534,19 @@
    "windowEnd": "2016-11-30",
    "path": "prediction/p-mayell-bf06.html",
    "plainPath": "plain/prediction/p-mayell-bf06.txt"
+  },
+  {
+   "id": "p-farsight-bf06",
+   "claim": "November 2016 lead event, from October 2016 sessions (Aziz Brown, PrinCess Jeanee, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-10-01",
+   "windowEnd": "2016-11-30",
+   "path": "prediction/p-farsight-bf06.html",
+   "plainPath": "plain/prediction/p-farsight-bf06.txt"
   },
   {
    "id": "st-silver-2016",
@@ -508,6 +586,19 @@
    "windowEnd": "2016-12-19",
    "path": "prediction/p-mayell-bf08.html",
    "plainPath": "plain/prediction/p-mayell-bf08.txt"
+  },
+  {
+   "id": "p-farsight-bf07",
+   "claim": "December 2016 lead event, from November 2016 sessions (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2016-11-01",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-farsight-bf07.html",
+   "plainPath": "plain/prediction/p-farsight-bf07.txt"
   },
   {
    "id": "p-mayell-bf10",
@@ -627,6 +718,19 @@
    "plainPath": "plain/prediction/p-mayell-bf20.txt"
   },
   {
+   "id": "p-farsight-bf08",
+   "claim": "January 2017 lead event, from December 2016 sessions (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2016-12-01",
+   "windowEnd": "2017-01-31",
+   "path": "prediction/p-farsight-bf08.html",
+   "plainPath": "plain/prediction/p-farsight-bf08.txt"
+  },
+  {
    "id": "p-mayell-bf14",
    "claim": "A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -651,6 +755,45 @@
    "windowEnd": "2017-02-28",
    "path": "prediction/p-mayell-bf19.html",
    "plainPath": "plain/prediction/p-mayell-bf19.txt"
+  },
+  {
+   "id": "p-farsight-bf09",
+   "claim": "March 2017 includes a volcanic explosion injuring people, filmed at close range (Aziz Brown, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2017-02-01",
+   "windowEnd": "2017-03-31",
+   "path": "prediction/p-farsight-bf09.html",
+   "plainPath": "plain/prediction/p-farsight-bf09.txt"
+  },
+  {
+   "id": "p-farsight-bf10",
+   "claim": "A 2017 month's lead event is a major hurricane and flood disaster, from the August to September 2017 run (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2017-07-01",
+   "windowEnd": "2017-09-30",
+   "path": "prediction/p-farsight-bf10.html",
+   "plainPath": "plain/prediction/p-farsight-bf10.txt"
+  },
+  {
+   "id": "p-farsight-bf11",
+   "claim": "Late 2017 lead events include mass-casualty shooting violence (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2017-09-01",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-farsight-bf11.html",
+   "plainPath": "plain/prediction/p-farsight-bf11.txt"
   },
   {
    "id": "p-mayell-bf21",
@@ -757,6 +900,32 @@
    "plainPath": "plain/prediction/p-mayell-bf30.txt"
   },
   {
+   "id": "p-farsight-bf12",
+   "claim": "Early 2018 lead events, windows January to March 2018 (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2017-12-01",
+   "windowEnd": "2018-03-31",
+   "path": "prediction/p-farsight-bf12.html",
+   "plainPath": "plain/prediction/p-farsight-bf12.txt"
+  },
+  {
+   "id": "p-farsight-bf13",
+   "claim": "Mid 2018 lead events, windows April to July 2018 (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2017-06-01",
+   "windowEnd": "2018-07-31",
+   "path": "prediction/p-farsight-bf13.html",
+   "plainPath": "plain/prediction/p-farsight-bf13.txt"
+  },
+  {
    "id": "p-mayell-bf24",
    "claim": "More lava fire in Hawaii, then another volcano, one in Italy, and Yellowstone rumblings, from May 2018 (reader Christina)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -768,6 +937,19 @@
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf24.html",
    "plainPath": "plain/prediction/p-mayell-bf24.txt"
+  },
+  {
+   "id": "p-farsight-bf14",
+   "claim": "November 2018 Time Cross sessions on Denver International Airport (PrinCess Jeanee, Melena Hall, Kahmia Dunson)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2018-01-01",
+   "windowEnd": "2018-11-30",
+   "path": "prediction/p-farsight-bf14.html",
+   "plainPath": "plain/prediction/p-farsight-bf14.txt"
   },
   {
    "id": "p-mayell-bf26",
@@ -1147,6 +1329,32 @@
    "plainPath": "plain/prediction/p-mayell-bf45.txt"
   },
   {
+   "id": "p-farsight-bf15",
+   "claim": "April 2020 news is dominated by pandemic-related events (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2020-03-01",
+   "windowEnd": "2020-04-30",
+   "path": "prediction/p-farsight-bf15.html",
+   "plainPath": "plain/prediction/p-farsight-bf15.txt"
+  },
+  {
+   "id": "p-farsight-bf16",
+   "claim": "Each month in 2020 brings a major extraterrestrial event affecting Earth humans, forecast a month ahead (Farsight viewers, ET News May to December 2020)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2020-05-01",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-farsight-bf16.html",
+   "plainPath": "plain/prediction/p-farsight-bf16.txt"
+  },
+  {
    "id": "p-mayell-bf55",
    "claim": "Halloween is cancelled, October 2020 (reader Baba)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -1158,6 +1366,32 @@
    "windowEnd": "2020-10-31",
    "path": "prediction/p-mayell-bf55.html",
    "plainPath": "plain/prediction/p-mayell-bf55.txt"
+  },
+  {
+   "id": "p-farsight-bf26",
+   "claim": "December 2020 lead events, from a six-viewer episode (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2020-11-01",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-farsight-bf26.html",
+   "plainPath": "plain/prediction/p-farsight-bf26.txt"
+  },
+  {
+   "id": "p-farsight-bf25",
+   "claim": "Autumn 2021 monthly lead events, September and October 2021 episodes (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2021-08-01",
+   "windowEnd": "2021-10-31",
+   "path": "prediction/p-farsight-bf25.html",
+   "plainPath": "plain/prediction/p-farsight-bf25.txt"
   },
   {
    "id": "x-dalio-bigcycle",
@@ -1199,6 +1433,110 @@
    "plainPath": "plain/prediction/x-dalio-dollar.txt"
   },
   {
+   "id": "p-farsight-bf17",
+   "claim": "December 2021 includes a destructive tornado outbreak in the US Midwest (PrinCess Jeanee and Shantae, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2021-11-01",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf17.html",
+   "plainPath": "plain/prediction/p-farsight-bf17.txt"
+  },
+  {
+   "id": "p-farsight-bf18",
+   "claim": "December 2021 includes mass street protests against military rule (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2021-11-01",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf18.html",
+   "plainPath": "plain/prediction/p-farsight-bf18.txt"
+  },
+  {
+   "id": "p-farsight-bf19",
+   "claim": "December 2021 includes a major industrial explosion destroying a structure in an urban area, with injuries (Intysam, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2021-11-01",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf19.html",
+   "plainPath": "plain/prediction/p-farsight-bf19.txt"
+  },
+  {
+   "id": "p-farsight-bf23",
+   "claim": "March 2022 is dominated by evacuations and refugee flows from a war (Shantae, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2022-02-01",
+   "windowEnd": "2022-03-31",
+   "path": "prediction/p-farsight-bf23.html",
+   "plainPath": "plain/prediction/p-farsight-bf23.txt"
+  },
+  {
+   "id": "p-farsight-bf24",
+   "claim": "April 2022: fighting in Ukraine does not end quickly, warlike activity continues (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "saidOn": "2022-03-01",
+   "windowEnd": "2022-04-30",
+   "path": "prediction/p-farsight-bf24.html",
+   "plainPath": "plain/prediction/p-farsight-bf24.txt"
+  },
+  {
+   "id": "p-farsight-bf20",
+   "claim": "June 2022 includes mass livestock deaths from heat (Shantae, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2022-05-01",
+   "windowEnd": "2022-06-30",
+   "path": "prediction/p-farsight-bf20.html",
+   "plainPath": "plain/prediction/p-farsight-bf20.txt"
+  },
+  {
+   "id": "p-farsight-bf21",
+   "claim": "June 2022 includes a significant meeting in an urban area (Kahmia Dunson, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2022-05-01",
+   "windowEnd": "2022-06-30",
+   "path": "prediction/p-farsight-bf21.html",
+   "plainPath": "plain/prediction/p-farsight-bf21.txt"
+  },
+  {
+   "id": "p-farsight-bf22",
+   "claim": "June 2022 includes war-related destruction in an urban area (Aziz Brown, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2022-05-01",
+   "windowEnd": "2022-06-30",
+   "path": "prediction/p-farsight-bf22.html",
+   "plainPath": "plain/prediction/p-farsight-bf22.txt"
+  },
+  {
    "id": "h-un-india",
    "claim": "India surpasses China as the world's most populous country",
    "source": "UN Population Division",
@@ -1223,6 +1561,32 @@
    "windowEnd": "2030-12-31",
    "path": "prediction/x-turchin-endtimes.html",
    "plainPath": "plain/prediction/x-turchin-endtimes.txt"
+  },
+  {
+   "id": "p-farsight-bf28",
+   "claim": "The United States will experience a major attack within its continental borders relatively soon, possibly false-flag in character (Courtney Brown and Farsight viewers, The Next U.S. Attack)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2024-01-01",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-farsight-bf28.html",
+   "plainPath": "plain/prediction/p-farsight-bf28.txt"
+  },
+  {
+   "id": "p-farsight-bf30",
+   "claim": "UFOs and drones will show themselves more in 2024, with larger craft and mass sightings (Courtney Brown)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2024-01-01",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-farsight-bf30.html",
+   "plainPath": "plain/prediction/p-farsight-bf30.txt"
   },
   {
    "id": "sw-panel-sc25",
@@ -1275,6 +1639,19 @@
    "windowEnd": "2024-11-05",
    "path": "prediction/g-markets-2024.html",
    "plainPath": "plain/prediction/g-markets-2024.txt"
+  },
+  {
+   "id": "p-farsight-bf27",
+   "claim": "December 2024 to January 2025 brings disputed sovereignty and possible military fragmentation after a disputed US election (Intysam, Aziz Brown, PrinCess Jeanee)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "saidOn": "2024-01-01",
+   "windowEnd": "2025-01-31",
+   "path": "prediction/p-farsight-bf27.html",
+   "plainPath": "plain/prediction/p-farsight-bf27.txt"
   },
   {
    "id": "f-gta-past",
@@ -1405,6 +1782,19 @@
    "windowEnd": "2035-12-31",
    "path": "prediction/f-unemploy.html",
    "plainPath": "plain/prediction/f-unemploy.txt"
+  },
+  {
+   "id": "p-farsight-bf29",
+   "claim": "Unprecedented change in the United States and the world over the 15 months from May 2025 (Courtney Brown, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2025-05-04",
+   "windowEnd": "2026-08-04",
+   "path": "prediction/p-farsight-bf29.html",
+   "plainPath": "plain/prediction/p-farsight-bf29.txt"
   },
   {
    "id": "p-mayell-snap",
@@ -2057,6 +2447,32 @@
    "plainPath": "plain/prediction/h-bepi-2026.txt"
   },
   {
+   "id": "p-farsight-bf31",
+   "claim": "Week of 2 to 8 November 2026: tense negotiations erupt mid-week into a projectile military strike on coastal structures, with mass casualties and intense global outrage (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-11-01",
+   "windowEnd": "2026-11-08",
+   "path": "prediction/p-farsight-bf31.html",
+   "plainPath": "plain/prediction/p-farsight-bf31.txt"
+  },
+  {
+   "id": "p-farsight-bf32",
+   "claim": "Week of 2 to 8 November 2026 also includes an extensive space-based military clash between extraterrestrial groups (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-01",
+   "windowEnd": "2026-11-08",
+   "path": "prediction/p-farsight-bf32.html",
+   "plainPath": "plain/prediction/p-farsight-bf32.txt"
+  },
+  {
    "id": "pol-sabato-2026",
    "claim": "Crystal Ball FINAL 2026 ratings: Democrats favored to capture BOTH chambers \u2014 House 239 at least Leans Democratic vs 196 Republican; Senate 53 at least Leans D vs 47 R",
    "source": "Sabato's Crystal Ball (UVA Center for Politics)",
@@ -2109,6 +2525,32 @@
    "plainPath": "plain/prediction/st-silver-2026.txt"
   },
   {
+   "id": "p-farsight-bf33",
+   "claim": "Week of 9 to 15 November 2026, Military focus: a controlled explosive energy release inside a metallic vehicle, leaving vast cold barren wreckage (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-11-08",
+   "windowEnd": "2026-11-15",
+   "path": "prediction/p-farsight-bf33.html",
+   "plainPath": "plain/prediction/p-farsight-bf33.txt"
+  },
+  {
+   "id": "p-farsight-bf34",
+   "claim": "Week of 9 to 15 November 2026, Economic focus: a calm, tightly hierarchical group makes decisions producing widespread physical desolation (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-08",
+   "windowEnd": "2026-11-15",
+   "path": "prediction/p-farsight-bf34.html",
+   "plainPath": "plain/prediction/p-farsight-bf34.txt"
+  },
+  {
    "id": "a-peru-venus",
    "claim": "Tip-Off astro claim check: Venus stations direct on 13 November 2026 (station dates published in Peru's forecast material)",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -2135,6 +2577,97 @@
    "plainPath": "plain/prediction/a-viz-h6.txt"
   },
   {
+   "id": "p-farsight-bf35",
+   "claim": "Denominator note: no weekly forecast for the week of 16 to 22 November 2026; Spotlight substituted an extraterrestrial transmission segment (Courtney Brown, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-15",
+   "windowEnd": "2026-11-22",
+   "path": "prediction/p-farsight-bf35.html",
+   "plainPath": "plain/prediction/p-farsight-bf35.txt"
+  },
+  {
+   "id": "p-farsight-bf36",
+   "claim": "Week of 23 to 29 November 2026, Military focus: heavy logistical staging around a massive structure or vessel, without major detonations, a preparation week (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-11-22",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf36.html",
+   "plainPath": "plain/prediction/p-farsight-bf36.txt"
+  },
+  {
+   "id": "p-farsight-bf37",
+   "claim": "Week of 23 to 29 November 2026, Economic focus: a powerful woman under intense political-economic stress (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-22",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf37.html",
+   "plainPath": "plain/prediction/p-farsight-bf37.txt"
+  },
+  {
+   "id": "p-farsight-bf38",
+   "claim": "Week of 23 to 29 November 2026, Extraterrestrial focus: covert manipulation chain from a stressed human leader through a female intermediary to a tall non-human supervisor (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-22",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf38.html",
+   "plainPath": "plain/prediction/p-farsight-bf38.txt"
+  },
+  {
+   "id": "p-farsight-bf39",
+   "claim": "Week of 30 November to 6 December 2026, Military focus: a major circular energetic explosion inside a mountainous indented facility, followed by evacuation and cleanup (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-11-29",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf39.html",
+   "plainPath": "plain/prediction/p-farsight-bf39.txt"
+  },
+  {
+   "id": "p-farsight-bf40",
+   "claim": "Week of 30 November to 6 December 2026, Economic focus: unified optimism suppressing doubt among decision-makers around a spherical apparatus, triggering an energetic release (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-29",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf40.html",
+   "plainPath": "plain/prediction/p-farsight-bf40.txt"
+  },
+  {
+   "id": "p-farsight-bf41",
+   "claim": "Week of 30 November to 6 December 2026, Extraterrestrial focus: transparent non-human beings covertly intervene to assist humanity across a divided terrain (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-11-29",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf41.html",
+   "plainPath": "plain/prediction/p-farsight-bf41.txt"
+  },
+  {
    "id": "wx-ofa-2627",
    "claim": "Old Farmer's Almanac, winter 2026-27: a mostly MILD US winter \u2014 but colder and snowier than normal from central New England through the Appalachians and the Ohio Valley, and snowier in parts of the Northeast, the West and Alaska",
    "source": "The Old Farmer's Almanac",
@@ -2146,6 +2679,45 @@
    "windowEnd": "2027-03-31",
    "path": "prediction/wx-ofa-2627.html",
    "plainPath": "plain/prediction/wx-ofa-2627.txt"
+  },
+  {
+   "id": "p-farsight-bf42",
+   "claim": "Week of 7 to 13 December 2026, Military focus: rapid organized deployment against a colossal structure or mountain leaves extensive blast devastation and casualties (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-06",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf42.html",
+   "plainPath": "plain/prediction/p-farsight-bf42.txt"
+  },
+  {
+   "id": "p-farsight-bf43",
+   "claim": "Week of 7 to 13 December 2026, Economic focus: severe pre-collapse dread among insiders, but no immediate market crash that week (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "saidOn": "2026-12-06",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf43.html",
+   "plainPath": "plain/prediction/p-farsight-bf43.txt"
+  },
+  {
+   "id": "p-farsight-bf44",
+   "claim": "Week of 7 to 13 December 2026, Extraterrestrial focus: a tall white-haired political leader's mind is actively influenced by a non-human entity (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "sourceId": "farsight",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "saidOn": "2026-12-06",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf44.html",
+   "plainPath": "plain/prediction/p-farsight-bf44.txt"
   },
   {
    "id": "p-threads-mrpool-starlink",
@@ -3946,6 +4518,17 @@
    "partials": 0,
    "pending": 0,
    "path": "forecaster/social-loop-rm-3117211.html"
+  },
+  {
+   "id": "farsight",
+   "name": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "total": 44,
+   "hits": 2,
+   "misses": 1,
+   "partials": 21,
+   "pending": 0,
+   "path": "forecaster/farsight.html"
   }
  ],
  "editions": [
