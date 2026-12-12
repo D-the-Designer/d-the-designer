@@ -1,0 +1,107 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2018-12",
+ "key": "2018-12",
+ "count": 10,
+ "predictions": [
+  {
+   "id": "p-mayell-bf16",
+   "claim": "Violence at a sports event, late 2017 or 2018 (no place stated)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf16.html"
+  },
+  {
+   "id": "p-mayell-bf22",
+   "claim": "The stock market is like a roller coaster through 2018 and ends down (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf22.html"
+  },
+  {
+   "id": "p-mayell-bf23",
+   "claim": "A tsunami in Asia, 2018 (reader Paula)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf23.html"
+  },
+  {
+   "id": "p-mayell-bf25",
+   "claim": "Women rising to power, taking office across the country, 2018 (reader Bluebelle)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf25.html"
+  },
+  {
+   "id": "p-mayell-bf27",
+   "claim": "Mueller continues despite obstacles, 2018 (reader DeeMarie)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf27.html"
+  },
+  {
+   "id": "p-mayell-bf28",
+   "claim": "States will replace the federal government's failure to do its job, 2018 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf28.html"
+  },
+  {
+   "id": "p-mayell-bf29",
+   "claim": "People are feeling inflation, late 2018 (reader Joy)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf29.html"
+  },
+  {
+   "id": "p-mayell-bf30",
+   "claim": "Increasingly desperate to keep power, the GOP uses darker means, 2018 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf30.html"
+  },
+  {
+   "id": "p-mayell-bf24",
+   "claim": "More lava fire in Hawaii, then another volcano, one in Italy, and Yellowstone rumblings, from May 2018 (reader Christina)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-31",
+   "path": "prediction/p-mayell-bf24.html"
+  },
+  {
+   "id": "p-mayell-bf26",
+   "claim": "A white Christmas in the northeast US, 2018 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2018-12-25",
+   "path": "prediction/p-mayell-bf26.html"
+  }
+ ]
+}

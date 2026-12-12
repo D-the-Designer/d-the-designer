@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2019",
  "key": "2019",
- "count": 1,
+ "count": 11,
  "predictions": [
   {
    "id": "s-kurzweil-lifeexp",
@@ -12,6 +12,106 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2019-12-31",
    "path": "prediction/s-kurzweil-lifeexp.html"
+  },
+  {
+   "id": "p-mayell-bf34",
+   "claim": "Veganism growing, 2019 (reader Irene B)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf34.html"
+  },
+  {
+   "id": "p-mayell-bf36",
+   "claim": "Good harvests and food prices come down, 2019 (reader Bluebelle)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf36.html"
+  },
+  {
+   "id": "p-mayell-bf37",
+   "claim": "Someone else throws their hat in the ring for the presidency, by August 2019 (reader Bernie)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-08-31",
+   "path": "prediction/p-mayell-bf37.html"
+  },
+  {
+   "id": "p-mayell-bf39",
+   "claim": "Farms dying, late 2019 (reader Andrew Posey)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf39.html"
+  },
+  {
+   "id": "p-mayell-bf40",
+   "claim": "Trump becomes quiet, perhaps sick, in 2019; Mueller winds down mid-2019 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf40.html"
+  },
+  {
+   "id": "p-mayell-bf38",
+   "claim": "A shooting at a masked ball, end of October 2019 (reader Andrew Posey)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-10-31",
+   "path": "prediction/p-mayell-bf38.html"
+  },
+  {
+   "id": "p-mayell-bf31",
+   "claim": "Fires in Australia like never seen, Sydney covered in smoke, national emergency, December 2019 (reader Bluebelle)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf31.html"
+  },
+  {
+   "id": "p-mayell-bf32",
+   "claim": "A mass shooting somewhere cold, outdoors, holiday shopping, at least 3 dead, blood on snow, December 2019 (reader Laura F)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf32.html"
+  },
+  {
+   "id": "p-mayell-bf33",
+   "claim": "Something happening in Iraq in December 2019 (reader TriciaCT)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf33.html"
+  },
+  {
+   "id": "p-mayell-bf35",
+   "claim": "California falling into the sea, December 2019 (reader Bright Opal)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-12-31",
+   "path": "prediction/p-mayell-bf35.html"
   }
  ]
 }

@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2021",
  "key": "2021",
- "count": 1,
+ "count": 2,
  "predictions": [
+  {
+   "id": "p-mayell-bf14",
+   "claim": "A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2021-01-20",
+   "path": "prediction/p-mayell-bf14.html"
+  },
   {
    "id": "x-turchin-2010",
    "claim": "US and Western European political instability rises sharply to a peak around 2020 (forecast published in Nature, Feb 2010, a decade ahead)",

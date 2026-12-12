@@ -1,8 +1,78 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016",
  "key": "2016",
- "count": 1,
+ "count": 10,
  "predictions": [
+  {
+   "id": "p-mayell-bf02",
+   "claim": "A new planet is discovered in January 2016 (reader Bill)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-01-31",
+   "path": "prediction/p-mayell-bf02.html"
+  },
+  {
+   "id": "p-mayell-bf03",
+   "claim": "The market is volatile in January 2016 but does not crash (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-01-31",
+   "path": "prediction/p-mayell-bf03.html"
+  },
+  {
+   "id": "p-mayell-bf09",
+   "claim": "A huge cyclone in the Texas panhandle, 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-mayell-bf09.html"
+  },
+  {
+   "id": "p-mayell-bf01",
+   "claim": "The Denver Broncos win the Super Bowl, February 2016 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-02-07",
+   "path": "prediction/p-mayell-bf01.html"
+  },
+  {
+   "id": "p-mayell-bf04",
+   "claim": "Cuba in the news, February 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-02-29",
+   "path": "prediction/p-mayell-bf04.html"
+  },
+  {
+   "id": "p-mayell-bf05",
+   "claim": "A woman gets a massive vote, November 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-11-30",
+   "path": "prediction/p-mayell-bf05.html"
+  },
+  {
+   "id": "p-mayell-bf06",
+   "claim": "A candidate blue on the outside, red inside wins, November 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-11-30",
+   "path": "prediction/p-mayell-bf06.html"
+  },
   {
    "id": "st-silver-2016",
    "claim": "The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning \u2014 far higher than rival forecasts (some said 1-2%) \u2014 and treats a Trump win as a real possibility, not a rounding error",
@@ -12,6 +82,26 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2016-11-08",
    "path": "prediction/st-silver-2016.html"
+  },
+  {
+   "id": "p-mayell-bf07",
+   "claim": "Peace in Syria, December 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-mayell-bf07.html"
+  },
+  {
+   "id": "p-mayell-bf08",
+   "claim": "The Electoral College results do not change the election, December 2016",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-12-19",
+   "path": "prediction/p-mayell-bf08.html"
   }
  ]
 }

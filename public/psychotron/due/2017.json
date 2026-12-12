@@ -1,0 +1,97 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2017",
+ "key": "2017",
+ "count": 9,
+ "predictions": [
+  {
+   "id": "p-mayell-bf10",
+   "claim": "Hillary Clinton is inaugurated, January 2017 (many of the group; Mayell herself labels it wishful thinking)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-01-20",
+   "path": "prediction/p-mayell-bf10.html"
+  },
+  {
+   "id": "p-mayell-bf11",
+   "claim": "Charitable giving skyrockets in 2017 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf11.html"
+  },
+  {
+   "id": "p-mayell-bf12",
+   "claim": "An epic storm with many fatalities, palm trees blowing sideways, 2017 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf12.html"
+  },
+  {
+   "id": "p-mayell-bf13",
+   "claim": "Financial markets are volatile and reach new highs but do not crash in 2017 (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf13.html"
+  },
+  {
+   "id": "p-mayell-bf15",
+   "claim": "Serious flooding of a US airport, 2017",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf15.html"
+  },
+  {
+   "id": "p-mayell-bf17",
+   "claim": "Violence in Detroit in 2017, sparked by an abuse-of-power flashpoint (reader Zoron)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf17.html"
+  },
+  {
+   "id": "p-mayell-bf18",
+   "claim": "Protests, unrest and stress in the population, January 2017",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2017-01-31",
+   "path": "prediction/p-mayell-bf18.html"
+  },
+  {
+   "id": "p-mayell-bf20",
+   "claim": "A herd of elephants grazing peacefully, 2017 (Mayell, symbolic)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-mayell-bf20.html"
+  },
+  {
+   "id": "p-mayell-bf19",
+   "claim": "A scandal with Russia, February 2017",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-02-28",
+   "path": "prediction/p-mayell-bf19.html"
+  }
+ ]
+}

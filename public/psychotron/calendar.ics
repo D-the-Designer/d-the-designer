@@ -171,10 +171,190 @@ SUMMARY:Check: The 'electronic cottage' (The Third Wave\, 1980): work returns to
 DESCRIPTION:Alvin & Heidi Toffler — Came true. https://d-the-designer.com/psychotron/prediction/t-toffler-cottage.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-mayell-bf02@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160131
+SUMMARY:Check: A new planet is discovered in January 2016 (reader Bill)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf02.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf03@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160131
+SUMMARY:Check: The market is volatile in January 2016 but does not crash (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf03.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf09@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161231
+SUMMARY:Check: A huge cyclone in the Texas panhandle\, 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf09.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf01@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160207
+SUMMARY:Check: The Denver Broncos win the Super Bowl\, February 2016 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf04@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160229
+SUMMARY:Check: Cuba in the news\, February 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf04.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf05@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161130
+SUMMARY:Check: A woman gets a massive vote\, November 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf06@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161130
+SUMMARY:Check: A candidate blue on the outside\, red inside wins\, November 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Too vague. https://d-the-designer.com/psychotron/prediction/p-mayell-bf06.html
+END:VEVENT
+BEGIN:VEVENT
 UID:st-silver-2016@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20161108
 SUMMARY:Check: The 2016 presidential election: FiveThirtyEight's final model gives Trump about a 28% chance of winning — far higher tha
 DESCRIPTION:Nate Silver — Silver Bulletin — Partly right. https://d-the-designer.com/psychotron/prediction/st-silver-2016.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf07@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161231
+SUMMARY:Check: Peace in Syria\, December 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf07.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf08@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161219
+SUMMARY:Check: The Electoral College results do not change the election\, December 2016
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf08.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf10@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170120
+SUMMARY:Check: Hillary Clinton is inaugurated\, January 2017 (many of the group\; Mayell herself labels it wishful thinking)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf11@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Charitable giving skyrockets in 2017 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf12@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: An epic storm with many fatalities\, palm trees blowing sideways\, 2017 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf12.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf13@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Financial markets are volatile and reach new highs but do not crash in 2017 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf15@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Serious flooding of a US airport\, 2017
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf15.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf16@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Violence at a sports event\, late 2017 or 2018 (no place stated)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf16.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf17@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Violence in Detroit in 2017\, sparked by an abuse-of-power flashpoint (reader Zoron)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf17.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf18@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170131
+SUMMARY:Check: Protests\, unrest and stress in the population\, January 2017
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf18.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf20@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: A herd of elephants grazing peacefully\, 2017 (Mayell\, symbolic)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf20.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf14@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20210120
+SUMMARY:Check: A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf14.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf19@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170228
+SUMMARY:Check: A scandal with Russia\, February 2017
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf19.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf21@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Donald Trump will not be impeached\; he may go quiet at the end of 2020
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf22@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: The stock market is like a roller coaster through 2018 and ends down (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf22.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf23@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: A tsunami in Asia\, 2018 (reader Paula)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf25@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Women rising to power\, taking office across the country\, 2018 (reader Bluebelle)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf25.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Mueller continues despite obstacles\, 2018 (reader DeeMarie)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf27.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: States will replace the federal government's failure to do its job\, 2018 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf29@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: People are feeling inflation\, late 2018 (reader Joy)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf29.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf30@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: Increasingly desperate to keep power\, the GOP uses darker means\, 2018 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf30.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf24@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181231
+SUMMARY:Check: More lava fire in Hawaii\, then another volcano\, one in Italy\, and Yellowstone rumblings\, from May 2018 (reader Christina
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf24.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181225
+SUMMARY:Check: A white Christmas in the northeast US\, 2018 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf26.html
 END:VEVENT
 BEGIN:VEVENT
 UID:x-turchin-2010@d-the-designer.com/psychotron
@@ -189,6 +369,72 @@ SUMMARY:Check: Life expectancy reaches about 100 years by 2019 (The Age of Spiri
 DESCRIPTION:Ray Kurzweil — Did not happen. https://d-the-designer.com/psychotron/prediction/s-kurzweil-lifeexp.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-mayell-bf34@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Veganism growing\, 2019 (reader Irene B)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf34.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf36@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Good harvests and food prices come down\, 2019 (reader Bluebelle)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf36.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf37@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20190831
+SUMMARY:Check: Someone else throws their hat in the ring for the presidency\, by August 2019 (reader Bernie)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf37.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf39@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Farms dying\, late 2019 (reader Andrew Posey)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf39.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf40@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Trump becomes quiet\, perhaps sick\, in 2019\; Mueller winds down mid-2019 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf40.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf38@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191031
+SUMMARY:Check: A shooting at a masked ball\, end of October 2019 (reader Andrew Posey)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf38.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf41@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A major game-changing crash in late 2019/2020\, paradigm-shifting and economically very difficult\, prompting migration fr
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf41.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf31@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Fires in Australia like never seen\, Sydney covered in smoke\, national emergency\, December 2019 (reader Bluebelle)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf31.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf32@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: A mass shooting somewhere cold\, outdoors\, holiday shopping\, at least 3 dead\, blood on snow\, December 2019 (reader Laura 
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf32.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf33@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: Something happening in Iraq in December 2019 (reader TriciaCT)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf33.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf35@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20191231
+SUMMARY:Check: California falling into the sea\, December 2019 (reader Bright Opal)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf35.html
+END:VEVENT
+BEGIN:VEVENT
 UID:x-kondratiev@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20401231
 SUMMARY:Check: Long-wave periodisation: the ICT-centred fifth wave's downswing gives way to a sixth-wave upswing (health\, biotech\, clea
@@ -199,6 +445,90 @@ UID:s-kurzweil-braincompute@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20201231
 SUMMARY:Check: A $1\,000 personal computer matches the raw computing power of a human brain by about 2020 (The Age of Spiritual Machines
 DESCRIPTION:Ray Kurzweil — Partly right. https://d-the-designer.com/psychotron/prediction/s-kurzweil-braincompute.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf42@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A disease takes attention away from power to survival\; rapid shift\, decline to survival\, 2020 (reader Andrew Posey)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf42.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf43@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: A new influenza-like virus makes people sick\, children miss school\, shops close\, 2020 (reader Karen)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf43.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf44@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Difficulty breathing\, something bad in the air in China\, 2020 (reader Michelle M)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf44.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf46@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: People sheltering in place\, looting common\, pandemonium in cities\, 2020 (reader Sydney)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf46.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf47@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Supermarket produce aisles empty\, favourite foods scarce\, prices rising\, storefronts vacant\, 2020 (reader Michele)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf47.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf48@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: 2020 will be a bad year (reader Arianne\, warning sign in a reading)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Too vague. https://d-the-designer.com/psychotron/prediction/p-mayell-bf48.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf49@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Trump is out or silenced\, 2020 (reader Alisa)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf49.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf50@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200831
+SUMMARY:Check: Biden and Warren win the Democratic nomination\, Warren as VP nominee (reader Andrew Posey)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf50.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf51@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200331
+SUMMARY:Check: A change in US government to a caretaker government by March 2020 (forum member)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf51.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf52@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: The stock market will crash in 2020 (Mayell)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf52.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf53@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Michael Cohen is released from prison\, with a further deal with SDNY (reader Bluebelle)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf53.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf54@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: United Airlines declares bankruptcy again\, 2020 (reader Baba)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Did not happen. https://d-the-designer.com/psychotron/prediction/p-mayell-bf54.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf45@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200430
+SUMMARY:Check: An important bug is being studied in a lab\, April 2020 (reader Karen)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf45.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-mayell-bf55@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201031
+SUMMARY:Check: Halloween is cancelled\, October 2020 (reader Baba)
+DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf55.html
 END:VEVENT
 BEGIN:VEVENT
 UID:x-dalio-bigcycle@d-the-designer.com/psychotron

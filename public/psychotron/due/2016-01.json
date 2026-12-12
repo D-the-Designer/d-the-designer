@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2016-01",
+ "key": "2016-01",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "p-mayell-bf02",
+   "claim": "A new planet is discovered in January 2016 (reader Bill)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-01-31",
+   "path": "prediction/p-mayell-bf02.html"
+  },
+  {
+   "id": "p-mayell-bf03",
+   "claim": "The market is volatile in January 2016 but does not crash (Mayell)",
+   "source": "Jeanne Mayell + Read the Future group",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-01-31",
+   "path": "prediction/p-mayell-bf03.html"
+  }
+ ]
+}

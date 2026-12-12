@@ -99,25 +99,37 @@
   },
   {
    "year": "2016",
-   "count": 1,
+   "count": 10,
    "path": "due/2016.html",
    "jsonPath": "due/2016.json"
   },
   {
+   "year": "2017",
+   "count": 9,
+   "path": "due/2017.html",
+   "jsonPath": "due/2017.json"
+  },
+  {
+   "year": "2018",
+   "count": 10,
+   "path": "due/2018.html",
+   "jsonPath": "due/2018.json"
+  },
+  {
    "year": "2019",
-   "count": 1,
+   "count": 11,
    "path": "due/2019.html",
    "jsonPath": "due/2019.json"
   },
   {
    "year": "2020",
-   "count": 4,
+   "count": 20,
    "path": "due/2020.html",
    "jsonPath": "due/2020.json"
   },
   {
    "year": "2021",
-   "count": 1,
+   "count": 2,
    "path": "due/2021.html",
    "jsonPath": "due/2021.json"
   },
@@ -382,22 +394,106 @@
    "jsonPath": "due/2015-12.json"
   },
   {
+   "month": "2016-01",
+   "count": 2,
+   "path": "due/2016-01.html",
+   "jsonPath": "due/2016-01.json"
+  },
+  {
+   "month": "2016-02",
+   "count": 2,
+   "path": "due/2016-02.html",
+   "jsonPath": "due/2016-02.json"
+  },
+  {
    "month": "2016-11",
-   "count": 1,
+   "count": 3,
    "path": "due/2016-11.html",
    "jsonPath": "due/2016-11.json"
   },
   {
-   "month": "2019-12",
+   "month": "2016-12",
+   "count": 3,
+   "path": "due/2016-12.html",
+   "jsonPath": "due/2016-12.json"
+  },
+  {
+   "month": "2017-01",
+   "count": 2,
+   "path": "due/2017-01.html",
+   "jsonPath": "due/2017-01.json"
+  },
+  {
+   "month": "2017-02",
    "count": 1,
+   "path": "due/2017-02.html",
+   "jsonPath": "due/2017-02.json"
+  },
+  {
+   "month": "2017-12",
+   "count": 6,
+   "path": "due/2017-12.html",
+   "jsonPath": "due/2017-12.json"
+  },
+  {
+   "month": "2018-12",
+   "count": 10,
+   "path": "due/2018-12.html",
+   "jsonPath": "due/2018-12.json"
+  },
+  {
+   "month": "2019-08",
+   "count": 1,
+   "path": "due/2019-08.html",
+   "jsonPath": "due/2019-08.json"
+  },
+  {
+   "month": "2019-10",
+   "count": 1,
+   "path": "due/2019-10.html",
+   "jsonPath": "due/2019-10.json"
+  },
+  {
+   "month": "2019-12",
+   "count": 9,
    "path": "due/2019-12.html",
    "jsonPath": "due/2019-12.json"
   },
   {
+   "month": "2020-03",
+   "count": 1,
+   "path": "due/2020-03.html",
+   "jsonPath": "due/2020-03.json"
+  },
+  {
+   "month": "2020-04",
+   "count": 1,
+   "path": "due/2020-04.html",
+   "jsonPath": "due/2020-04.json"
+  },
+  {
+   "month": "2020-08",
+   "count": 1,
+   "path": "due/2020-08.html",
+   "jsonPath": "due/2020-08.json"
+  },
+  {
+   "month": "2020-10",
+   "count": 1,
+   "path": "due/2020-10.html",
+   "jsonPath": "due/2020-10.json"
+  },
+  {
    "month": "2020-12",
-   "count": 4,
+   "count": 16,
    "path": "due/2020-12.html",
    "jsonPath": "due/2020-12.json"
+  },
+  {
+   "month": "2021-01",
+   "count": 1,
+   "path": "due/2021-01.html",
+   "jsonPath": "due/2021-01.json"
   },
   {
    "month": "2021-12",
