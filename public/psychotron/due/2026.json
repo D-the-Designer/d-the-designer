@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026",
  "key": "2026",
- "count": 88,
+ "count": 92,
  "predictions": [
+  {
+   "id": "p-ndc-bf24",
+   "claim": "Unseenweaver dreams a sequence: US-Russian submarine collision and naval stand-off, OPEC switching oil trade to Russian currency, Russia giving Iran nuclear technology, Israel attacking Iranian nuclear sites",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-ndc-bf24.html"
+  },
   {
    "id": "p-farsight-bf28",
    "claim": "The United States will experience a major attack within its continental borders relatively soon, possibly false-flag in character (Courtney Brown and Farsight viewers, The Next U.S. Attack)",
@@ -32,6 +42,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2026-03-31",
    "path": "prediction/sw-panel-sc25.html"
+  },
+  {
+   "id": "p-reddit-bf25",
+   "claim": "u/Express_Composer_338: Elon Musk buys TikTok from Chinese officials, with a content overhaul to follow",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-reddit-bf25.html"
   },
   {
    "id": "p-farsight-bf29",
@@ -602,6 +622,26 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2026-10-01",
    "path": "prediction/p-obsidian-bf02.html"
+  },
+  {
+   "id": "p-reddit-bf27",
+   "claim": "u/Psychic_Man (r/remoteviewing): ARV session says SPY closes down tomorrow",
+   "source": "Reddit r/remoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2026-10-29",
+   "path": "prediction/p-reddit-bf27.html"
+  },
+  {
+   "id": "p-reddit-bf28",
+   "claim": "u/Psychic_Man (r/remoteviewing): ARV sessions conflict, but SPY seems to close up tomorrow",
+   "source": "Reddit r/remoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-10-30",
+   "path": "prediction/p-reddit-bf28.html"
   },
   {
    "id": "h-bepi-2026",

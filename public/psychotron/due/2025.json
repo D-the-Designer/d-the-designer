@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2025",
  "key": "2025",
- "count": 31,
+ "count": 37,
  "predictions": [
   {
    "id": "t-toffler-cottage",
@@ -52,6 +52,26 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2025-12-31",
    "path": "prediction/p-peru-bf23.html"
+  },
+  {
+   "id": "p-ndc-bf25",
+   "claim": "Ridley dreams of a large grey, possibly military, plane crashing into a town near a Delmar Street in the southern coastal US",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-01-17",
+   "path": "prediction/p-ndc-bf25.html"
+  },
+  {
+   "id": "p-reddit-bf23",
+   "claim": "u/Polarbear_11: Nikki Haley will be president, from an overwhelming feeling",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-01-20",
+   "path": "prediction/p-reddit-bf23.html"
   },
   {
    "id": "p-peru-bf18",
@@ -154,6 +174,36 @@
    "path": "prediction/p-nls-bf08.html"
   },
   {
+   "id": "p-reddit-bf02",
+   "claim": "u/Aroonroon: in 2025 many European countries end up in civil wars lasting 5 or more years (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf02.html"
+  },
+  {
+   "id": "p-reddit-bf16",
+   "claim": "u/IllustriousState6859: Democrats pack the Supreme Court in 2025 (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf16.html"
+  },
+  {
+   "id": "p-reddit-bf21",
+   "claim": "u/Sad_Lavishness_1225: Trump will be president in January 2025, naming 25 January",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2025-01-25",
+   "path": "prediction/p-reddit-bf21.html"
+  },
+  {
    "id": "p-peru-bf24",
    "claim": "March 2025 is a power month: Venus and Mercury retrograde, a full moon total lunar eclipse, a two-week eclipse doorway, a super new moon solar eclipse, the equinox, and Neptune into Aries",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -162,6 +212,16 @@
    "verdictPlain": "Came true",
    "windowEnd": "2025-03-31",
    "path": "prediction/p-peru-bf24.html"
+  },
+  {
+   "id": "p-reddit-bf24",
+   "claim": "u/ghosting012: a tsunami in July 2025, no place named (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2025-07-31",
+   "path": "prediction/p-reddit-bf24.html"
   },
   {
    "id": "p-peru-bf25",

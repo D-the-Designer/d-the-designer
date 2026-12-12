@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-12",
  "key": "2026-12",
- "count": 38,
+ "count": 40,
  "predictions": [
+  {
+   "id": "p-ndc-bf24",
+   "claim": "Unseenweaver dreams a sequence: US-Russian submarine collision and naval stand-off, OPEC switching oil trade to Russian currency, Russia giving Iran nuclear technology, Israel attacking Iranian nuclear sites",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-ndc-bf24.html"
+  },
   {
    "id": "p-farsight-bf28",
    "claim": "The United States will experience a major attack within its continental borders relatively soon, possibly false-flag in character (Courtney Brown and Farsight viewers, The Next U.S. Attack)",
@@ -22,6 +32,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2026-12-12",
    "path": "prediction/p-nls-bf01.html"
+  },
+  {
+   "id": "p-reddit-bf25",
+   "claim": "u/Express_Composer_338: Elon Musk buys TikTok from Chinese officials, with a content overhaul to follow",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2026-12-12",
+   "path": "prediction/p-reddit-bf25.html"
   },
   {
    "id": "h-ca-zev26",

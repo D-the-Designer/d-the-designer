@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-01",
  "key": "2016-01",
- "count": 2,
+ "count": 3,
  "predictions": [
   {
    "id": "p-mayell-bf02",
@@ -22,6 +22,16 @@
    "verdictPlain": "Came true",
    "windowEnd": "2016-01-31",
    "path": "prediction/p-mayell-bf03.html"
+  },
+  {
+   "id": "p-ndc-bf07",
+   "claim": "Eagle1 DreamBot run titled Aliens Choose Jesus, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-01-26",
+   "path": "prediction/p-ndc-bf07.html"
   }
  ]
 }

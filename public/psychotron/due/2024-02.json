@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2024-02",
+ "key": "2024-02",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "p-reddit-bf26",
+   "claim": "u/Human-Emergency4266 (r/remoteviewing): solar flares temporarily knock out the energy grid in January or February 2024",
+   "source": "Reddit r/remoteviewing",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-02-29",
+   "path": "prediction/p-reddit-bf26.html"
+  },
+  {
+   "id": "p-reddit-bf22",
+   "claim": "u/URSUS-HORROBLIS: a tsunami of about 37 feet strikes Los Cabos, Baja, between 6 and 12 February 2024, from a precognitive dream",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-02-12",
+   "path": "prediction/p-reddit-bf22.html"
+  }
+ ]
+}

@@ -1,8 +1,28 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2025-01",
  "key": "2025-01",
- "count": 1,
+ "count": 4,
  "predictions": [
+  {
+   "id": "p-ndc-bf25",
+   "claim": "Ridley dreams of a large grey, possibly military, plane crashing into a town near a Delmar Street in the southern coastal US",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-01-17",
+   "path": "prediction/p-ndc-bf25.html"
+  },
+  {
+   "id": "p-reddit-bf23",
+   "claim": "u/Polarbear_11: Nikki Haley will be president, from an overwhelming feeling",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-01-20",
+   "path": "prediction/p-reddit-bf23.html"
+  },
   {
    "id": "p-farsight-bf27",
    "claim": "December 2024 to January 2025 brings disputed sovereignty and possible military fragmentation after a disputed US election (Intysam, Aziz Brown, PrinCess Jeanee)",
@@ -12,6 +32,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2025-01-31",
    "path": "prediction/p-farsight-bf27.html"
+  },
+  {
+   "id": "p-reddit-bf21",
+   "claim": "u/Sad_Lavishness_1225: Trump will be president in January 2025, naming 25 January",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2025-01-25",
+   "path": "prediction/p-reddit-bf21.html"
   }
  ]
 }

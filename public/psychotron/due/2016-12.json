@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-12",
  "key": "2016-12",
- "count": 6,
+ "count": 14,
  "predictions": [
   {
    "id": "p-mayell-bf09",
@@ -32,6 +32,86 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2016-12-31",
    "path": "prediction/p-peru-bf02.html"
+  },
+  {
+   "id": "p-ndc-bf01",
+   "claim": "Eagle1 DreamBot run: trending words headed by Japanese, attacks, invasion, collapse imply a Japanese attack, invasion or collapse event in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf01.html"
+  },
+  {
+   "id": "p-ndc-bf10",
+   "claim": "*AD dreams of a dirty bomb (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf10.html"
+  },
+  {
+   "id": "p-reddit-bf06",
+   "claim": "u/danceswithwool: Stephen Hawking dies in 2016",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf06.html"
+  },
+  {
+   "id": "p-ndc-bf12",
+   "claim": "Kelley dreams of an economic downturn (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf12.html"
+  },
+  {
+   "id": "p-ndc-bf11",
+   "claim": "ybul0229 dreams of a fighter theft (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf11.html"
+  },
+  {
+   "id": "p-ndc-bf04",
+   "claim": "heavendreamer dreams Trump is shot (title-level entry; thread not opened in full)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf04.html"
+  },
+  {
+   "id": "p-ndc-bf05",
+   "claim": "Eagle1 DreamBot run: trending words firing, eagle, death, explosion, gas imply a major explosion with deaths, possibly an attack on America or a gas explosion, in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf05.html"
+  },
+  {
+   "id": "p-reddit-bf08",
+   "claim": "u/DieWalkure: Russia is about to make war with Ukraine",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf08.html"
   },
   {
    "id": "p-mayell-bf07",

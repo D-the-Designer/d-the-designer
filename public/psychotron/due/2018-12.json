@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2018-12",
  "key": "2018-12",
- "count": 18,
+ "count": 19,
  "predictions": [
   {
    "id": "p-mayell-bf16",
@@ -182,6 +182,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2018-12-25",
    "path": "prediction/p-mayell-bf26.html"
+  },
+  {
+   "id": "p-ndc-bf14",
+   "claim": "Eagle1 DreamBot run titled Christmas is #2!, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2018-12-25",
+   "path": "prediction/p-ndc-bf14.html"
   }
  ]
 }

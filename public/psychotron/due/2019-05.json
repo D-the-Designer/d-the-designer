@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2019-05",
+ "key": "2019-05",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-reddit-bf09",
+   "claim": "u/DocCannery84: the Australian Labor Party forms a minority government at the next election",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2019-05-18",
+   "path": "prediction/p-reddit-bf09.html"
+  }
+ ]
+}

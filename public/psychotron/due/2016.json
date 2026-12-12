@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016",
  "key": "2016",
- "count": 20,
+ "count": 37,
  "predictions": [
   {
    "id": "p-mayell-bf02",
@@ -64,6 +64,16 @@
    "path": "prediction/p-peru-bf02.html"
   },
   {
+   "id": "p-ndc-bf07",
+   "claim": "Eagle1 DreamBot run titled Aliens Choose Jesus, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-01-26",
+   "path": "prediction/p-ndc-bf07.html"
+  },
+  {
    "id": "p-mayell-bf01",
    "claim": "The Denver Broncos win the Super Bowl, February 2016 (Mayell)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -84,6 +94,106 @@
    "path": "prediction/p-mayell-bf04.html"
   },
   {
+   "id": "p-reddit-bf01",
+   "claim": "u/flamingoy: Robert Mugabe dies in mid-February 2016 and his wife succeeds him (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-02-29",
+   "path": "prediction/p-reddit-bf01.html"
+  },
+  {
+   "id": "p-ndc-bf08",
+   "claim": "Eagle1 DreamBot run titled Dreading Charlie's Loss, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-02-10",
+   "path": "prediction/p-ndc-bf08.html"
+  },
+  {
+   "id": "p-reddit-bf03",
+   "claim": "u/BugEyedGoblin: Bashar al-Assad steps down as president of Syria within 3 months",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-05-10",
+   "path": "prediction/p-reddit-bf03.html"
+  },
+  {
+   "id": "p-ndc-bf06",
+   "claim": "Eagle1 DreamBot run: trending words horses, attacking imply a Trojan-horse-like attack",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-03-31",
+   "path": "prediction/p-ndc-bf06.html"
+  },
+  {
+   "id": "p-ndc-bf01",
+   "claim": "Eagle1 DreamBot run: trending words headed by Japanese, attacks, invasion, collapse imply a Japanese attack, invasion or collapse event in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf01.html"
+  },
+  {
+   "id": "p-ndc-bf09",
+   "claim": "Eagle1 DreamBot run titled The Guard is Saved, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-02-25",
+   "path": "prediction/p-ndc-bf09.html"
+  },
+  {
+   "id": "p-ndc-bf10",
+   "claim": "*AD dreams of a dirty bomb (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf10.html"
+  },
+  {
+   "id": "p-reddit-bf05",
+   "claim": "u/gotzil: a magnitude 7.5 or greater earthquake in San Francisco within the next month",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-05-18",
+   "path": "prediction/p-reddit-bf05.html"
+  },
+  {
+   "id": "p-reddit-bf06",
+   "claim": "u/danceswithwool: Stephen Hawking dies in 2016",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf06.html"
+  },
+  {
+   "id": "p-ndc-bf02",
+   "claim": "Maysea dreams of gunmen shooting people in a courtyard by brick buildings, with celebrities present",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-06-30",
+   "path": "prediction/p-ndc-bf02.html"
+  },
+  {
    "id": "p-farsight-bf01",
    "claim": "June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -92,6 +202,36 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2016-06-30",
    "path": "prediction/p-farsight-bf01.html"
+  },
+  {
+   "id": "p-ndc-bf12",
+   "claim": "Kelley dreams of an economic downturn (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf12.html"
+  },
+  {
+   "id": "p-ndc-bf11",
+   "claim": "ybul0229 dreams of a fighter theft (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf11.html"
+  },
+  {
+   "id": "p-reddit-bf07",
+   "claim": "u/Italics_RS: England's next prime minister will be a woman",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-07-13",
+   "path": "prediction/p-reddit-bf07.html"
   },
   {
    "id": "p-farsight-bf02",
@@ -104,6 +244,26 @@
    "path": "prediction/p-farsight-bf02.html"
   },
   {
+   "id": "p-ndc-bf04",
+   "claim": "heavendreamer dreams Trump is shot (title-level entry; thread not opened in full)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf04.html"
+  },
+  {
+   "id": "p-ndc-bf05",
+   "claim": "Eagle1 DreamBot run: trending words firing, eagle, death, explosion, gas imply a major explosion with deaths, possibly an attack on America or a gas explosion, in 2016",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-ndc-bf05.html"
+  },
+  {
    "id": "p-farsight-bf03",
    "claim": "August 2016 lead events are war and earthquakes (Farsight viewers, Time-Cross)",
    "source": "Farsight Institute (Courtney Brown)",
@@ -112,6 +272,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2016-08-31",
    "path": "prediction/p-farsight-bf03.html"
+  },
+  {
+   "id": "p-reddit-bf08",
+   "claim": "u/DieWalkure: Russia is about to make war with Ukraine",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-12-31",
+   "path": "prediction/p-reddit-bf08.html"
   },
   {
    "id": "p-farsight-bf04",

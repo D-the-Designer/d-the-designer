@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2022-12",
  "key": "2022-12",
- "count": 2,
+ "count": 3,
  "predictions": [
   {
    "id": "p-hp-bf36",
@@ -22,6 +22,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2022-12-31",
    "path": "prediction/p-hp-bf38.html"
+  },
+  {
+   "id": "p-reddit-bf15",
+   "claim": "u/Stage06: Russia attacks Ukraine (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2022-12-31",
+   "path": "prediction/p-reddit-bf15.html"
   }
  ]
 }

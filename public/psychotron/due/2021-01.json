@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2021-01",
  "key": "2021-01",
- "count": 2,
+ "count": 3,
  "predictions": [
   {
    "id": "p-hp-bf02",
@@ -22,6 +22,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2021-01-20",
    "path": "prediction/p-mayell-bf14.html"
+  },
+  {
+   "id": "p-ndc-bf21",
+   "claim": "DreamerOracle Prediction-prefixed thread titled Kitchener Plan, with no checkable event visible at title level (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2021-01-15",
+   "path": "prediction/p-ndc-bf21.html"
   }
  ]
 }

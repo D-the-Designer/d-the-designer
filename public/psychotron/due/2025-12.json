@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2025-12",
  "key": "2025-12",
- "count": 22,
+ "count": 24,
  "predictions": [
   {
    "id": "t-toffler-cottage",
@@ -142,6 +142,26 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2025-12-31",
    "path": "prediction/p-nls-bf08.html"
+  },
+  {
+   "id": "p-reddit-bf02",
+   "claim": "u/Aroonroon: in 2025 many European countries end up in civil wars lasting 5 or more years (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf02.html"
+  },
+  {
+   "id": "p-reddit-bf16",
+   "claim": "u/IllustriousState6859: Democrats pack the Supreme Court in 2025 (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2025-12-31",
+   "path": "prediction/p-reddit-bf16.html"
   },
   {
    "id": "p-mayell-snap",

@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2020-03",
  "key": "2020-03",
- "count": 1,
+ "count": 3,
  "predictions": [
+  {
+   "id": "p-ndc-bf18",
+   "claim": "Eagle1 DreamBot run: trending words headed by virus and explosion imply an outbreak within months",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-03-31",
+   "path": "prediction/p-ndc-bf18.html"
+  },
   {
    "id": "p-mayell-bf51",
    "claim": "A change in US government to a caretaker government by March 2020 (forum member)",
@@ -12,6 +22,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2020-03-31",
    "path": "prediction/p-mayell-bf51.html"
+  },
+  {
+   "id": "p-ndc-bf17",
+   "claim": "DreamerOracle dreams of 4, 8s, interpreted by the dreamer as about 31 to 32 weeks to a financial collapse or crash, around February to March 2020",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2020-03-31",
+   "path": "prediction/p-ndc-bf17.html"
   }
  ]
 }

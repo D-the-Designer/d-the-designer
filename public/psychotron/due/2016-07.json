@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-07",
  "key": "2016-07",
- "count": 1,
+ "count": 2,
  "predictions": [
+  {
+   "id": "p-reddit-bf07",
+   "claim": "u/Italics_RS: England's next prime minister will be a woman",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2016-07-13",
+   "path": "prediction/p-reddit-bf07.html"
+  },
   {
    "id": "p-farsight-bf02",
    "claim": "July 2016 lead event is political protests and unrest (Allgire, Smith, PrinCess Jeanee, Time-Cross)",

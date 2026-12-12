@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-02",
  "key": "2016-02",
- "count": 2,
+ "count": 5,
  "predictions": [
   {
    "id": "p-mayell-bf01",
@@ -22,6 +22,36 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2016-02-29",
    "path": "prediction/p-mayell-bf04.html"
+  },
+  {
+   "id": "p-reddit-bf01",
+   "claim": "u/flamingoy: Robert Mugabe dies in mid-February 2016 and his wife succeeds him (no psychic origin stated)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2016-02-29",
+   "path": "prediction/p-reddit-bf01.html"
+  },
+  {
+   "id": "p-ndc-bf08",
+   "claim": "Eagle1 DreamBot run titled Dreading Charlie's Loss, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-02-10",
+   "path": "prediction/p-ndc-bf08.html"
+  },
+  {
+   "id": "p-ndc-bf09",
+   "claim": "Eagle1 DreamBot run titled The Guard is Saved, with no checkable event stated in the title (title-level entry)",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2016-02-25",
+   "path": "prediction/p-ndc-bf09.html"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2024-03",
+ "key": "2024-03",
+ "count": 2,
+ "predictions": [
+  {
+   "id": "p-ndc-bf23",
+   "claim": "Ridley dreams of war with Arabia, possibly Israel versus Saudi Arabia with possible US involvement",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-03-13",
+   "path": "prediction/p-ndc-bf23.html"
+  },
+  {
+   "id": "p-reddit-bf20",
+   "claim": "u/skateboarding_bear: Malaysia Airlines Flight 370 returns on 8 March 2024, from intuition",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-03-08",
+   "path": "prediction/p-reddit-bf20.html"
+  }
+ ]
+}

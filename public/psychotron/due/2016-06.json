@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-06",
  "key": "2016-06",
- "count": 1,
+ "count": 2,
  "predictions": [
+  {
+   "id": "p-ndc-bf02",
+   "claim": "Maysea dreams of gunmen shooting people in a courtyard by brick buildings, with celebrities present",
+   "source": "National Dream Center (DreamBase and forums)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-06-30",
+   "path": "prediction/p-ndc-bf02.html"
+  },
   {
    "id": "p-farsight-bf01",
    "claim": "June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire, Time-Cross)",

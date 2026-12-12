@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2022-09",
+ "key": "2022-09",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-reddit-bf14",
+   "claim": "u/Possible_Photo484: on 17 September 2022 a meteorite crashes in the middle of New York City and kills 15 people (body removed in archive)",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2022-09-17",
+   "path": "prediction/p-reddit-bf14.html"
+  }
+ ]
+}

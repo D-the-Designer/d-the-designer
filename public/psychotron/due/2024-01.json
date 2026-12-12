@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2024-01",
+ "key": "2024-01",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-reddit-bf18",
+   "claim": "u/_Loosid_: a magnitude 7 or greater earthquake from the San Andreas fault affects the Los Angeles area on 6 January 2024, from a dream journal",
+   "source": "Reddit r/predictions",
+   "lane": "PSYCHIC",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
+   "windowEnd": "2024-01-06",
+   "path": "prediction/p-reddit-bf18.html"
+  }
+ ]
+}
