@@ -1,0 +1,11 @@
+PSYCHOTRON — Vibe Check: the daily temperature
+Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
+
+2026-12-12: combined 42 / 100, Uneasy, 56 read (method version 1)
+  Threads 47 Uneasy: 17 read, 6 hope, 7 doom, 4 neither
+  Facebook 25 Doomy: 10 read, 1 hope, 6 doom, 3 neither
+  Reddit 47 Uneasy: 17 read, 2 hope, 3 doom, 12 neither
+  X 50 Even: 12 read, 4 hope, 4 doom, 4 neither
+  The room is uneasy. A mosque attack in Milwaukee and cyberattack warnings set the doom tone on Threads and Facebook, while Reddit mostly shrugged into hobbies and jokes, and X split between entertainment trends and a fearful crypto argument.
+
+Scale: 0 total doom, 50 even, 100 total hope. Needle per platform = 100 x (hope + half of neither) / posts read; combined is the equal-weight average of sampled platforms. Feeds reward outrage, so this measures the loudest shared layer of social media, not public opinion.
