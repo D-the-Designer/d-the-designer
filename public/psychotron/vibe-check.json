@@ -1,0 +1,124 @@
+{
+ "instrument": "psychotron-vibe-check",
+ "base": "https://d-the-designer.com/psychotron/",
+ "archive": "vibe-check.html",
+ "plain": "plain/vibe-check.txt",
+ "scale": "0 total doom, 50 even, 100 total hope",
+ "readings": [
+  {
+   "combined": {
+    "band": "Uneasy",
+    "needle": 42,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 56,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low. First reading, small samples, two platforms below target, X sampled indirectly. The value of day one is the baseline and the method, not precision.",
+   "date": "2026-12-12",
+   "front_summary": "A mosque attack and cyberattack warnings set the tone; Reddit shrugged into jokes, X split between games and crypto fear.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Doomy",
+     "doom": 6,
+     "doom_themes": [
+      "Milwaukee Islamic Center shooting coverage",
+      "Australia under cyber attack segments, twice",
+      "civilian deaths in the Iran war pressed on a congressman",
+      "gun rights outrage video and hostile comments",
+      "a financial incident exclusive"
+     ],
+     "hope": 1,
+     "hope_themes": [
+      "football players celebrating a win"
+     ],
+     "limitations": "Well below the 40-post target: topic search returned 10 usable public posts. Query choice steers the sample; news-reaction queries pull doom. Treat as a first-day floor sample, not a stable baseline.",
+     "needle": 25,
+     "neither": 3,
+     "posts_read": 10,
+     "sampled": true,
+     "surface": "Public posts from topic search (news reaction, community, economy, celebration), engagement ranked, posted 2026-12-11 to 2026-12-12"
+    },
+    "reddit": {
+     "band": "Uneasy",
+     "doom": 3,
+     "doom_themes": [
+      "a community thread literally titled PSA: Dooming",
+      "Australia cyber attack and data leak alarm",
+      "a beloved dog's last trip to the beach"
+     ],
+     "hope": 2,
+     "hope_themes": [
+      "a cat dressed as a bee",
+      "Bird of the Year contest results"
+     ],
+     "limitations": "Titles only, one per community, snapshot from the previous day. Most top posts are housekeeping, hobbies and questions, so neither dominates and the needle hugs the middle.",
+     "needle": 47,
+     "neither": 12,
+     "posts_read": 17,
+     "sampled": true,
+     "surface": "Top hot post title per community from a public daily snapshot of tracked subreddits, snapshot dated 2026-12-11"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 7,
+     "doom_themes": [
+      "Milwaukee mosque attack and the fight over how it is covered",
+      "a stunt performer's death",
+      "warning of AI cyberattacks on critical infrastructure within 60 days",
+      "publishing industry AI dread"
+     ],
+     "hope": 6,
+     "hope_themes": [
+      "fans rallying behind a singer who opted out of a documentary",
+      "a first Muslim US senator elected in Michigan",
+      "concert joy and pop celebration",
+      "a new coalition government approved in Israel",
+      "a kid making something beautiful with AI"
+     ],
+     "limitations": "Below the 40-post target: the For You feed returned only 2 posts. Trend list is partly personalized to the reading account.",
+     "needle": 47,
+     "neither": 4,
+     "posts_read": 17,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (2 posts), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Even",
+     "doom": 4,
+     "doom_themes": [
+      "crypto fear indexes and quantum security argument",
+      "unemployed scrolling humor",
+      "subscription-everything dread skit"
+     ],
+     "hope": 4,
+     "hope_themes": [
+      "Bitcoin price rebound celebration",
+      "meme coin momentum hype",
+      "warm reaction-gif humor"
+     ],
+     "limitations": "Weakest sample of the four: no direct public feed access without a login wall, so units are trend topics and tracker-reported posts, not posts read in full. Crypto coverage is overrepresented in public trend reporting.",
+     "needle": 50,
+     "neither": 4,
+     "posts_read": 12,
+     "sampled": true,
+     "surface": "Public trending topic lists (worldwide and US) plus most-shared meme and market posts reported by public trend trackers, 2026-12-12"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room is uneasy. A mosque attack in Milwaukee and cyberattack warnings set the doom tone on Threads and Facebook, while Reddit mostly shrugged into hobbies and jokes, and X split between entertainment trends and a fearful crypto argument.",
+   "taken_at": "2026-12-12T11:23:00-08:00"
+  }
+ ]
+}
