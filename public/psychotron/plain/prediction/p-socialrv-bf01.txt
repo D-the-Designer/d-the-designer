@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction p-socialrv-bf01
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-socialrv-bf01.html
+
+Claim: Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows
+Said by: Social RV (HARD)
+Date made: 2026-12-12
+Comes due: 2026-12-12 to 2026-12-12
+Checked on: 2026-12-12
+Places: Worldwide
+Topics: Weird/Contact, Tech/AI
+Confidence as stated: stated as p far below 0.05
+Result so far: Partial (Partly right)
+What happened: Read date 2026-12-12, stated for future recheck because the statistics page updates continuously; saidOn and the window are that read and check date. The arithmetic checks: 53.6 percent over 34,363 sessions is z about 13.4, far beyond 1 in a billion under a fair-coin model. But the claim rests on an AI judge whose ranking biases are unmeasured, targets drawn from a small pool (300+ targets, so repeat exposure is certain at this volume), and one viewer, Viewer1111, supplying 6,051 sessions at 66.4 percent top-half. Remove that one viewer and the platform rate falls to about 50.9 percent over 28,312 sessions, z about 3.0: still above chance on its own numbers, a very different headline. No peer review; raw data offered to researchers on request, which is good practice and the route to checking it properly. Historical backfill extracted 2026-12-12 from public material only; HARD-lane aggregate-claim methods audit entry, not a dated future-event call. Public material only; no membership or paywall was bypassed.
+Original source: https://www.social-rv.com/stats
+
+Record ID: p-socialrv-bf01

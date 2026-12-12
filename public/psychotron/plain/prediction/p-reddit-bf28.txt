@@ -11,6 +11,6 @@ Topics: Economy/Jobs
 Confidence as stated: unstated
 Result so far: Miss (Did not happen)
 What happened: SPY closed at 755.72 on 30 October 2026, down sharply. The claim was hedged in the title itself. The source URL is the same archive query as the previous entry because the archive returned an image URL, not a permalink. A consecutive pair with the previous entry from the same author, included together on purpose. Historical backfill extracted 2026-12-12 from public material only; checkable-core sample, not a representative sample. Captured via a public archive; live Reddit status was not verified in extraction.
-Original source: https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1xhrctb,1xiluvz&fields=id,author,title,selftext,created_utc,subreddit,url
+Original source: https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1xhrctb%2C1xiluvz&fields=id%2Cauthor%2Ctitle%2Cselftext%2Ccreated_utc%2Csubreddit%2Curl
 
 Record ID: p-reddit-bf28

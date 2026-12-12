@@ -1,8 +1,12 @@
 PSYCHOTRON — Read the predictions
 Permanent address: https://d-the-designer.com/psychotron/predictions.html
-Snapshot 2026-12-12. 500 predictions from 65 forecasters.
+Snapshot 2026-12-12. 512 predictions from 67 forecasters.
 
 Checked lately
+- [Partly right] Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf04.html
+- [Partly right] Social RV: the platform is the largest open community of remote viewers online, 6,000+ users, 15,000+ sessions, 300+ targets, $200k+ funded toward psi research, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf03.html
+- [Partly right] Social RV platform: standout viewers beat chance individually, led by Viewer1111 at 66.4 percent top-half over 6,051 sessions, among 163 viewers with at least 20 judged sessions, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf02.html
+- [Partly right] Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf01.html
 - [Did not happen] u/Express_Composer_338: Elon Musk buys TikTok from Chinese officials, with a content overhaul to follow — Reddit r/predictions, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-reddit-bf25.html
 - [Partly right] Israel will ultimately strike Iran and will go into Lebanon, escalating both conflicts — Coffee with Craig — Craig Hamilton-Parker, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-nls-bf01.html
 - [Too vague] Unseenweaver dreams a sequence: US-Russian submarine collision and naval stand-off, OPEC switching oil trade to Russian currency, Russia giving Iran nuclear technology, Israel attacking Iranian nuclear sites — National Dream Center (DreamBase and forums), due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-ndc-bf24.html
@@ -14,10 +18,6 @@ Checked lately
 - [Partly right] Cryptocurrency makes a major upward move most people will miss, in November 2026 — Dark Predictions (Derek), due 2026-11-30 https://d-the-designer.com/psychotron/prediction/p-dark-bf16.html
 - [Too vague] Week of 23 to 29 November 2026, Extraterrestrial focus: covert manipulation chain from a stressed human leader through a female intermediary to a tall non-human supervisor (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-29 https://d-the-designer.com/psychotron/prediction/p-farsight-bf38.html
 - [Too vague] Week of 23 to 29 November 2026, Economic focus: a powerful woman under intense political-economic stress (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-29 https://d-the-designer.com/psychotron/prediction/p-farsight-bf37.html
-- [Partly right] Week of 23 to 29 November 2026, Military focus: heavy logistical staging around a massive structure or vessel, without major detonations, a preparation week (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-29 https://d-the-designer.com/psychotron/prediction/p-farsight-bf36.html
-- [Too vague] Denominator note: no weekly forecast for the week of 16 to 22 November 2026; Spotlight substituted an extraterrestrial transmission segment (Courtney Brown, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-22 https://d-the-designer.com/psychotron/prediction/p-farsight-bf35.html
-- [Too vague] Week of 9 to 15 November 2026, Economic focus: a calm, tightly hierarchical group makes decisions producing widespread physical desolation (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-15 https://d-the-designer.com/psychotron/prediction/p-farsight-bf34.html
-- [Partly right] Week of 9 to 15 November 2026, Military focus: a controlled explosive energy release inside a metallic vehicle, leaving vast cold barren wreckage (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-11-15 https://d-the-designer.com/psychotron/prediction/p-farsight-bf33.html
 
 Coming due next
 - [Still to come] CSU April 2026 Atlantic hurricane forecast: 13 named storms, 6 hurricanes, 2 major hurricanes — a somewhat below-average season (~75% of the 1991-2020 average), on an expected robust El Niño — Colorado State University — Hurricane Forecast (Klotzbach), due 2026-11-30 https://d-the-designer.com/psychotron/prediction/wx-csu-2026.html
@@ -81,17 +81,20 @@ Due in 2010 (3)
 - [Came true] Information overload and 'future shock' (Future Shock, 1970): too much change and too much information, arriving too fast, becomes a named mass condition — stress, decision paralysis and the feeling of being overwhelmed by choice — Alvin & Heidi Toffler, due 2010-12-31 https://d-the-designer.com/psychotron/prediction/t-toffler-overload.html
 - [Partly right] The Fourth Turning (1997): 'Around the year 2005, a sudden spark will catalyze a Crisis mood' — a new Fourth Turning (Crisis era) begins — Strauss–Howe Generational Cycle, due 2010-12-31 https://d-the-designer.com/psychotron/prediction/x-howe-1997.html
 
-Due in 2011 (2)
+Due in 2011 (3)
 - [Did not happen] The Rapture and end of the world occur on 21 May 2011 — Harold Camping, due 2011-05-21 https://d-the-designer.com/psychotron/prediction/p-camping-1.html
+- [Partly right] Greg Kolodziejzyk, cited throughout APP reporting: a 13-year single-operator ARV experiment (1998 to 2011) achieved 52.65 percent correct over 5,677 trials (z = 4.0), 60.3 percent of 285 project questions correct, and 60 percent of 181 capital-risked trades profitable for about $146,587 profit — IRVA Applied Precognition Project (APP), due 2011-09-26 https://d-the-designer.com/psychotron/prediction/p-irva-bf08.html
 - [Did not happen] Revised date: the world ends on 21 October 2011 (May was a 'spiritual' judgement) — Harold Camping, due 2011-10-21 https://d-the-designer.com/psychotron/prediction/p-camping-2.html
 
 Due in 2012 (1)
 - [Came true] The 2012 presidential election: Silver gives Obama about a 91% chance on election eve and the right winner in all 50 states plus DC — while much television coverage calls the race too close to call — Nate Silver — Silver Bulletin, due 2012-11-06 https://d-the-designer.com/psychotron/prediction/st-silver-2012.html
 
-Due in 2015 (1)
+Due in 2015 (3)
+- [Partly right] APP group Winner Winner Chicken Dinner (WWC), manager Scott Williams: 90 percent hit rate over its last 25 non-pass sessions as 2015 ended, cumulative almost 72 percent over more than 100 sessions, beating Rosenblatt's long-standing 80 percent goal — IRVA Applied Precognition Project (APP), due 2015-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf02.html
+- [Did not happen] Project Firefly (APP): a yearlong ARV project to create wealth aggressively on FOREX using Kelly wagering, assuming a 60 percent base hit rate, would grow pooled investor funds — IRVA Applied Precognition Project (APP), due 2015-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf03.html
 - [Came true] The Good Judgment Project (IARPA tournament, 2011-2015): trained volunteer forecasters — the top 2% dubbed superforecasters — will beat intelligence analysts who have classified information by roughly 30%, and beat every rival university team by a wide margin — Philip Tetlock — Good Judgment Project / Superforecasters, due 2015-12-31 https://d-the-designer.com/psychotron/prediction/st-tetlock-gjp.html
 
-Due in 2016 (37)
+Due in 2016 (38)
 - [Too vague] Eagle1 DreamBot run titled Aliens Choose Jesus, with no checkable event stated in the title (title-level entry) — National Dream Center (DreamBase and forums), due 2016-01-26 https://d-the-designer.com/psychotron/prediction/p-ndc-bf07.html
 - [Partly right] A new planet is discovered in January 2016 (reader Bill) — Jeanne Mayell + Read the Future group, due 2016-01-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf02.html
 - [Came true] The market is volatile in January 2016 but does not crash (Mayell) — Jeanne Mayell + Read the Future group, due 2016-01-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf03.html
@@ -117,6 +120,7 @@ Due in 2016 (37)
 - [Too vague] A candidate blue on the outside, red inside wins, November 2016 — Jeanne Mayell + Read the Future group, due 2016-11-30 https://d-the-designer.com/psychotron/prediction/p-mayell-bf06.html
 - [Came true] The Electoral College results do not change the election, December 2016 — Jeanne Mayell + Read the Future group, due 2016-12-19 https://d-the-designer.com/psychotron/prediction/p-mayell-bf08.html
 - [Too vague] December 2016 lead event, from November 2016 sessions (Farsight viewers, Time-Cross) — Farsight Institute (Courtney Brown), due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-farsight-bf07.html
+- [Partly right] APP umbrella groups, reported by Rosenblatt: overall ARV hit rate of 62 percent across APP groups, highly significant, as of 2016, with 300 members at the time — IRVA Applied Precognition Project (APP), due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf01.html
 - [Did not happen] Peace in Syria, December 2016 — Jeanne Mayell + Read the Future group, due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf07.html
 - [Did not happen] A huge cyclone in the Texas panhandle, 2016 — Jeanne Mayell + Read the Future group, due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf09.html
 - [Did not happen] Eagle1 DreamBot run: trending words headed by Japanese, attacks, invasion, collapse imply a Japanese attack, invasion or collapse event in 2016 — National Dream Center (DreamBase and forums), due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-ndc-bf01.html
@@ -130,7 +134,7 @@ Due in 2016 (37)
 - [Did not happen] u/danceswithwool: Stephen Hawking dies in 2016 — Reddit r/predictions, due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-reddit-bf06.html
 - [Partly right] u/DieWalkure: Russia is about to make war with Ukraine — Reddit r/predictions, due 2016-12-31 https://d-the-designer.com/psychotron/prediction/p-reddit-bf08.html
 
-Due in 2017 (20)
+Due in 2017 (21)
 - [Did not happen] Hillary Clinton is inaugurated, January 2017 (many of the group; Mayell herself labels it wishful thinking) — Jeanne Mayell + Read the Future group, due 2017-01-20 https://d-the-designer.com/psychotron/prediction/p-mayell-bf10.html
 - [Did not happen] u/RightClickSaveWorld: Marco Rubio becomes president from the 2016 election, via one of three scenarios (political analysis, no psychic origin stated) — Reddit r/predictions, due 2017-01-20 https://d-the-designer.com/psychotron/prediction/p-reddit-bf04.html
 - [Partly right] January 2017 lead event, from December 2016 sessions (Farsight viewers, Time-Cross) — Farsight Institute (Courtney Brown), due 2017-01-31 https://d-the-designer.com/psychotron/prediction/p-farsight-bf08.html
@@ -145,6 +149,7 @@ Due in 2017 (20)
 - [Did not happen] Denmark and Italy pull out of the EU as the euro crashes in 2017 — Coffee with Craig — Craig Hamilton-Parker, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf06.html
 - [Did not happen] Large fire at the UK Houses of Parliament in 2017 — Coffee with Craig — Craig Hamilton-Parker, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf08.html
 - [Did not happen] Assassination and kidnap attempt on the Pope at the Vatican in 2017, with Swiss guards killed — Coffee with Craig — Craig Hamilton-Parker, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf10.html
+- [Too vague] Applied Precognition Project Institute (APPI), via Rosenblatt: funds under management produced annualized returns of 63 percent in 2015, 155 percent in 2016 and 22 percent in 2017 using all precogs, averaging 215 percent for best performers only — IRVA Applied Precognition Project (APP), due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf04.html
 - [Partly right] Charitable giving skyrockets in 2017 (Mayell) — Jeanne Mayell + Read the Future group, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf11.html
 - [Came true] An epic storm with many fatalities, palm trees blowing sideways, 2017 (Mayell) — Jeanne Mayell + Read the Future group, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf12.html
 - [Came true] Financial markets are volatile and reach new highs but do not crash in 2017 (Mayell) — Jeanne Mayell + Read the Future group, due 2017-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf13.html
@@ -179,7 +184,7 @@ Due in 2018 (25)
 - [Partly right] People are feeling inflation, late 2018 (reader Joy) — Jeanne Mayell + Read the Future group, due 2018-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf29.html
 - [Partly right] Increasingly desperate to keep power, the GOP uses darker means, 2018 (Mayell) — Jeanne Mayell + Read the Future group, due 2018-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf30.html
 
-Due in 2019 (24)
+Due in 2019 (25)
 - [Too vague] Eagle1 DreamBot run titled Higher, Faster, Deeper, with no checkable event stated in the title (title-level entry) — National Dream Center (DreamBase and forums), due 2019-01-17 https://d-the-designer.com/psychotron/prediction/p-ndc-bf15.html
 - [Partly right] Britain votes to leave the EU and then actually leaves, on a timetable years ahead of the real one — Coffee with Craig — Craig Hamilton-Parker, due 2019-03-29 https://d-the-designer.com/psychotron/prediction/p-hp-bf03.html
 - [Partly right] Theresa May is there till March 2019, not beyond, and does not survive Brexit — Coffee with Craig — Craig Hamilton-Parker, due 2019-03-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf20.html
@@ -195,6 +200,7 @@ Due in 2019 (24)
 - [Partly right] Exceptionally big bush fires cause chaos in Australia in 2019, Canberra most affected — Coffee with Craig — Craig Hamilton-Parker, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf25.html
 - [Did not happen] Trump gets sick in 2019, possibly a perforated bowel, serious but not life-threatening, briefly unable to work — Coffee with Craig — Craig Hamilton-Parker, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf26.html
 - [Came true] Another UK election late in 2019, Conservatives win, with the rise of a new political party — Coffee with Craig — Craig Hamilton-Parker, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf27.html
+- [Partly right] APP Sublime RV group (Katz, Smith, Bulgatz, Graff, Lane): associative remote dreaming predicts sporting outcomes above chance, 17 hits in 28 group predictions over a year-long double-blind study, monetary gain a little under 400 percent of initial stake — IRVA Applied Precognition Project (APP), due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf05.html
 - [Came true] Fires in Australia like never seen, Sydney covered in smoke, national emergency, December 2019 (reader Bluebelle) — Jeanne Mayell + Read the Future group, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf31.html
 - [Partly right] A mass shooting somewhere cold, outdoors, holiday shopping, at least 3 dead, blood on snow, December 2019 (reader Laura F) — Jeanne Mayell + Read the Future group, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf32.html
 - [Partly right] Something happening in Iraq in December 2019 (reader TriciaCT) — Jeanne Mayell + Read the Future group, due 2019-12-31 https://d-the-designer.com/psychotron/prediction/p-mayell-bf33.html
@@ -252,7 +258,7 @@ Due in 2020 (45)
 - [Came true] The 'prosumer' economy (The Third Wave, 1980): the split between producer and consumer heals — people increasingly make, publish, fix and serve for themselves (self-service, do-it-yourself, home and user-made production) as a central part of economic life — Alvin & Heidi Toffler, due 2020-12-31 https://d-the-designer.com/psychotron/prediction/t-toffler-prosumer.html
 - [Did not happen] Life moves into the sea (Future Shock, 1970, quoting Scripps' Dr F. N. Spiess): within fifty years people will occupy and live in the ocean — undersea settlements as real living space — Alvin & Heidi Toffler, due 2020-12-31 https://d-the-designer.com/psychotron/prediction/t-toffler-undersea.html
 
-Due in 2021 (12)
+Due in 2021 (13)
 - [Too vague] DreamerOracle Prediction-prefixed thread titled Kitchener Plan, with no checkable event visible at title level (title-level entry) — National Dream Center (DreamBase and forums), due 2021-01-15 https://d-the-designer.com/psychotron/prediction/p-ndc-bf21.html
 - [Partly right] Revised call: Donald Trump wins the US election but becomes ill and is forced to quit — Coffee with Craig — Craig Hamilton-Parker, due 2021-01-20 https://d-the-designer.com/psychotron/prediction/p-hp-bf02.html
 - [Partly right] A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham) — Jeanne Mayell + Read the Future group, due 2021-01-20 https://d-the-designer.com/psychotron/prediction/p-mayell-bf14.html
@@ -264,6 +270,7 @@ Due in 2021 (12)
 - [Partly right] December 2021 includes a major industrial explosion destroying a structure in an urban area, with injuries (Intysam, Human News) — Farsight Institute (Courtney Brown), due 2021-12-31 https://d-the-designer.com/psychotron/prediction/p-farsight-bf19.html
 - [Did not happen] War between Saudi Arabia and Iran in 2020 to 2021, with an American aircraft carrier struck by a missile — Coffee with Craig — Craig Hamilton-Parker, due 2021-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf33.html
 - [Did not happen] Another tsunami in Japan in 2021, and earthquakes rock the Himalayas, Iran and America — Coffee with Craig — Craig Hamilton-Parker, due 2021-12-31 https://d-the-designer.com/psychotron/prediction/p-hp-bf37.html
+- [Came true] APP ARV trials, rater reliability study (Katz, Grgic, Tressoldi, Fendley): judging is the weak joint in ARV, with nine judges in 100 percent agreement in only 6 of 86 completed trials with 220 transcripts (6.9 percent), and experienced judges obtaining significantly higher hit rates — IRVA Applied Precognition Project (APP), due 2021-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf06.html
 - [Came true] US and Western European political instability rises sharply to a peak around 2020 (forecast published in Nature, Feb 2010, a decade ahead) — Peter Turchin / Cliodynamics, due 2021-12-31 https://d-the-designer.com/psychotron/prediction/x-turchin-2010.html
 
 Due in 2022 (10)
@@ -348,7 +355,7 @@ Due in 2025 (37)
 - [Did not happen] The December 2024 ritual: strategists' median S&P 500 target for year-end 2025 was ~6,500 (most big firms clustered at 6,400-6,700) — Wall Street Strategists — S&P 500 Year-End Targets, due 2025-12-31 https://d-the-designer.com/psychotron/prediction/stk-consensus-2025.html
 - [Came true] The 'electronic cottage' (The Third Wave, 1980): work returns to the home — a large share of knowledge workers do their jobs from home, linked to employers and each other by computers and telecommunications — Alvin & Heidi Toffler, due 2025-12-31 https://d-the-designer.com/psychotron/prediction/t-toffler-cottage.html
 
-Due in 2026 (92)
+Due in 2026 (97)
 - [Partly right] A well-known rapper dies in January 2026 — Dark Predictions (Derek), due 2026-01-31 https://d-the-designer.com/psychotron/prediction/p-dark-bf01.html
 - [Did not happen] The US president has a serious fall or injury in January 2026 — Dark Predictions (Derek), due 2026-01-31 https://d-the-designer.com/psychotron/prediction/p-dark-bf02.html
 - [Came true] Annular solar eclipse visible only from Antarctica and the southern oceans — NASA, due 2026-02-17 https://d-the-designer.com/psychotron/prediction/h-ecl-2026a.html
@@ -408,6 +415,10 @@ Due in 2026 (92)
 - [Too vague] Unseenweaver dreams a sequence: US-Russian submarine collision and naval stand-off, OPEC switching oil trade to Russian currency, Russia giving Iran nuclear technology, Israel attacking Iranian nuclear sites — National Dream Center (DreamBase and forums), due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-ndc-bf24.html
 - [Partly right] Israel will ultimately strike Iran and will go into Lebanon, escalating both conflicts — Coffee with Craig — Craig Hamilton-Parker, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-nls-bf01.html
 - [Did not happen] u/Express_Composer_338: Elon Musk buys TikTok from Chinese officials, with a content overhaul to follow — Reddit r/predictions, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-reddit-bf25.html
+- [Partly right] Social RV platform: across all judged blind sessions, viewers land the real target in the top half of a blind 10-candidate ranking more often than chance, 18,426 of 34,363 sessions (53.6 percent) as read 2026-12-12, with claimed odds of pure luck less than 1 in a billion; recheck as the dataset grows — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf01.html
+- [Partly right] Social RV platform: standout viewers beat chance individually, led by Viewer1111 at 66.4 percent top-half over 6,051 sessions, among 163 viewers with at least 20 judged sessions, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf02.html
+- [Partly right] Social RV: the platform is the largest open community of remote viewers online, 6,000+ users, 15,000+ sessions, 300+ targets, $200k+ funded toward psi research, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf03.html
+- [Partly right] Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12 — Social RV, due 2026-12-12 https://d-the-designer.com/psychotron/prediction/p-socialrv-bf04.html
 - [Partly right] Week of 7 to 13 December 2026, Military focus: rapid organized deployment against a colossal structure or mountain leaves extensive blast devastation and casualties (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-12-13 https://d-the-designer.com/psychotron/prediction/p-farsight-bf42.html
 - [Partly right] Week of 7 to 13 December 2026, Economic focus: severe pre-collapse dread among insiders, but no immediate market crash that week (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-12-13 https://d-the-designer.com/psychotron/prediction/p-farsight-bf43.html
 - [Too vague] Week of 7 to 13 December 2026, Extraterrestrial focus: a tall white-haired political leader's mind is actively influenced by a non-human entity (Ashael, AI viewer, Spotlight) — Farsight Institute (Courtney Brown), due 2026-12-13 https://d-the-designer.com/psychotron/prediction/p-farsight-bf44.html
@@ -427,6 +438,7 @@ Due in 2026 (92)
 - [Still to come] Grand Theft Auto VI is launched — FutureTimeline, due 2026-12-31 https://d-the-designer.com/psychotron/prediction/h-gtavi.html
 - [Still to come] Flooding in New York worsens as the city sinks on reclaimed land, December 2026 — Dark Predictions (Derek), due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-dark-bf19.html
 - [Too vague] The United States will experience a major attack within its continental borders relatively soon, possibly false-flag in character (Courtney Brown and Farsight viewers, The Next U.S. Attack) — Farsight Institute (Courtney Brown), due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-farsight-bf28.html
+- [Partly right] Jon Knowles (APP-associated, co-author of Associative Remote Viewing): binary ARV success rates in APP fell from about 60 percent to about 51 percent over time, while unitary ARV shows about 60 percent across roughly 175 trials — IRVA Applied Precognition Project (APP), due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-irva-bf07.html
 - [Too vague] Her guides call 2026 the year of reckoning, when results become more visible, with change stretching to about 2032 — Nicky Alan, due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-nls-bf03.html
 - [Too vague] By 2026 you will begin to see the light at the end of the tunnel (speaking for the Pleiadians) — Wendy Kennedy (Pleiadians), due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-nls-bf05.html
 - [Too vague] The Mandela effect will be big in 2026, with people experiencing shifted realities — Nikki Dutta, due 2026-12-31 https://d-the-designer.com/psychotron/prediction/p-nls-bf06.html

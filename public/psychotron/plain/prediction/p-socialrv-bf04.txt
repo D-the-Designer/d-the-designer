@@ -1,0 +1,16 @@
+PSYCHOTRON — Prediction p-socialrv-bf04
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-socialrv-bf04.html
+
+Claim: Social RV: blockchain-backed sessions prove blindness, with the target selected after submission and the order recorded on Solana, tamper-evident, as read 2026-12-12
+Said by: Social RV (HARD)
+Date made: 2026-12-12
+Comes due: 2026-12-12 to 2026-12-12
+Checked on: 2026-12-12
+Places: Worldwide
+Topics: Tech/AI, Weird/Contact
+Confidence as stated: unstated
+Result so far: Partial (Partly right)
+What happened: Method guide as read 2026-12-12; saidOn and the window are that read and check date. The design, as described, does prove session-before-target ordering for blockchain-backed sessions. It does not cover ordinary sessions, where the target is drawn first and held sealed by the platform, so blindness there rests on trusting the platform. The statistics page does not state what fraction of the 34,363 sessions are blockchain-backed. That fraction is the number Psychotron should ask for. Historical backfill extracted 2026-12-12 from public material only; HARD-lane aggregate-claim methods audit entry, not a dated future-event call. Public material only; no membership or paywall was bypassed.
+Original source: https://www.social-rv.com/stats
+
+Record ID: p-socialrv-bf04
