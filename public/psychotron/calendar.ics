@@ -201,6 +201,36 @@ SUMMARY:Check: Cuba in the news\, February 2016
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf04.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf01@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160630
+SUMMARY:Check: June 2016 lead event involves a mass-casualty attack on a crowded public venue (Dick Allgire\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf02@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160731
+SUMMARY:Check: July 2016 lead event is political protests and unrest (Allgire\, Smith\, PrinCess Jeanee\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf02.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf03@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160831
+SUMMARY:Check: August 2016 lead events are war and earthquakes (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf03.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf04@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20160930
+SUMMARY:Check: September 2016 lead event\, from August 2016 sessions by four viewers (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf04.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf05@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161031
+SUMMARY:Check: October 2016 lead event\, from September 2016 sessions (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf05.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf05@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20161130
 SUMMARY:Check: A woman gets a massive vote\, November 2016
@@ -211,6 +241,12 @@ UID:p-mayell-bf06@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20161130
 SUMMARY:Check: A candidate blue on the outside\, red inside wins\, November 2016
 DESCRIPTION:Jeanne Mayell + Read the Future group — Too vague. https://d-the-designer.com/psychotron/prediction/p-mayell-bf06.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf06@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161130
+SUMMARY:Check: November 2016 lead event\, from October 2016 sessions (Aziz Brown\, PrinCess Jeanee\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf06.html
 END:VEVENT
 BEGIN:VEVENT
 UID:st-silver-2016@d-the-designer.com/psychotron
@@ -229,6 +265,12 @@ UID:p-mayell-bf08@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20161219
 SUMMARY:Check: The Electoral College results do not change the election\, December 2016
 DESCRIPTION:Jeanne Mayell + Read the Future group — Came true. https://d-the-designer.com/psychotron/prediction/p-mayell-bf08.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf07@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20161231
+SUMMARY:Check: December 2016 lead event\, from November 2016 sessions (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf07.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf10@d-the-designer.com/psychotron
@@ -285,6 +327,12 @@ SUMMARY:Check: A herd of elephants grazing peacefully\, 2017 (Mayell\, symbolic)
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf20.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf08@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170131
+SUMMARY:Check: January 2017 lead event\, from December 2016 sessions (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf08.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf14@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20210120
 SUMMARY:Check: A virus from Africa during Trump's first term is used to impose a state of emergency (reader Graham)
@@ -295,6 +343,24 @@ UID:p-mayell-bf19@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20170228
 SUMMARY:Check: A scandal with Russia\, February 2017
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf19.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf09@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170331
+SUMMARY:Check: March 2017 includes a volcanic explosion injuring people\, filmed at close range (Aziz Brown\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf09.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf10@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20170930
+SUMMARY:Check: A 2017 month's lead event is a major hurricane and flood disaster\, from the August to September 2017 run (Farsight viewe
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf11@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20171231
+SUMMARY:Check: Late 2017 lead events include mass-casualty shooting violence (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf11.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf21@d-the-designer.com/psychotron
@@ -345,10 +411,28 @@ SUMMARY:Check: Increasingly desperate to keep power\, the GOP uses darker means\
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf30.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf12@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20180331
+SUMMARY:Check: Early 2018 lead events\, windows January to March 2018 (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf12.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf13@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20180731
+SUMMARY:Check: Mid 2018 lead events\, windows April to July 2018 (Farsight viewers\, Time-Cross)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf13.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf24@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20181231
 SUMMARY:Check: More lava fire in Hawaii\, then another volcano\, one in Italy\, and Yellowstone rumblings\, from May 2018 (reader Christina
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf24.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf14@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20181130
+SUMMARY:Check: November 2018 Time Cross sessions on Denver International Airport (PrinCess Jeanee\, Melena Hall\, Kahmia Dunson)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf14.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-bf26@d-the-designer.com/psychotron
@@ -525,10 +609,34 @@ SUMMARY:Check: An important bug is being studied in a lab\, April 2020 (reader K
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf45.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf15@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20200430
+SUMMARY:Check: April 2020 news is dominated by pandemic-related events (Farsight viewers\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Came true. https://d-the-designer.com/psychotron/prediction/p-farsight-bf15.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf16@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: Each month in 2020 brings a major extraterrestrial event affecting Earth humans\, forecast a month ahead (Farsight viewer
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf16.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-mayell-bf55@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20201031
 SUMMARY:Check: Halloween is cancelled\, October 2020 (reader Baba)
 DESCRIPTION:Jeanne Mayell + Read the Future group — Partly right. https://d-the-designer.com/psychotron/prediction/p-mayell-bf55.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf26@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20201231
+SUMMARY:Check: December 2020 lead events\, from a six-viewer episode (Farsight viewers\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf25@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211031
+SUMMARY:Check: Autumn 2021 monthly lead events\, September and October 2021 episodes (Farsight viewers\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf25.html
 END:VEVENT
 BEGIN:VEVENT
 UID:x-dalio-bigcycle@d-the-designer.com/psychotron
@@ -549,6 +657,54 @@ SUMMARY:Check: The dollar's share of global reserves continues its long decline 
 DESCRIPTION:Ray Dalio — Big Cycle — Still to come. https://d-the-designer.com/psychotron/prediction/x-dalio-dollar.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf17@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: December 2021 includes a destructive tornado outbreak in the US Midwest (PrinCess Jeanee and Shantae\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf17.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf18@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: December 2021 includes mass street protests against military rule (Farsight viewers\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf18.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf19@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20211231
+SUMMARY:Check: December 2021 includes a major industrial explosion destroying a structure in an urban area\, with injuries (Intysam\, Hum
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf19.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf23@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220331
+SUMMARY:Check: March 2022 is dominated by evacuations and refugee flows from a war (Shantae\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf24@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220430
+SUMMARY:Check: April 2022: fighting in Ukraine does not end quickly\, warlike activity continues (Farsight viewers\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Came true. https://d-the-designer.com/psychotron/prediction/p-farsight-bf24.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf20@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220630
+SUMMARY:Check: June 2022 includes mass livestock deaths from heat (Shantae\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf20.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf21@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220630
+SUMMARY:Check: June 2022 includes a significant meeting in an urban area (Kahmia Dunson\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf22@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20220630
+SUMMARY:Check: June 2022 includes war-related destruction in an urban area (Aziz Brown\, Human News)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf22.html
+END:VEVENT
+BEGIN:VEVENT
 UID:h-un-india@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20231231
 SUMMARY:Check: India surpasses China as the world's most populous country
@@ -559,6 +715,18 @@ UID:x-turchin-endtimes@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20301231
 SUMMARY:Check: End Times (2023): US disintegration pressure persists through the 2020s until inequality and elite overproduction are ac
 DESCRIPTION:Peter Turchin / Cliodynamics — Still to come. https://d-the-designer.com/psychotron/prediction/x-turchin-endtimes.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf28@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Check: The United States will experience a major attack within its continental borders relatively soon\, possibly false-flag in 
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf28.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf30@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20241231
+SUMMARY:Check: UFOs and drones will show themselves more in 2024\, with larger craft and mass sightings (Courtney Brown)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf30.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sw-panel-sc25@d-the-designer.com/psychotron
@@ -583,6 +751,12 @@ UID:g-markets-2024@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20241105
 SUMMARY:Check: The markets' 2024 call: on the morning before election day\, Polymarket prices Trump at about a 59% chance of winning the
 DESCRIPTION:Prediction Markets (Polymarket / Kalshi) — Came true. https://d-the-designer.com/psychotron/prediction/g-markets-2024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf27@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20250131
+SUMMARY:Check: December 2024 to January 2025 brings disputed sovereignty and possible military fragmentation after a disputed US electi
+DESCRIPTION:Farsight Institute (Courtney Brown) — Did not happen. https://d-the-designer.com/psychotron/prediction/p-farsight-bf27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f-gta-past@d-the-designer.com/psychotron
@@ -643,6 +817,12 @@ UID:f-unemploy@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20351231
 SUMMARY:Check: Technological unemployment rises rapidly as AI/automation displaces whole job categories (2025-2050 trend call)
 DESCRIPTION:FutureTimeline — Still to come. https://d-the-designer.com/psychotron/prediction/f-unemploy.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf29@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20260804
+SUMMARY:Check: Unprecedented change in the United States and the world over the 15 months from May 2025 (Courtney Brown\, Spotlight)
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf29.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-mayell-snap@d-the-designer.com/psychotron
@@ -945,6 +1125,18 @@ SUMMARY:Check: BepiColombo (ESA/JAXA\, launched 2018) enters orbit around Mercur
 DESCRIPTION:ESA — Still to come. https://d-the-designer.com/psychotron/prediction/h-bepi-2026.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf31@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261108
+SUMMARY:Check: Week of 2 to 8 November 2026: tense negotiations erupt mid-week into a projectile military strike on coastal structures\,
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf31.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf32@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261108
+SUMMARY:Check: Week of 2 to 8 November 2026 also includes an extensive space-based military clash between extraterrestrial groups (Jini
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf32.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pol-sabato-2026@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20261103
 SUMMARY:Check: Crystal Ball FINAL 2026 ratings: Democrats favored to capture BOTH chambers — House 239 at least Leans Democratic vs 196
@@ -969,6 +1161,18 @@ SUMMARY:Check: The 2026 midterms\, Silver Bulletin's FLIPR model\, final reading
 DESCRIPTION:Nate Silver — Silver Bulletin — Came true. https://d-the-designer.com/psychotron/prediction/st-silver-2026.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf33@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261115
+SUMMARY:Check: Week of 9 to 15 November 2026\, Military focus: a controlled explosive energy release inside a metallic vehicle\, leaving 
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf33.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf34@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261115
+SUMMARY:Check: Week of 9 to 15 November 2026\, Economic focus: a calm\, tightly hierarchical group makes decisions producing widespread p
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf34.html
+END:VEVENT
+BEGIN:VEVENT
 UID:a-peru-venus@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20261113
 SUMMARY:Check: Tip-Off astro claim check: Venus stations direct on 13 November 2026 (station dates published in Peru's forecast materia
@@ -981,10 +1185,70 @@ SUMMARY:Check: H6 (horary\, shape not schedule): the two-tier shape — enclave/
 DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-h6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-farsight-bf35@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261122
+SUMMARY:Check: Denominator note: no weekly forecast for the week of 16 to 22 November 2026\; Spotlight substituted an extraterrestrial t
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf36@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261129
+SUMMARY:Check: Week of 23 to 29 November 2026\, Military focus: heavy logistical staging around a massive structure or vessel\, without m
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf36.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf37@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261129
+SUMMARY:Check: Week of 23 to 29 November 2026\, Economic focus: a powerful woman under intense political-economic stress (Ashael\, AI vie
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf37.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf38@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261129
+SUMMARY:Check: Week of 23 to 29 November 2026\, Extraterrestrial focus: covert manipulation chain from a stressed human leader through a
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf38.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf39@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Check: Week of 30 November to 6 December 2026\, Military focus: a major circular energetic explosion inside a mountainous indent
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf39.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf40@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Check: Week of 30 November to 6 December 2026\, Economic focus: unified optimism suppressing doubt among decision-makers around 
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf40.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf41@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Check: Week of 30 November to 6 December 2026\, Extraterrestrial focus: transparent non-human beings covertly intervene to assis
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf41.html
+END:VEVENT
+BEGIN:VEVENT
 UID:wx-ofa-2627@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Check: Old Farmer's Almanac\, winter 2026-27: a mostly MILD US winter — but colder and snowier than normal from central New Engl
 DESCRIPTION:The Old Farmer's Almanac — Still to come. https://d-the-designer.com/psychotron/prediction/wx-ofa-2627.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf42@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Check: Week of 7 to 13 December 2026\, Military focus: rapid organized deployment against a colossal structure or mountain leave
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf42.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf43@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Check: Week of 7 to 13 December 2026\, Economic focus: severe pre-collapse dread among insiders\, but no immediate market crash t
+DESCRIPTION:Farsight Institute (Courtney Brown) — Partly right. https://d-the-designer.com/psychotron/prediction/p-farsight-bf43.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-farsight-bf44@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Check: Week of 7 to 13 December 2026\, Extraterrestrial focus: a tall white-haired political leader's mind is actively influence
+DESCRIPTION:Farsight Institute (Courtney Brown) — Too vague. https://d-the-designer.com/psychotron/prediction/p-farsight-bf44.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-threads-mrpool-starlink@d-the-designer.com/psychotron

@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2017",
  "key": "2017",
- "count": 9,
+ "count": 13,
  "predictions": [
   {
    "id": "p-mayell-bf10",
@@ -84,6 +84,16 @@
    "path": "prediction/p-mayell-bf20.html"
   },
   {
+   "id": "p-farsight-bf08",
+   "claim": "January 2017 lead event, from December 2016 sessions (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-01-31",
+   "path": "prediction/p-farsight-bf08.html"
+  },
+  {
    "id": "p-mayell-bf19",
    "claim": "A scandal with Russia, February 2017",
    "source": "Jeanne Mayell + Read the Future group",
@@ -92,6 +102,36 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2017-02-28",
    "path": "prediction/p-mayell-bf19.html"
+  },
+  {
+   "id": "p-farsight-bf09",
+   "claim": "March 2017 includes a volcanic explosion injuring people, filmed at close range (Aziz Brown, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-03-31",
+   "path": "prediction/p-farsight-bf09.html"
+  },
+  {
+   "id": "p-farsight-bf10",
+   "claim": "A 2017 month's lead event is a major hurricane and flood disaster, from the August to September 2017 run (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-09-30",
+   "path": "prediction/p-farsight-bf10.html"
+  },
+  {
+   "id": "p-farsight-bf11",
+   "claim": "Late 2017 lead events include mass-casualty shooting violence (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2017-12-31",
+   "path": "prediction/p-farsight-bf11.html"
   }
  ]
 }

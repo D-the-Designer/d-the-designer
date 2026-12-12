@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2020",
  "key": "2020",
- "count": 20,
+ "count": 23,
  "predictions": [
   {
    "id": "t-toffler-undersea",
@@ -194,6 +194,26 @@
    "path": "prediction/p-mayell-bf45.html"
   },
   {
+   "id": "p-farsight-bf15",
+   "claim": "April 2020 news is dominated by pandemic-related events (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2020-04-30",
+   "path": "prediction/p-farsight-bf15.html"
+  },
+  {
+   "id": "p-farsight-bf16",
+   "claim": "Each month in 2020 brings a major extraterrestrial event affecting Earth humans, forecast a month ahead (Farsight viewers, ET News May to December 2020)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-farsight-bf16.html"
+  },
+  {
    "id": "p-mayell-bf55",
    "claim": "Halloween is cancelled, October 2020 (reader Baba)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -202,6 +222,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2020-10-31",
    "path": "prediction/p-mayell-bf55.html"
+  },
+  {
+   "id": "p-farsight-bf26",
+   "claim": "December 2020 lead events, from a six-viewer episode (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2020-12-31",
+   "path": "prediction/p-farsight-bf26.html"
   }
  ]
 }

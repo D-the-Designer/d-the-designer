@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2020-04",
  "key": "2020-04",
- "count": 1,
+ "count": 2,
  "predictions": [
   {
    "id": "p-mayell-bf45",
@@ -12,6 +12,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2020-04-30",
    "path": "prediction/p-mayell-bf45.html"
+  },
+  {
+   "id": "p-farsight-bf15",
+   "claim": "April 2020 news is dominated by pandemic-related events (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Hit",
+   "verdictPlain": "Came true",
+   "windowEnd": "2020-04-30",
+   "path": "prediction/p-farsight-bf15.html"
   }
  ]
 }

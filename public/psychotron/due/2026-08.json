@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-08",
  "key": "2026-08",
- "count": 2,
+ "count": 3,
  "predictions": [
+  {
+   "id": "p-farsight-bf29",
+   "claim": "Unprecedented change in the United States and the world over the 15 months from May 2025 (Courtney Brown, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-08-04",
+   "path": "prediction/p-farsight-bf29.html"
+  },
   {
    "id": "h-ecl-2026",
    "claim": "Total solar eclipse crosses Greenland, Iceland and Spain",

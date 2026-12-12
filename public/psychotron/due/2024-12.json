@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2024-12",
  "key": "2024-12",
- "count": 1,
+ "count": 2,
  "predictions": [
   {
    "id": "x-howe-gate",
@@ -12,6 +12,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2024-12-31",
    "path": "prediction/x-howe-gate.html"
+  },
+  {
+   "id": "p-farsight-bf30",
+   "claim": "UFOs and drones will show themselves more in 2024, with larger craft and mass sightings (Courtney Brown)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2024-12-31",
+   "path": "prediction/p-farsight-bf30.html"
   }
  ]
 }

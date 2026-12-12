@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2016-11",
  "key": "2016-11",
- "count": 3,
+ "count": 4,
  "predictions": [
   {
    "id": "p-mayell-bf05",
@@ -22,6 +22,16 @@
    "verdictPlain": "Too vague",
    "windowEnd": "2016-11-30",
    "path": "prediction/p-mayell-bf06.html"
+  },
+  {
+   "id": "p-farsight-bf06",
+   "claim": "November 2016 lead event, from October 2016 sessions (Aziz Brown, PrinCess Jeanee, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2016-11-30",
+   "path": "prediction/p-farsight-bf06.html"
   },
   {
    "id": "st-silver-2016",

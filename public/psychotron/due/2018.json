@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2018",
  "key": "2018",
- "count": 10,
+ "count": 13,
  "predictions": [
   {
    "id": "p-mayell-bf16",
@@ -84,6 +84,26 @@
    "path": "prediction/p-mayell-bf30.html"
   },
   {
+   "id": "p-farsight-bf12",
+   "claim": "Early 2018 lead events, windows January to March 2018 (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2018-03-31",
+   "path": "prediction/p-farsight-bf12.html"
+  },
+  {
+   "id": "p-farsight-bf13",
+   "claim": "Mid 2018 lead events, windows April to July 2018 (Farsight viewers, Time-Cross)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2018-07-31",
+   "path": "prediction/p-farsight-bf13.html"
+  },
+  {
    "id": "p-mayell-bf24",
    "claim": "More lava fire in Hawaii, then another volcano, one in Italy, and Yellowstone rumblings, from May 2018 (reader Christina)",
    "source": "Jeanne Mayell + Read the Future group",
@@ -92,6 +112,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2018-12-31",
    "path": "prediction/p-mayell-bf24.html"
+  },
+  {
+   "id": "p-farsight-bf14",
+   "claim": "November 2018 Time Cross sessions on Denver International Airport (PrinCess Jeanee, Melena Hall, Kahmia Dunson)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2018-11-30",
+   "path": "prediction/p-farsight-bf14.html"
   },
   {
    "id": "p-mayell-bf26",

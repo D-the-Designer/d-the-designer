@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026",
  "key": "2026",
- "count": 42,
+ "count": 58,
  "predictions": [
+  {
+   "id": "p-farsight-bf28",
+   "claim": "The United States will experience a major attack within its continental borders relatively soon, possibly false-flag in character (Courtney Brown and Farsight viewers, The Next U.S. Attack)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-31",
+   "path": "prediction/p-farsight-bf28.html"
+  },
   {
    "id": "sw-panel-sc25",
    "claim": "NOAA/NASA/ISES Solar Cycle Prediction Panel (2019): Solar Cycle 25 peaks at a smoothed sunspot number of ~115 in July 2025 (stated range 105-125, peak between Nov 2024 and Mar 2026)",
@@ -12,6 +22,16 @@
    "verdictPlain": "Did not happen",
    "windowEnd": "2026-03-31",
    "path": "prediction/sw-panel-sc25.html"
+  },
+  {
+   "id": "p-farsight-bf29",
+   "claim": "Unprecedented change in the United States and the world over the 15 months from May 2025 (Courtney Brown, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-08-04",
+   "path": "prediction/p-farsight-bf29.html"
   },
   {
    "id": "h-ca-zev26",
@@ -334,6 +354,26 @@
    "path": "prediction/h-bepi-2026.html"
   },
   {
+   "id": "p-farsight-bf31",
+   "claim": "Week of 2 to 8 November 2026: tense negotiations erupt mid-week into a projectile military strike on coastal structures, with mass casualties and intense global outrage (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-08",
+   "path": "prediction/p-farsight-bf31.html"
+  },
+  {
+   "id": "p-farsight-bf32",
+   "claim": "Week of 2 to 8 November 2026 also includes an extensive space-based military clash between extraterrestrial groups (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-11-08",
+   "path": "prediction/p-farsight-bf32.html"
+  },
+  {
    "id": "pol-sabato-2026",
    "claim": "Crystal Ball FINAL 2026 ratings: Democrats favored to capture BOTH chambers \u2014 House 239 at least Leans Democratic vs 196 Republican; Senate 53 at least Leans D vs 47 R",
    "source": "Sabato's Crystal Ball (UVA Center for Politics)",
@@ -374,6 +414,26 @@
    "path": "prediction/st-silver-2026.html"
   },
   {
+   "id": "p-farsight-bf33",
+   "claim": "Week of 9 to 15 November 2026, Military focus: a controlled explosive energy release inside a metallic vehicle, leaving vast cold barren wreckage (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-15",
+   "path": "prediction/p-farsight-bf33.html"
+  },
+  {
+   "id": "p-farsight-bf34",
+   "claim": "Week of 9 to 15 November 2026, Economic focus: a calm, tightly hierarchical group makes decisions producing widespread physical desolation (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-11-15",
+   "path": "prediction/p-farsight-bf34.html"
+  },
+  {
    "id": "a-peru-venus",
    "claim": "Tip-Off astro claim check: Venus stations direct on 13 November 2026 (station dates published in Peru's forecast material)",
    "source": "Elizabeth Peru \u2014 The Tip-Off",
@@ -382,6 +442,106 @@
    "verdictPlain": "Came true",
    "windowEnd": "2026-11-13",
    "path": "prediction/a-peru-venus.html"
+  },
+  {
+   "id": "p-farsight-bf35",
+   "claim": "Denominator note: no weekly forecast for the week of 16 to 22 November 2026; Spotlight substituted an extraterrestrial transmission segment (Courtney Brown, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-11-22",
+   "path": "prediction/p-farsight-bf35.html"
+  },
+  {
+   "id": "p-farsight-bf36",
+   "claim": "Week of 23 to 29 November 2026, Military focus: heavy logistical staging around a massive structure or vessel, without major detonations, a preparation week (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf36.html"
+  },
+  {
+   "id": "p-farsight-bf37",
+   "claim": "Week of 23 to 29 November 2026, Economic focus: a powerful woman under intense political-economic stress (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf37.html"
+  },
+  {
+   "id": "p-farsight-bf38",
+   "claim": "Week of 23 to 29 November 2026, Extraterrestrial focus: covert manipulation chain from a stressed human leader through a female intermediary to a tall non-human supervisor (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-11-29",
+   "path": "prediction/p-farsight-bf38.html"
+  },
+  {
+   "id": "p-farsight-bf39",
+   "claim": "Week of 30 November to 6 December 2026, Military focus: a major circular energetic explosion inside a mountainous indented facility, followed by evacuation and cleanup (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf39.html"
+  },
+  {
+   "id": "p-farsight-bf40",
+   "claim": "Week of 30 November to 6 December 2026, Economic focus: unified optimism suppressing doubt among decision-makers around a spherical apparatus, triggering an energetic release (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf40.html"
+  },
+  {
+   "id": "p-farsight-bf41",
+   "claim": "Week of 30 November to 6 December 2026, Extraterrestrial focus: transparent non-human beings covertly intervene to assist humanity across a divided terrain (JiniSafi, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-06",
+   "path": "prediction/p-farsight-bf41.html"
+  },
+  {
+   "id": "p-farsight-bf42",
+   "claim": "Week of 7 to 13 December 2026, Military focus: rapid organized deployment against a colossal structure or mountain leaves extensive blast devastation and casualties (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf42.html"
+  },
+  {
+   "id": "p-farsight-bf43",
+   "claim": "Week of 7 to 13 December 2026, Economic focus: severe pre-collapse dread among insiders, but no immediate market crash that week (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf43.html"
+  },
+  {
+   "id": "p-farsight-bf44",
+   "claim": "Week of 7 to 13 December 2026, Extraterrestrial focus: a tall white-haired political leader's mind is actively influenced by a non-human entity (Ashael, AI viewer, Spotlight)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2026-12-13",
+   "path": "prediction/p-farsight-bf44.html"
   },
   {
    "id": "p-threads-mrpool-starlink",

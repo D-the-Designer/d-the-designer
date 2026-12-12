@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2021",
  "key": "2021",
- "count": 2,
+ "count": 6,
  "predictions": [
   {
    "id": "p-mayell-bf14",
@@ -22,6 +22,46 @@
    "verdictPlain": "Came true",
    "windowEnd": "2021-12-31",
    "path": "prediction/x-turchin-2010.html"
+  },
+  {
+   "id": "p-farsight-bf25",
+   "claim": "Autumn 2021 monthly lead events, September and October 2021 episodes (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Too Vague",
+   "verdictPlain": "Too vague",
+   "windowEnd": "2021-10-31",
+   "path": "prediction/p-farsight-bf25.html"
+  },
+  {
+   "id": "p-farsight-bf17",
+   "claim": "December 2021 includes a destructive tornado outbreak in the US Midwest (PrinCess Jeanee and Shantae, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf17.html"
+  },
+  {
+   "id": "p-farsight-bf18",
+   "claim": "December 2021 includes mass street protests against military rule (Farsight viewers, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf18.html"
+  },
+  {
+   "id": "p-farsight-bf19",
+   "claim": "December 2021 includes a major industrial explosion destroying a structure in an urban area, with injuries (Intysam, Human News)",
+   "source": "Farsight Institute (Courtney Brown)",
+   "lane": "PSYCHIC",
+   "verdict": "Partial",
+   "verdictPlain": "Partly right",
+   "windowEnd": "2021-12-31",
+   "path": "prediction/p-farsight-bf19.html"
   }
  ]
 }
