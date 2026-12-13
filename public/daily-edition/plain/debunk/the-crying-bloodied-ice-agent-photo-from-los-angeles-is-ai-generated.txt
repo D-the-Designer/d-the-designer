@@ -1,0 +1,25 @@
+THE DAILY EDITION, The Debunk Desk, Edition No. 1, December 13, 2026
+
+The 'crying, bloodied ICE agent' photo from Los Angeles is AI-generated
+Verdict: AI-generated
+
+What circulated: A close-up photo shared this week purports to show the federal agent
+who was kicked in the head during a Los Angeles arrest weeping, with tears and bloody
+facial cuts, posted with captions celebrating the assault.
+
+Earliest version: The post checked by fact-checkers is the earliest use documented in
+our sources; who first generated the image is unknown.
+
+What it actually shows: Verdict: AI-GENERATED. Lead Stories found a SynthID watermark
+indicating OpenAI image tools; detector scores agree at about 99 percent; and the real
+footage of the incident shows the agent after the kick with no tears and no bloody
+facial cuts. What is true, and what made the fake believable: an ICE agent was kicked in
+the head by a bystander during an arrest in South Los Angeles around 4 a.m. on Saturday,
+Dec. 5, 2026, per LAPD; the officer appeared to lose consciousness, was hospitalized,
+and the bystander was taken into custody. The assault is real. The crying photo is not.
+
+Source: https://whatthefact.app/fact-checks/2026-12-09-ai-image-crying-ice-agent-kicked-
+in-head-la
+
+Permanent address: https://d-the-designer.com/daily-edition/debunk/the-crying-bloodied-
+ice-agent-photo-from-los-angeles-is-ai-generated.html

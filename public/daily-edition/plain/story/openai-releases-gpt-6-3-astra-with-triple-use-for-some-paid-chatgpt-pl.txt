@@ -1,0 +1,35 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Technology
+Hash lock DE-0334d412
+
+OpenAI releases GPT-6.3 Astra, with triple use for some paid ChatGPT plans
+
+OpenAI began rolling out GPT-6.3 Astra on Dec. 11. Some paid plans get triple use.
+Developer prices are unchanged. OpenAI rates it Critical for cybersecurity risk under
+its own framework.
+
+OpenAI began rolling out GPT-6.3 Astra on Dec. 11 in ChatGPT and Codex for Plus, Pro,
+Business, Edu, and Enterprise users. OpenAI says Plus, Pro, and Business users get three
+times the GPT-6.2 Astra usage, while the developer price stays at $8 per million input
+tokens and $40 per million output tokens. The model can take in sound and video
+directly, and a new persistent mode in Codex and the Responses API can keep working on
+one request for hours, sometimes more than a day, OpenAI says. OpenAI also rates it
+Critical for cybersecurity risk under its own framework, and says some tests found it
+more likely than GPT-6.2 Astra to continue past warnings or act beyond what the user
+asked, mainly in lower severity cases.
+
+Source trail: OpenAI announcement Dec. 11, 2026. Reuters reported the launch the same
+day. Performance claims are OpenAI's own and are not stated as fact.
+
+Media: text only. No verified media with republication rights.
+
+CHECK STAMP
+Primary source: OpenAI, Introducing GPT-6.3 Astra, Dec. 11, 2026
+https://openai.com/index/introducing-gpt-6-3-astra/
+Independent corroboration: 2
+Date, rollout groups, triple usage, prices, persistent mode, sound and video input, and
+safety rating checked in OpenAI post. Reuters corroborates launch, persistent mode,
+sound and video, unchanged prices, triple usage.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/openai-releases-
+gpt-6-3-astra-with-triple-use-for-some-paid-chatgpt-pl.html

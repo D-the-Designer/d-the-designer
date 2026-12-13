@@ -1,0 +1,34 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Technology
+Hash lock DE-0334d412
+
+Google Nano Banana 3 edits one part of a picture and leaves the rest alone
+
+Google introduced Nano Banana 3 on Dec. 8. Google says it can edit one object, split an
+image into layers, and make transparent backgrounds. Images carry SynthID and C2PA
+credentials, Google says.
+
+Google introduced Nano Banana 3 on Dec. 8 and said it was rolling out globally in the
+Gemini app, Google Search, and Gemini Notebook. Google says users can pick one object by
+tap, doodle, or words and edit only that object, split a flat image into layers, and
+make images with transparent backgrounds. Google says every image made or edited with it
+carries an invisible SynthID watermark and C2PA Content Credentials, so its origin can
+be checked. How well it edits in daily use is still Google's claim, not an independent
+finding.
+
+Source trail: Google announcement and DeepMind model card, Dec. 8, 2026. Digital Trends
+and TechSpot reported the same release. No price stated; secondary price reports
+differed by surface.
+
+Media: text only. Sample images seen; republication rights not verified.
+
+CHECK STAMP
+Primary source: Google, Introducing Nano Banana 3, Dec. 8, 2026
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-
+banana-3/?ref=deaisy.com
+Independent corroboration: 3
+Release date, features, rollout, SynthID and C2PA checked in Google post and model card.
+Two independent reports corroborate. Capability claims attributed to Google.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/google-nano-
+banana-3-edits-one-part-of-a-picture-and-leaves-the-rest-a.html

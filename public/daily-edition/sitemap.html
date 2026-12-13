@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitemap | The Daily Edition</title>
+<meta name="description" content="Every page of The Daily Edition snapshot.">
+<link rel="canonical" href="https://d-the-designer.com/daily-edition/sitemap.html">
+<link rel="alternate" type="application/rss+xml" title="The Daily Edition RSS" href="rss.xml">
+<link rel="alternate" type="application/atom+xml" title="The Daily Edition Atom" href="atom.xml">
+
+<style>
+:root{--paper:#f7f2e4;--ink:#1c1811;--muted:#5a5240;--rule:#1c1811;--accent:#7a1f1f}
+*{box-sizing:border-box}
+body{margin:0;background:#e9e2cf;color:var(--ink);
+ font-family:Georgia,'Times New Roman',Times,serif;font-size:19px;line-height:1.55}
+.sheet{max-width:1060px;margin:0 auto;background:var(--paper);padding:28px clamp(18px,4vw,56px) 48px;
+ box-shadow:0 0 24px rgba(0,0,0,.25)}
+a{color:#14457a}a:visited{color:#4a2d6b}
+a:focus{outline:3px solid #b8860b;outline-offset:2px}
+.masthead{text-align:center;border-bottom:4px double var(--rule);padding-bottom:10px}
+.ears{display:flex;justify-content:space-between;gap:16px;font-size:14px;font-style:italic;
+ color:var(--muted);text-align:left}
+.ears span:last-child{text-align:right}
+.nameplate{font-family:'Old English Text MT','UnifrakturMaguntia',Georgia,serif;
+ font-size:clamp(44px,9vw,84px);line-height:1.05;margin:6px 0 2px;font-weight:700}
+.nameplate a{color:var(--ink);text-decoration:none}
+.tagline{font-style:italic;color:var(--muted);margin:0 0 8px}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;
+ border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);
+ padding:6px 2px;font-size:15px;text-transform:uppercase;letter-spacing:.04em}
+nav.sections{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;
+ padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+nav.sections a{color:var(--ink);text-decoration:none;text-transform:uppercase;letter-spacing:.05em}
+nav.sections a:hover{text-decoration:underline}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:.5em 0 .3em}
+h2.flag{font-size:clamp(26px,4vw,36px);text-transform:uppercase;letter-spacing:.06em;
+ border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);
+ padding:8px 0;margin:1.4em 0 .6em;text-align:center}
+h3{font-size:24px;line-height:1.25;margin:1em 0 .3em}
+h3 a{color:var(--ink);text-decoration:none}h3 a:hover{text-decoration:underline}
+.dek{font-size:21px;color:#33301f}
+.byline,.folio{font-size:15px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.columns{columns:2;column-gap:36px;column-rule:1px solid #c9c0a4}
+@media(max-width:720px){.columns{columns:1}.ears{flex-direction:column}.ears span:last-child{text-align:left}}
+.lead p:first-of-type::first-letter{font-size:3.1em;float:left;line-height:.85;
+ padding:4px 10px 0 0;font-weight:700}
+.box{border:2px solid var(--rule);padding:16px 20px;margin:22px 0;background:#fbf7ea}
+.box h2{margin-top:0;font-size:22px;text-transform:uppercase;letter-spacing:.05em}
+.stamp{border:1.5px solid var(--accent);color:var(--accent);display:inline-block;
+ padding:2px 10px;text-transform:uppercase;letter-spacing:.08em;font-size:14px;font-weight:700}
+.checkbox{border:1px solid #8a7f63;background:#fbf7ea;padding:14px 18px;margin:20px 0;font-size:16.5px}
+.checkbox h2{font-size:17px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+.verdict{font-size:22px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.circular{border:3px double var(--rule);padding:10px clamp(14px,3vw,34px) 26px;margin:30px 0;background:#fdfaf0}
+.circular .cname{text-align:center;font-family:'Old English Text MT','UnifrakturMaguntia',Georgia,serif;
+ font-size:clamp(34px,6vw,54px);margin:10px 0 0}
+.circular .csub{text-align:center;font-style:italic;color:var(--muted);margin:2px 0 10px}
+ul.index{list-style:none;padding:0}ul.index li{margin:0 0 14px}
+.small{font-size:15.5px;color:var(--muted)}
+footer{border-top:4px double var(--rule);margin-top:44px;padding-top:14px;font-size:15.5px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
+table.listings{width:100%;border-collapse:collapse;font-size:17px}
+table.listings td,table.listings th{border-bottom:1px solid #c9c0a4;padding:10px 8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<div class="sheet">
+<header class="masthead">
+<div class="ears"><span>Follow this paper. Mute social news.</span><span>Every story checked against its primary source.</span></div>
+<p class="nameplate"><a href="index.html">The Daily Edition</a></p>
+<p class="tagline">One edition, the same for every reader. And that is the news.</p>
+<div class="dateline"><span>Sunday, December 13, 2026</span><span>Edition No. 1</span><span>Hash lock DE-0334d412</span></div>
+<nav class="sections"><a href="section/lead-stories.html">Lead Stories</a><a href="section/going-around.html">Going Around</a><a href="section/the-debunk-desk.html">The Debunk Desk</a><a href="section/technology.html">Technology</a><a href="section/entertainment.html">Entertainment</a><a href="section/fashion.html">Fashion</a><a href="section/sports.html">Sports</a><a href="section/county-events.html">County Events</a><a href="section/the-circular.html">The Circular</a><a href="section/not-carried.html">Not Carried</a></nav>
+</header>
+<main>
+<h2 class="flag">Sitemap</h2><ul class="index"><li><a href="archive.html">archive.html</a></li><li><a href="debunk/the-baby-mamdani-with-clinton-and-epstein-photo-is-not-a-photograph.html">debunk/the-baby-mamdani-with-clinton-and-epstein-photo-is-not-a-photograph.html</a></li><li><a href="debunk/the-crying-bloodied-ice-agent-photo-from-los-angeles-is-ai-generated.html">debunk/the-crying-bloodied-ice-agent-photo-from-los-angeles-is-ai-generated.html</a></li><li><a href="edition/1.html">edition/1.html</a></li><li><a href="ethics.html">ethics.html</a></li><li><a href="going-around/head-of-microsoft-issues-emergency-warning-ai-is-out-of-control.html">going-around/head-of-microsoft-issues-emergency-warning-ai-is-out-of-control.html</a></li><li><a href="going-around/spotify-locked-users-out-of-christmas-music-until-thanksgiving-under-a.html">going-around/spotify-locked-users-out-of-christmas-music-until-thanksgiving-under-a.html</a></li><li><a href="going-around/the-world-has-now-breached-the-2-c-paris-limit-november-s-record-month.html">going-around/the-world-has-now-breached-the-2-c-paris-limit-november-s-record-month.html</a></li><li><a href="going-around/video-clips-from-president-trump-s-dec-4-reagan-library-speech-show-he.html">going-around/video-clips-from-president-trump-s-dec-4-reagan-library-speech-show-he.html</a></li><li><a href="how-to-read.html">how-to-read.html</a></li><li><a href="index.html">index.html</a></li><li><a href="section/county-events.html">section/county-events.html</a></li><li><a href="section/entertainment.html">section/entertainment.html</a></li><li><a href="section/fashion.html">section/fashion.html</a></li><li><a href="section/going-around.html">section/going-around.html</a></li><li><a href="section/lead-stories.html">section/lead-stories.html</a></li><li><a href="section/not-carried.html">section/not-carried.html</a></li><li><a href="section/sports.html">section/sports.html</a></li><li><a href="section/technology.html">section/technology.html</a></li><li><a href="section/the-circular.html">section/the-circular.html</a></li><li><a href="section/the-debunk-desk.html">section/the-debunk-desk.html</a></li><li><a href="story/abyssal-lapidary.html">story/abyssal-lapidary.html</a></li><li><a href="story/alianora-doss-ep.html">story/alianora-doss-ep.html</a></li><li><a href="story/alphabet-storytime-in-oakley-tue-dec-15.html">story/alphabet-storytime-in-oakley-tue-dec-15.html</a></li><li><a href="story/antioch-mobile-farmer-s-market-tue-dec-15.html">story/antioch-mobile-farmer-s-market-tue-dec-15.html</a></li><li><a href="story/apple-sets-a-march-15-2027-deadline-for-one-kind-of-website-trust-key.html">story/apple-sets-a-march-15-2027-deadline-for-one-kind-of-website-trust-key.html</a></li><li><a href="story/ariana-grande-concert-film-reaches-peacock.html">story/ariana-grande-concert-film-reaches-peacock.html</a></li><li><a href="story/army-rallies-past-navy-27-24-in-127th-army-navy-game.html">story/army-rallies-past-navy-27-24-in-127th-army-navy-game.html</a></li><li><a href="story/bring-back-netbooks-please.html">story/bring-back-netbooks-please.html</a></li><li><a href="story/california-symphony-holiday-traditions-in-walnut-creek-fri-dec-18.html">story/california-symphony-holiday-traditions-in-walnut-creek-fri-dec-18.html</a></li><li><a href="story/celtics-beat-spurs-94-84-to-win-nba-cup-warriors-win-third-straight.html">story/celtics-beat-spurs-94-84-to-win-nba-cup-warriors-win-third-straight.html</a></li><li><a href="story/count-the-dead.html">story/count-the-dead.html</a></li><li><a href="story/depop-names-four-2027-trends-led-by-secondhand-search-gains.html">story/depop-names-four-2027-trends-led-by-secondhand-search-gains.html</a></li><li><a href="story/devils-beat-bruins-5-3-for-10th-straight-win-sharks-top-kings.html">story/devils-beat-bruins-5-3-for-10th-straight-win-sharks-top-kings.html</a></li><li><a href="story/downtown-farmers-market-in-martinez-sun-dec-13.html">story/downtown-farmers-market-in-martinez-sun-dec-13.html</a></li><li><a href="story/existing-home-sales-fall-6-2-in-november-to-lowest-pace-since-july-201.html">story/existing-home-sales-fall-6-2-in-november-to-lowest-pace-since-july-201.html</a></li><li><a href="story/family-storytime-in-brentwood-thu-dec-17.html">story/family-storytime-in-brentwood-thu-dec-17.html</a></li><li><a href="story/fed-raises-rates-a-quarter-point-to-4-to-4-25-unanimously.html">story/fed-raises-rates-a-quarter-point-to-4-to-4-25-unanimously.html</a></li><li><a href="story/formal-methods-theater.html">story/formal-methods-theater.html</a></li><li><a href="story/fratello-marionettes-the-north-pole-review-in-concord-mon-dec-14.html">story/fratello-marionettes-the-north-pole-review-in-concord-mon-dec-14.html</a></li><li><a href="story/google-nano-banana-3-edits-one-part-of-a-picture-and-leaves-the-rest-a.html">story/google-nano-banana-3-edits-one-part-of-a-picture-and-leaves-the-rest-a.html</a></li><li><a href="story/houthi-projectile-hits-riyadh-kingdom-tower-saudi-civil-defense-report.html">story/houthi-projectile-hits-riyadh-kingdom-tower-saudi-civil-defense-report.html</a></li><li><a href="story/hunger-games-prequel-holds-no-1-and-passes-500-million-worldwide.html">story/hunger-games-prequel-holds-no-1-and-passes-500-million-worldwide.html</a></li><li><a href="story/jeremiah-smith-wins-heisman-trophy.html">story/jeremiah-smith-wins-heisman-trophy.html</a></li><li><a href="story/life-has-seven-secrets-but-i-can-only-remember-one-at-a-time.html">story/life-has-seven-secrets-but-i-can-only-remember-one-at-a-time.html</a></li><li><a href="story/martinez-woman-charged-with-murder-in-wrong-way-i-680-crash-that-kille.html">story/martinez-woman-charged-with-murder-in-wrong-way-i-680-crash-that-kille.html</a></li><li><a href="story/no-20-uconn-upsets-no-5-kansas-84-77.html">story/no-20-uconn-upsets-no-5-kansas-84-77.html</a></li><li><a href="story/november-2026-first-month-above-2-c-in-the-copernicus-record.html">story/november-2026-first-month-above-2-c-in-the-copernicus-record.html</a></li><li><a href="story/openai-releases-gpt-6-3-astra-with-triple-use-for-some-paid-chatgpt-pl.html">story/openai-releases-gpt-6-3-astra-with-triple-use-for-some-paid-chatgpt-pl.html</a></li><li><a href="story/penpals-penp4ls.html">story/penpals-penp4ls.html</a></li><li><a href="story/pittsburg-farmers-market-wed-dec-16.html">story/pittsburg-farmers-market-wed-dec-16.html</a></li><li><a href="story/players-reject-shorter-season-plan-as-mlb-lockout-freezes-offseason.html">story/players-reject-shorter-season-plan-as-mlb-lockout-freezes-offseason.html</a></li><li><a href="story/project-10-spaces.html">story/project-10-spaces.html</a></li><li><a href="story/revolve-and-the-body-sell-through-the-lions-tracksuit-story.html">story/revolve-and-the-body-sell-through-the-lions-tracksuit-story.html</a></li><li><a href="story/richmond-mobile-farmers-market-wed-dec-16.html">story/richmond-mobile-farmers-market-wed-dec-16.html</a></li><li><a href="story/richmond-officer-shoots-robbery-suspect-near-macdonald-ave-da-investig.html">story/richmond-officer-shoots-robbery-suspect-near-macdonald-ave-da-investig.html</a></li><li><a href="story/senate-rejects-effort-to-block-saudi-nuclear-deal-49-to-50.html">story/senate-rejects-effort-to-block-saudi-nuclear-deal-49-to-50.html</a></li><li><a href="story/shane-butler-heavy-debt.html">story/shane-butler-heavy-debt.html</a></li><li><a href="story/suno-plans-a-human-authored-badge-for-ai-music-but-the-bar-is-not-publ.html">story/suno-plans-a-human-authored-badge-for-ai-music-but-the-bar-is-not-publ.html</a></li><li><a href="story/the-opera-coat-is-still-moving-with-retailer-search-data-behind-it.html">story/the-opera-coat-is-still-moving-with-retailer-search-data-behind-it.html</a></li><li><a href="story/tiktok-forecast-tells-brands-to-build-stories-not-chase-one-viral-post.html">story/tiktok-forecast-tells-brands-to-build-stories-not-chase-one-viral-post.html</a></li><li><a href="story/vancouver-and-new-england-reach-mls-cup-final-with-2-0-wins.html">story/vancouver-and-new-england-reach-mls-cup-final-with-2-0-wins.html</a></li><li><a href="story/vikings-edge-patriots-10-9-49ers-can-clinch-nfc-west-sunday.html">story/vikings-edge-patriots-10-9-49ers-can-clinch-nfc-west-sunday.html</a></li></ul>
+</main>
+<footer>
+<nav>
+<a href="index.html">Front page</a>
+<a href="how-to-read.html">How to read this paper</a>
+<a href="ethics.html">Ethics statement</a>
+<a href="archive.html">Archive</a>
+<a href="site-index.html">Site index</a>
+<a href="plain/index.txt">Plain text edition</a>
+<a href="rss.xml">RSS</a>
+<a href="atom.xml">Atom</a>
+</nav>
+<p>The Daily Edition, Edition No. 1, Sunday, December 13, 2026. Hash lock DE-0334d412.
+Editions are permanent and never silently edited. Corrections run visibly, with the edition they correct.
+Humans report. Machines verify. The editor judges.</p>
+</footer>
+</div>
+</body>
+</html>

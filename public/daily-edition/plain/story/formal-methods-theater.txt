@@ -1,0 +1,30 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Circular: Best of the Web
+Hash lock DE-0334d412
+
+Formal Methods Theater
+
+Editor's pick: a field guide to fake rigor in software, now that AI tools make formal
+verification easy to produce and easy to perform. Text only; no image rights verified.
+
+Editor's pick: a field guide to fake rigor in software, now that AI tools make formal
+verification easy to produce and easy to perform. The warning signs are concrete: a spec
+nobody can read, proofs that restate a unit test, unstated assumptions, and proofs that
+were never run. Worth reading even if you never touch code, because the pattern travels
+well beyond software.
+
+Maker: Hillel Wayne. Published Dec 10, 2026.
+Link: https://buttondown.com/hillelwayne/archive/formal-methods-theater/
+Text only; no image rights verified.
+
+CHECK STAMP
+Primary source: Formal Methods Theater (Hillel Wayne archive)
+https://buttondown.com/hillelwayne/archive/formal-methods-theater/
+Independent corroboration: 1
+Fetched full post Dec 12, 2026. Confirms definition of formal methods theater, TLA+ and
+Lean examples, assumptions argument, Dec 10, 2026 timestamp. Author full name not in
+fetched text; attribution rests on archive address and search listings. Opinion labelled
+editor's pick. No payola, no affiliate link.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/formal-methods-
+theater.html

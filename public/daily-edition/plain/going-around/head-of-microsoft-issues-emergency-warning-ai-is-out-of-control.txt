@@ -1,0 +1,28 @@
+THE DAILY EDITION, Going Around, Edition No. 1, December 13, 2026
+
+'Head of Microsoft issues emergency warning: AI is out of control'
+Verdict: Partly true
+
+As circulated: A viral December headline, 'Head Of Microsoft Issues Emergency Warning,
+Says AI Is Out Of Control', spread with write-ups claiming Microsoft has lost control of
+AI and is urgently warning the public.
+
+Earliest version: The remarks trace to a scheduled interview with Mustafa Suleyman on
+The Axios Show, published Dec. 1, 2026, not an emergency notice of any kind.
+
+Divergence: Verdict: PARTLY TRUE, and misleading. Three divergences: (1) Person: the
+speaker is Mustafa Suleyman, CEO of Microsoft AI, a division; Microsoft's CEO is Satya
+Nadella. (2) Framing: the remarks came in a scheduled, published interview; no emergency
+warning was issued. (3) Meaning: Suleyman argued companies should stop building models
+they cannot reliably control, a conditional rule about future systems, not a statement
+that today's AI has escaped control. The concern is real; the alarm is manufactured.
+
+Why believed: A real executive raising a real concern is the strongest carrier a
+distorted headline can have; each true ingredient makes the false whole more believable.
+
+Primary source: Fact check against the original Axios interview (One Day Advisor, Dec.
+9, 2026)
+https://www.onedayadvisor.com/2026/12/Microsoft-AI-chief-AI-warning.html
+
+Permanent address: https://d-the-designer.com/daily-edition/going-around/head-of-
+microsoft-issues-emergency-warning-ai-is-out-of-control.html

@@ -1,0 +1,31 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Circular: Best of the Web
+Hash lock DE-0334d412
+
+Count the Dead
+
+Editor's pick: a history project about the people who started counting the dead, and
+what changed once death became data. Text only; no image rights verified.
+
+Editor's pick: a history project about the people who started counting the dead, and
+what changed once death became data. It gathers three linked projects: South Carolina
+coroners' inquests, the federal mortality censuses of 1850 to 1880, and a ledger of 45
+species measured against their record highs. Grim subject, clear writing, and the kind
+of archive rabbit hole a Sunday is for.
+
+Maker: Stephen Berry, Gregory Professor of the Civil War Era at the University of
+Georgia and co-director of the Center for Virtual History. A digital extension of his
+book of the same name (University of North Carolina Press, 2022).
+Link: https://www.countthedead.org/
+Text only; no image rights verified.
+
+CHECK STAMP
+Primary source: Count the Dead (site homepage)
+https://www.countthedead.org/
+Independent corroboration: 1
+Fetched homepage Dec 12, 2026. Confirms three linked projects, 2,817 South Carolina
+inquests, 323,136 deaths in 1850, 45 species, 2022 book, Berry's role. Site launch date
+not verified; observed arrival Dec 8, 2026 per Domain Arrivals, not claimed as launch.
+Opinion labelled editor's pick. No payola, no affiliate link.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/count-the-dead.html

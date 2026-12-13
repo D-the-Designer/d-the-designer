@@ -1,0 +1,35 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Technology
+Hash lock DE-0334d412
+
+Apple sets a March 15, 2027 deadline for one kind of website trust key
+
+Apple policy version 2.1 took effect Dec. 10. Certificate firms must stop one signing
+use Jan. 15, 2027. Apple says it will block affected authority certificates March 15,
+2027. Readers need do nothing now.
+
+Apple updated its Root Program Policy to version 2.1, effective Dec. 10, 2026. The
+policy covers certificate authorities, the firms whose digital certificates help phones
+and computers trust that a website is who it claims to be. From Jan. 15, 2027, those
+firms must not use an ECDSA P-256 key to sign a customer certificate, and on March 15,
+2027 Apple says it will block every certificate authority certificate in its program
+that has a P-256 key. Readers need do nothing now; people who run websites should ask
+their certificate provider whether their chain is affected well before March.
+
+Source trail: Apple Root Program Policy version 2.1, section 1.7.1, in Apple GitHub
+repository. Apple says that policy is the authoritative version. Wccftech and ctlogs.dev
+read the same dates. Apple gives no reason in this section, so no reason is claimed.
+
+Media: text only.
+
+CHECK STAMP
+Primary source: Apple Root Program Policy version 2.1, effective Dec. 10, 2026
+https://github.com/apple/apple-root-
+program/commit/cd39a393402bfaab4c14a982fffab7a03e223b62
+Independent corroboration: 3
+Version, effective date, section, Jan. 15 signing ban and March 15 block read in Apple
+policy text. Two secondary readings agree. Block targets authority certificates; not
+every P-256 website claimed to break.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/apple-sets-a-
+march-15-2027-deadline-for-one-kind-of-website-trust-key.html

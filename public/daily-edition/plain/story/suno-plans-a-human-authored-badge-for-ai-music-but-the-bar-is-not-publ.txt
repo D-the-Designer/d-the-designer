@@ -1,0 +1,37 @@
+THE DAILY EDITION, Edition No. 1, December 13, 2026
+Section: Entertainment
+Hash lock DE-0334d412
+
+Suno plans a human-authored badge for AI music, but the bar is not published
+
+Suno said Dec. 7 it will add Liner Notes links and an optional human-authored badge. It
+has not published how the minimum human creativity will be measured. No platform has
+promised to accept it.
+
+Suno chief executive Mikey Shulman said on Dec. 7 that Suno agrees with YouTube's
+decision to stop paying for fully AI generated tracks, and that songs made from one low
+effort prompt should carry a simple disclosure. Suno says that in the coming weeks it
+will add private Liner Notes links showing the human effort behind a song, plus an
+optional human-authored badge for songs with a minimum verifiable amount of human
+creativity. Suno has not published how that minimum will be measured. TechCrunch and
+Music Ally report that Suno counts a track made with multiple prompts as having some
+human involvement, and TechCrunch notes there is no guarantee any streaming platform
+will accept the badge or the notes as proof.
+
+Source trail: Shulman Suno blog post Dec. 7, 2026, read through TechCrunch, Music
+Business Worldwide and Music Ally reports quoting it. The post itself could not be
+retrieved through search; that limit stays attached.
+
+Media: text only.
+
+CHECK STAMP
+Primary source: TechCrunch report of Suno announcement, Dec. 7, 2026
+https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-
+music-with-new-label/
+Independent corroboration: 3
+Date, name, role, Liner Notes, badge wording and timing match across three reports.
+Multiple prompt point attributed to TechCrunch and Music Ally, not a published Suno
+rule.
+
+Permanent address: https://d-the-designer.com/daily-edition/story/suno-plans-a-human-
+authored-badge-for-ai-music-but-the-bar-is-not-publ.html
