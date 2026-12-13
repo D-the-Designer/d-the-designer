@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-13: combined 48 / 100, Uneasy, 131 read (method version 1)
+  Threads 37 Doomy: 27 read, 5 hope, 12 doom, 10 neither
+  Facebook 55 Cautiously hopeful: 40 read, 22 hope, 18 doom, 0 neither
+  Reddit 50 Even: 44 read, 12 hope, 12 doom, 20 neither
+  X 50 Even: 20 read, 5 hope, 5 doom, 10 neither
+  The room is uneasy, six points warmer than yesterday mostly because the samples got bigger. The Milwaukee mosque attack still sets the doom tone on Threads and in Facebook's news layer, grocery prices carry Facebook's economy layer, and holiday parades and light displays carry its community layer the other way. Reddit split exactly even between dead musicians and world-news dread on one side and rescued cats and helpful science on the other, and X was mostly sport.
+
 2026-12-12: combined 42 / 100, Uneasy, 56 read (method version 1)
   Threads 47 Uneasy: 17 read, 6 hope, 7 doom, 4 neither
   Facebook 25 Doomy: 10 read, 1 hope, 6 doom, 3 neither
