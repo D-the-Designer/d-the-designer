@@ -119,6 +119,121 @@
    },
    "summary": "The room is uneasy. A mosque attack in Milwaukee and cyberattack warnings set the doom tone on Threads and Facebook, while Reddit mostly shrugged into hobbies and jokes, and X split between entertainment trends and a fearful crypto argument.",
    "taken_at": "2026-12-12T11:23:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Uneasy",
+    "needle": 48,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 131,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Samples are larger than day one (131 read vs 56) and Reddit and Facebook met the 40-post target, but Threads came in under target, X is still trend topics read through public trackers rather than posts, and Facebook's category queries steer its sample hard toward parades and grocery prices.",
+   "date": "2026-12-13",
+   "front_summary": "The Milwaukee mosque attack still sets the doom tone; holiday parades and light displays carried Facebook, Reddit and X split even.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 18,
+     "doom_themes": [
+      "Milwaukee Islamic Dawah Center shooting coverage, all ten news-reaction posts",
+      "grocery prices: receipts, baskets and inflation commentary",
+      "butcher margins tight in the meat economy"
+     ],
+     "hope": 22,
+     "hope_themes": [
+      "Christmas and holiday parades in town after town",
+      "family trips to holiday light displays",
+      "city-owned grocery stores cleared to sell staples cheaper",
+      "a Costco worker's seven years of steady raises"
+     ],
+     "limitations": "Met the 40-post target with ten posts per category query, but query choice steers the sample hard: community and celebration queries returned almost nothing but parades and light displays, economy returned almost nothing but grocery prices, and news reaction returned one story ten times. No neither posts at all is a query artifact, not a room with no neutral layer.",
+     "needle": 55,
+     "neither": 0,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search (news reaction, community, economy, celebration; ten per category), engagement ranked, posted 2026-12-11 to 2026-12-13"
+    },
+    "reddit": {
+     "band": "Even",
+     "doom": 12,
+     "doom_themes": [
+      "two musicians dead and a concert canceled over a slur about a murdered chef",
+      "world news: nuclear missile in service, protest violence, children dying in wars",
+      "robot mass shootings and climate inaction as shower thoughts"
+     ],
+     "hope": 12,
+     "hope_themes": [
+      "rescued and shelter cats, a happy tabby",
+      "science that helps: cooling antibacterial fabric, grain against anaemia, a remedy that cut binge drinking",
+      "a dog who walked 2,551 miles home in 1923"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker updated 2026-12-13 18:40 UTC. Meme and funny titles are mostly unreadable without the image and count as neither, which pulls the needle toward the middle.",
+     "needle": 50,
+     "neither": 20,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via a public tracker snapshot dated 2026-12-13"
+    },
+    "threads": {
+     "band": "Doomy",
+     "doom": 12,
+     "doom_themes": [
+      "a guard dead shielding worshippers at the Milwaukee Islamic Dawah Center",
+      "an educator killed in road rage, a drummer dead, grief ahead of a sentencing",
+      "a 70-year-old tased unconscious, a crying boy kicked on stage, punches on the field",
+      "booing at the Army-Navy game and a sedition fight over a senator"
+     ],
+     "hope": 5,
+     "hope_themes": [
+      "a touchdown escape and a legends' jam session in New York",
+      "warm pun humor and creators connecting",
+      "a band keeping its music up so fans are not hurt"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and three pages of the For You feed returned 12 posts. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows.",
+     "needle": 37,
+     "neither": 10,
+     "posts_read": 27,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (12 posts over three pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Even",
+     "doom": 5,
+     "doom_themes": [
+      "explosions at a munitions factory near Belgrade",
+      "a provocateur fleeing a Milwaukee mosque confrontation",
+      "an actor's death at 87 and fan frustration at losing teams"
+     ],
+     "hope": 5,
+     "hope_themes": [
+      "a record-setting Heisman Trophy win",
+      "new tag team champions and a birthday celebration trend",
+      "a Heisman finalist's suit honoring his teammates"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are deduplicated trend topics with tracker descriptions, not posts read in full. Sport dominates the readable trends.",
+     "needle": 50,
+     "neither": 10,
+     "posts_read": 20,
+     "sampled": true,
+     "surface": "Public trending topic lists for US cities plus tracker descriptions of why each topic trended, 2026-12-13"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room is uneasy, six points warmer than yesterday mostly because the samples got bigger. The Milwaukee mosque attack still sets the doom tone on Threads and in Facebook's news layer, grocery prices carry Facebook's economy layer, and holiday parades and light displays carry its community layer the other way. Reddit split exactly even between dead musicians and world-news dread on one side and rescued cats and helpful science on the other, and X was mostly sport.",
+   "taken_at": "2026-12-13T11:46:52-08:00"
   }
  ]
 }
