@@ -1,17 +1,17 @@
 {
  "title": "PSYCHOTRON \u2014 Site index",
- "snapshot": "2026-12-13",
+ "snapshot": "2026-12-14",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 512,
-  "sources": 67,
+  "predictions": 513,
+  "sources": 68,
   "editions": 3,
   "hits": 81,
   "misses": 102,
   "partials": 114,
-  "pending": 159,
+  "pending": 160,
   "retconned": 1,
-  "total": 512,
+  "total": 513,
   "vague": 55
  },
  "predictions": [
@@ -5307,6 +5307,19 @@
    "plainPath": "plain/prediction/p-socialrv-bf04.txt"
   },
   {
+   "id": "p-rileycoyote-silicon-neuroplasticity-2027",
+   "claim": "A paper is released outlining the discovery of a silicon-based version of neuroplasticity, by the end of 2027 (due date assigned at lock; the source said only 'before long'). Counts as happening if a published paper, preprint or journal, explicitly presents a silicon-based analogue of neuroplasticity as a discovery. His 'existential-grade snowball' line is rhetoric, not graded.",
+   "source": "Riley Coyote (@RileyRalmuto)",
+   "sourceId": "rileycoyote",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-12",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rileycoyote-silicon-neuroplasticity-2027.html",
+   "plainPath": "plain/prediction/p-rileycoyote-silicon-neuroplasticity-2027.txt"
+  },
+  {
    "id": "wx-farmers-2627",
    "claim": "Farmers' Almanac, winter 2026-27 ('Snow, Sleet, and Surprises'): an active, wet southern storm track \u2014 heavier than normal precipitation from California through Texas, the Gulf Coast and the Southeast \u2014 with quick cold snaps and brief snowy bursts across the North",
    "source": "Farmers' Almanac",
@@ -7409,6 +7422,17 @@
    "partials": 5,
    "pending": 0,
    "path": "forecaster/irvaapp.html"
+  },
+  {
+   "id": "rileycoyote",
+   "name": "Riley Coyote (@RileyRalmuto)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/rileycoyote.html"
   }
  ],
  "editions": [
