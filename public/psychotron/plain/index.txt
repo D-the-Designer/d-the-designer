@@ -1,6 +1,6 @@
 PSYCHOTRON — Site index
 Permanent address: https://d-the-designer.com/psychotron/
-Snapshot 2026-12-13. 512 predictions, 67 forecasters, 3 editions.
+Snapshot 2026-12-14. 513 predictions, 68 forecasters, 3 editions.
 
 - [Partly right] Roulette can be predicted (1961): a wearable computer built with Claude Shannon — the first of its kind — times the ball and the wheel and forecasts which eighth of the wheel the ball will land in, for an expected edge of about 44% — Edward O. Thorp, due 1961-12-31 https://d-the-designer.com/psychotron/prediction/st-thorp-roulette.html
 - [Came true] Blackjack can be beaten (Beat the Dealer, 1962): by counting the cards already dealt and betting more when the remaining deck favours the player, a disciplined player gains a real edge over the casino — the first mathematical proof of its kind — Edward O. Thorp, due 1962-12-31 https://d-the-designer.com/psychotron/prediction/st-thorp-blackjack.html
@@ -417,6 +417,7 @@ Snapshot 2026-12-13. 512 predictions, 67 forecasters, 3 editions.
 - [Still to come] Multiple bank failures in 2027 lead to increased use of crypto and silver — Dark Predictions (Derek), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-dark-bf23.html
 - [Still to come] Full-length AI TV shows and movies dominate in 2027 — Dark Predictions (Derek), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-dark-bf24.html
 - [Too vague] 2027 is an '11 Master Year' — a heightened, high-voltage collective year by numerology (Tip-Off Year Ahead framing) — Elizabeth Peru — The Tip-Off, due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-peru-11.html
+- [Still to come] A paper is released outlining the discovery of a silicon-based version of neuroplasticity, by the end of 2027 (due date assigned at lock; the source said only 'before long'). Counts as happening if a published paper, preprint or journal, explicitly presents a silicon-based analogue of neuroplasticity as a discovery. His 'existential-grade snowball' line is rhetoric, not graded. — Riley Coyote (@RileyRalmuto), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-rileycoyote-silicon-neuroplasticity-2027.html
 - [Still to come] Hacker-induced blackouts plunge entire cities into darkness, outages up to 72 hours, in 2027 — Athos Salomé ('Living Nostradamus'), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-salome-blackout.html
 - [Still to come] A large Direct Lithium Extraction facility reaches full capacity in H2 2027, threatening traditional lithium-triangle (Chile/Argentina/Bolivia) investment — Athos Salomé ('Living Nostradamus'), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-salome-lithium.html
 - [Still to come] El Niño triggers extreme weather in 2027 — droughts, heatwaves, torrential rain — causing crop losses and food-supply pressure — Athos Salomé ('Living Nostradamus'), due 2027-12-31 https://d-the-designer.com/psychotron/prediction/p-salome-nino.html
