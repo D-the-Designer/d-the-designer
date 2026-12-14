@@ -3,15 +3,15 @@
  "snapshot": "2026-12-14",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 513,
-  "sources": 68,
-  "editions": 3,
+  "predictions": 520,
+  "sources": 75,
+  "editions": 4,
   "hits": 81,
   "misses": 102,
   "partials": 114,
-  "pending": 160,
+  "pending": 167,
   "retconned": 1,
-  "total": 513,
+  "total": 520,
   "vague": 55
  },
  "predictions": [
@@ -5762,6 +5762,97 @@
    "plainPath": "plain/prediction/p-dark-bf24.txt"
   },
   {
+   "id": "p-imd-wade-ai-valuations-2027",
+   "claim": "AI's early winners lose their shine in 2027: Anthropic ends 2027 with a valuation below $750bn, OpenAI goes public at less than $1tn, and Nvidia loses at least 25% of its market value through 2027. Three numbered legs, graded separately so partly right is possible. Apple, Microsoft and Google emerging relatively unscathed is context, not graded.",
+   "source": "Michael Wade (IMD)",
+   "sourceId": "michaelwade",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-wade-ai-valuations-2027.html",
+   "plainPath": "plain/prediction/p-imd-wade-ai-valuations-2027.txt"
+  },
+  {
+   "id": "p-imd-joshi-sp500-cricket-2027",
+   "claim": "The AI bubble does not collapse in 2027: at worst the S&P 500 ends 2027 10% lower than it was at the end of 2026. And India wins the Cricket World Cup in November 2027, narrowly beating co-hosts South Africa. Two legs, graded separately so partly right is possible.",
+   "source": "Amit Joshi (IMD)",
+   "sourceId": "amitjoshi",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-joshi-sp500-cricket-2027.html",
+   "plainPath": "plain/prediction/p-imd-joshi-sp500-cricket-2027.txt"
+  },
+  {
+   "id": "p-imd-demassis-reverse-succession-2027",
+   "claim": "Reverse succession emerges in family businesses in 2027: by the end of 2027, at least three of the world's 100 largest family businesses publicly announce next-generation-led AI transformation initiatives without a corresponding transfer of CEO authority.",
+   "source": "Alfredo De Massis (IMD)",
+   "sourceId": "alfredodemassis",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-demassis-reverse-succession-2027.html",
+   "plainPath": "plain/prediction/p-imd-demassis-reverse-succession-2027.txt"
+  },
+  {
+   "id": "p-imd-sharman-manager-engagement-2027",
+   "claim": "Gallup's 2027 State of the Global Workplace report shows global manager engagement falling below that of individual contributors. The report is published in 2027 and principally reflects experiences during 2026, per the source.",
+   "source": "Andrew Sharman (IMD)",
+   "sourceId": "andrewsharman",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-sharman-manager-engagement-2027.html",
+   "plainPath": "plain/prediction/p-imd-sharman-manager-engagement-2027.txt"
+  },
+  {
+   "id": "p-imd-evenett-us-earnings-2027",
+   "claim": "US earnings growth in 2027 falls short of the consensus forecast of 16-20%. Graded against that stated consensus range: realised 2027 US earnings growth below 16% counts.",
+   "source": "Simon Evenett (IMD)",
+   "sourceId": "simonevenett",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-evenett-us-earnings-2027.html",
+   "plainPath": "plain/prediction/p-imd-evenett-us-earnings-2027.txt"
+  },
+  {
+   "id": "p-imd-baldwin-us-china-tariffs-2027",
+   "claim": "US tariffs on China do not go back up in 2027: US-China trade barriers remain broadly at their current levels through 2027. Graded as no net increase in the US tariff level on China during 2027 against the December 2026 baseline.",
+   "source": "Richard Baldwin (IMD)",
+   "sourceId": "richardbaldwin",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-baldwin-us-china-tariffs-2027.html",
+   "plainPath": "plain/prediction/p-imd-baldwin-us-china-tariffs-2027.txt"
+  },
+  {
+   "id": "p-imd-michel-ubs-switzerland-2027",
+   "claim": "Switzerland's 90% capital rule passes Parliament, requiring UBS to back its foreign subsidiaries fully with hard equity at the Swiss parent, and UBS stays in Switzerland. Two legs, graded separately so partly right is possible.",
+   "source": "Stefan Michel (IMD)",
+   "sourceId": "stefanmichel",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-14",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-imd-michel-ubs-switzerland-2027.html",
+   "plainPath": "plain/prediction/p-imd-michel-ubs-switzerland-2027.txt"
+  },
+  {
    "id": "h-ecl-2027a",
    "claim": "Annular solar eclipse crosses Chile, Argentina and the Atlantic",
    "source": "NASA",
@@ -7433,9 +7524,92 @@
    "partials": 0,
    "pending": 1,
    "path": "forecaster/rileycoyote.html"
+  },
+  {
+   "id": "michaelwade",
+   "name": "Michael Wade (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/michaelwade.html"
+  },
+  {
+   "id": "amitjoshi",
+   "name": "Amit Joshi (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/amitjoshi.html"
+  },
+  {
+   "id": "alfredodemassis",
+   "name": "Alfredo De Massis (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/alfredodemassis.html"
+  },
+  {
+   "id": "andrewsharman",
+   "name": "Andrew Sharman (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/andrewsharman.html"
+  },
+  {
+   "id": "simonevenett",
+   "name": "Simon Evenett (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/simonevenett.html"
+  },
+  {
+   "id": "richardbaldwin",
+   "name": "Richard Baldwin (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/richardbaldwin.html"
+  },
+  {
+   "id": "stefanmichel",
+   "name": "Stefan Michel (IMD)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/stefanmichel.html"
   }
  ],
  "editions": [
+  {
+   "id": 4,
+   "weekLabel": "Weekly update 004 \u2014 week of 2026-12-14",
+   "publishedAt": "2026-12-14",
+   "path": "edition/4.html"
+  },
   {
    "id": 3,
    "weekLabel": "Weekly update 003 \u2014 week of 2026-12-07",
