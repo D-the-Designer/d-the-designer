@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027",
  "key": "2027",
- "count": 59,
+ "count": 60,
  "predictions": [
   {
    "id": "a-avg-gregory",
@@ -192,6 +192,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-01-01",
    "path": "prediction/p-dark-bf18.html"
+  },
+  {
+   "id": "p-rileycoyote-silicon-neuroplasticity-2027",
+   "claim": "A paper is released outlining the discovery of a silicon-based version of neuroplasticity, by the end of 2027 (due date assigned at lock; the source said only 'before long'). Counts as happening if a published paper, preprint or journal, explicitly presents a silicon-based analogue of neuroplasticity as a discovery. His 'existential-grade snowball' line is rhetoric, not graded.",
+   "source": "Riley Coyote (@RileyRalmuto)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rileycoyote-silicon-neuroplasticity-2027.html"
   },
   {
    "id": "wx-farmers-2627",
