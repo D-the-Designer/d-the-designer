@@ -428,8 +428,8 @@
    "claim": "The internet shuts down globally by about 06:25 PT on 15 December 2026, 42 hours after posting. Counts as happening only if there is a genuine worldwide loss of internet connectivity, not individual platform outages.",
    "source": "Skynet (@Skynetonsol)",
    "lane": "PSYCHIC",
-   "verdict": "Pending",
-   "verdictPlain": "Still to come",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
    "windowEnd": "2026-12-15",
    "path": "prediction/p-skynet-internet-shutdown-2026-12-15.html"
   },
