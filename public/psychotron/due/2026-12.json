@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2026-12",
  "key": "2026-12",
- "count": 45,
+ "count": 46,
  "predictions": [
   {
    "id": "p-ndc-bf24",
@@ -422,6 +422,16 @@
    "verdictPlain": "Partly right",
    "windowEnd": "2026-12-12",
    "path": "prediction/p-socialrv-bf04.html"
+  },
+  {
+   "id": "p-skynet-internet-shutdown-2026-12-15",
+   "claim": "The internet shuts down globally by about 06:25 PT on 15 December 2026, 42 hours after posting. Counts as happening only if there is a genuine worldwide loss of internet connectivity, not individual platform outages.",
+   "source": "Skynet (@Skynetonsol)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2026-12-15",
+   "path": "prediction/p-skynet-internet-shutdown-2026-12-15.html"
   },
   {
    "id": "stk-consensus-2026",
