@@ -1,17 +1,17 @@
 {
  "title": "PSYCHOTRON \u2014 Site index",
- "snapshot": "2026-12-14",
+ "snapshot": "2026-12-15",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 520,
-  "sources": 75,
+  "predictions": 521,
+  "sources": 76,
   "editions": 4,
   "hits": 81,
   "misses": 102,
   "partials": 114,
-  "pending": 167,
+  "pending": 168,
   "retconned": 1,
-  "total": 520,
+  "total": 521,
   "vague": 55
  },
  "predictions": [
@@ -5320,6 +5320,19 @@
    "plainPath": "plain/prediction/p-rileycoyote-silicon-neuroplasticity-2027.txt"
   },
   {
+   "id": "p-skynet-internet-shutdown-2026-12-15",
+   "claim": "The internet shuts down globally by about 06:25 PT on 15 December 2026, 42 hours after posting. Counts as happening only if there is a genuine worldwide loss of internet connectivity, not individual platform outages.",
+   "source": "Skynet (@Skynetonsol)",
+   "sourceId": "skynetonsol",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-13",
+   "windowEnd": "2026-12-15",
+   "path": "prediction/p-skynet-internet-shutdown-2026-12-15.html",
+   "plainPath": "plain/prediction/p-skynet-internet-shutdown-2026-12-15.txt"
+  },
+  {
    "id": "wx-farmers-2627",
    "claim": "Farmers' Almanac, winter 2026-27 ('Snow, Sleet, and Surprises'): an active, wet southern storm track \u2014 heavier than normal precipitation from California through Texas, the Gulf Coast and the Southeast \u2014 with quick cold snaps and brief snowy bursts across the North",
    "source": "Farmers' Almanac",
@@ -7601,6 +7614,17 @@
    "partials": 0,
    "pending": 1,
    "path": "forecaster/stefanmichel.html"
+  },
+  {
+   "id": "skynetonsol",
+   "name": "Skynet (@Skynetonsol)",
+   "lane": "PSYCHIC",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/skynetonsol.html"
   }
  ],
  "editions": [
