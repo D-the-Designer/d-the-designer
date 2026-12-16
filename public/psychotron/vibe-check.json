@@ -449,6 +449,114 @@
    },
    "summary": "The room tipped cautiously hopeful, five points up from yesterday, right at the edge of weather noise. Facebook warmed to 54 on ten holiday parades and ten championship celebrations against the Brooklyn subway-attack story and grocery-receipt anger. Threads balanced exactly even at 50: outrage trends against a warm AI-art feed. Reddit eased to 49, world-news dread and warnings against shelter animals and helpful science. X was 30 bare trend names, mostly sport, with a Good Tuesday greeting and no readable doom charge.",
    "taken_at": "2026-12-15T11:45:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Uneasy",
+    "needle": 49,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 144,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 144 read overall, but Threads came in under target, X is still bare trend names read through a public tracker rather than posts and its list was two hours old, and Facebook's category queries steer its sample hard toward parades, championships and grocery prices. The combined mean was 48.5 before rounding.",
+   "date": "2026-12-16",
+   "front_summary": "The Pretti murder-charge story led Threads and X; holiday parades and championships kept Facebook warm, Reddit balanced even.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 14,
+     "doom_themes": [
+      "the federal agent charged with murder in the Alex Pretti death, a machete attack, a missing five-year-old and a fatal crash in the news-reaction layer",
+      "an attack on a political leader's family home",
+      "grocery prices: a projected $600 higher 2027 grocery bill, high food prices and rising food-assistance demand in eight of ten economy posts"
+     ],
+     "hope": 20,
+     "hope_themes": [
+      "Christmas and holiday parades in town after town, all ten community posts",
+      "championship celebrations across soccer, football, wrestling and basketball, all ten celebration posts"
+     ],
+     "limitations": "Met the 40-post target with ten posts per category query, but query choice steers the sample hard: community and celebration queries returned almost nothing but parades and championship wins, economy returned almost nothing but grocery-price anger, and four news-reaction posts were too thin to classify and count as neither.",
+     "needle": 58,
+     "neither": 6,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search (news reaction, community, economy, celebration; ten per category), engagement ranked, posted 2026-12-14 to 2026-12-16"
+    },
+    "reddit": {
+     "band": "Even",
+     "doom": 9,
+     "doom_themes": [
+      "world news all doom in the top four: peacekeepers killed, a nuclear-strike poll, children indoctrinated and forced into military training",
+      "science warnings: too little fruit as the biggest diet-related cause of lost healthy years, accelerated aging, a lawsuit in Music",
+      "a child who died after his inhaler was locked away, and a presidential assassin's revolver, in todayilearned"
+     ],
+     "hope": 9,
+     "hope_themes": [
+      "shelter and pet posts across the animal community, all four top posts warm",
+      "helpful science: tree nuts linked to lower diabetes risk, hard cheese and heart health",
+      "a musician's nonprofit protecting forests, praise for a singer, and a beloved film scene in movies"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker updated 2026-12-16 18:39 UTC. Meme, funny and gaming titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle.",
+     "needle": 50,
+     "neither": 26,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via a public tracker snapshot updated 2026-12-16 18:39 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 11,
+     "doom_themes": [
+      "a murder warrant in the Alex Pretti case and a police fatal shooting in the trends",
+      "leaked surveillance recruiting, a cyberattack and service-outage warning, and an Epstein files decision in the trends",
+      "outrage in the trends and feed: a slur brushed past on a reunion show, paid-in-tokens dystopia talk, and AI-slop hostility in the feed"
+     ],
+     "hope": 7,
+     "hope_themes": [
+      "support for a running back out for personal reasons, and praise for a resurfaced clip thanking family caretakers, in the trends",
+      "a warm AI feed: optimism about the next generation of artists, a new video model enjoyed, AI treated as a tool and as a creative investment, and a call to connect over AI and 3D"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and four pages of the For You feed returned 15 posts. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows. Three feed posts were image-only with no readable caption and count as neither.",
+     "needle": 43,
+     "neither": 12,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (15 posts over four pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Uneasy",
+     "doom": 5,
+     "doom_themes": [
+      "the Pretti murder-charge story trending under three names: the victim, the charged agent, and a reporter pressed on corruption claims",
+      "abuse and grooming allegations against a streaming crew, trending under two names"
+     ],
+     "hope": 1,
+     "hope_themes": [
+      "a Good Wednesday greeting trend"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from a public tracker, not posts read in full, and the tracker list was labelled updated 2 hours before reading. Most bare names carry no readable charge and count as neither under the method, which pulls this needle hard toward the middle; sport and entertainment trends dominate.",
+     "needle": 43,
+     "neither": 24,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via a public tracker, read 2026-12-16, tracker label updated 2 hours before reading; topics classified by name plus same-day context where the subject was already established in other samples"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room slipped back to uneasy, three points down from yesterday, inside weather noise on a similar sample. The charge against a federal agent in the Alex Pretti death led Threads and X and topped Facebook's news layer. Threads fell to 43 as its trends ran to murder, a police shooting and cyberattack warnings against a warm AI-art feed. Facebook rose to 58 on ten holiday parades and ten championship celebrations against grocery-price anger. Reddit balanced exactly even at 50, world-news dread against shelter animals and helpful science. X was 30 bare trend names, mostly sport and entertainment, with the murder-charge story and a streaming-abuse scandal as its readable doom.",
+   "taken_at": "2026-12-16T11:44:00-08:00"
   }
  ]
 }
