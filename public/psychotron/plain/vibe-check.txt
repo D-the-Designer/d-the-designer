@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-16: combined 49 / 100, Uneasy, 144 read (method version 1)
+  Threads 43 Uneasy: 30 read, 7 hope, 11 doom, 12 neither
+  Facebook 58 Cautiously hopeful: 40 read, 20 hope, 14 doom, 6 neither
+  Reddit 50 Even: 44 read, 9 hope, 9 doom, 26 neither
+  X 43 Uneasy: 30 read, 1 hope, 5 doom, 24 neither
+  The room slipped back to uneasy, three points down from yesterday, inside weather noise on a similar sample. The charge against a federal agent in the Alex Pretti death led Threads and X and topped Facebook's news layer. Threads fell to 43 as its trends ran to murder, a police shooting and cyberattack warnings against a warm AI-art feed. Facebook rose to 58 on ten holiday parades and ten championship celebrations against grocery-price anger. Reddit balanced exactly even at 50, world-news dread against shelter animals and helpful science. X was 30 bare trend names, mostly sport and entertainment, with the murder-charge story and a streaming-abuse scandal as its readable doom.
+
 2026-12-15: combined 52 / 100, Cautiously hopeful, 146 read (method version 1)
   Threads 50 Even: 32 read, 9 hope, 9 doom, 14 neither
   Facebook 54 Cautiously hopeful: 40 read, 20 hope, 17 doom, 3 neither
