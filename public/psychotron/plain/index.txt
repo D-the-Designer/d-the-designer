@@ -1,6 +1,6 @@
 PSYCHOTRON — Site index
 Permanent address: https://d-the-designer.com/psychotron/
-Snapshot 2026-12-16. 522 predictions, 77 forecasters, 4 editions.
+Snapshot 2026-12-17. 522 predictions, 77 forecasters, 4 editions.
 
 - [Partly right] Roulette can be predicted (1961): a wearable computer built with Claude Shannon — the first of its kind — times the ball and the wheel and forecasts which eighth of the wheel the ball will land in, for an expected edge of about 44% — Edward O. Thorp, due 1961-12-31 https://d-the-designer.com/psychotron/prediction/st-thorp-roulette.html
 - [Came true] Blackjack can be beaten (Beat the Dealer, 1962): by counting the cards already dealt and betting more when the remaining deck favours the player, a disciplined player gains a real edge over the casino — the first mathematical proof of its kind — Edward O. Thorp, due 1962-12-31 https://d-the-designer.com/psychotron/prediction/st-thorp-blackjack.html
