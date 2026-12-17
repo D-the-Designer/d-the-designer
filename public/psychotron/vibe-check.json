@@ -557,6 +557,122 @@
    },
    "summary": "The room slipped back to uneasy, three points down from yesterday, inside weather noise on a similar sample. The charge against a federal agent in the Alex Pretti death led Threads and X and topped Facebook's news layer. Threads fell to 43 as its trends ran to murder, a police shooting and cyberattack warnings against a warm AI-art feed. Facebook rose to 58 on ten holiday parades and ten championship celebrations against grocery-price anger. Reddit balanced exactly even at 50, world-news dread against shelter animals and helpful science. X was 30 bare trend names, mostly sport and entertainment, with the murder-charge story and a streaming-abuse scandal as its readable doom.",
    "taken_at": "2026-12-16T11:44:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Uneasy",
+    "needle": 44,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 140,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 140 read overall, but Threads came in under target, X is still bare trend names read through a public tracker rather than posts, and X's needle swung hard because one story, the Epstein files veto fight, trended under many names at once and each trend counts as its own unit under the method. Facebook's category queries steer its sample toward celebrations and mutual aid.",
+   "date": "2026-12-17",
+   "front_summary": "The Epstein-files veto fight and a chip-smuggling scandal dragged X down to 22; Facebook stayed warm on celebrations and mutual aid.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 9,
+     "doom_themes": [
+      "war, emergency evacuations and peacekeepers killed in the news-reaction layer",
+      "crime, prison and police-cordon news",
+      "cost-of-living, grocery-price and jobs-tax pressure in the economy layer",
+      "grief, funeral costs and family crisis appeals"
+     ],
+     "hope": 15,
+     "hope_themes": [
+      "wedding, anniversary and birthday celebrations",
+      "community volunteering, charity giving and food distribution",
+      "mutual aid and a free neighbourhood food pantry",
+      "new manufacturing and airport jobs announced"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and many posts were image or video only. Six posts were too thin to classify and count as neither. Two community posts were dated the evening of 2026-12-14 Pacific, just outside a strict 48-hour window. Query choice steers the sample: celebration and community queries pull hope, economy pulls cost-of-living anger.",
+     "needle": 58,
+     "neither": 16,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-14 to 2026-12-17, mostly 2026-12-15 to 2026-12-17. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Uneasy",
+     "doom": 8,
+     "doom_themes": [
+      "war and persecution around Ukraine and Russia in worldnews",
+      "health harms, aging and flu-drug risk in science",
+      "lawsuits and political conflict",
+      "fears over AI control and AI slop in gaming"
+     ],
+     "hope": 7,
+     "hope_themes": [
+      "cute pets, shelter and rescued animals in the animal community",
+      "a superconductivity breakthrough in science",
+      "a historic rescue of refugee children in todayilearned",
+      "marital-duty reform in France in worldnews"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-17 18:45 UTC. Meme, funny and gaming titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle.",
+     "needle": 49,
+     "neither": 29,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-17 18:45 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 8,
+     "doom_themes": [
+      "the Alex Pretti case in the trends: a Border Patrol agent charged with murder, plus the Epstein files veto-override fight and a UN ambassador's firing amid turmoil",
+      "loss and failed giving: Angel Tree gifts reported not delivered, and a call for a probe into Nvidia's CEO",
+      "media and political backlash: condemnation of a magazine article, Narnia trailer criticism, and the Philippine Senate convicting and removing Sara Duterte"
+     ],
+     "hope": 6,
+     "hope_themes": [
+      "warm AI-creative optimism in the feed: optimism about the next generation of artists, the best time to be a creative, gratitude that AI changed a life for the better",
+      "wonder at new creative tools: VR crafting and a praised new video-model preview, paired with rest-not-burnout humor",
+      "fan excitement over a film casting announcement in the trends"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and three pages of the For You feed returned only 11 posts. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows. Three feed posts were image-only with no readable caption and count as neither.",
+     "needle": 46,
+     "neither": 12,
+     "posts_read": 26,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (11 posts over three pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Doomy",
+     "doom": 17,
+     "doom_themes": [
+      "the Epstein files veto and congressional override fight, trending under Epstein and multiple participating lawmakers' names, plus Pedos, Unconstitutional and READ THE BILL",
+      "the Nvidia / Megaspeed chip-smuggling scandal, with Lutnick testimony, an expected indictment and a mocking Lutnick nickname trend",
+      "the Laken Riley Act, carrying a murder and immigration-fight charge",
+      "Tammy Bruce's firing from her UN post"
+     ],
+     "hope": 0,
+     "hope_themes": [
+      "no hope-charged trends in the top 30; plain sport and entertainment trends carried no readable hope charge and counted as neither"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from a public tracker, not posts read in full. One story trending under many names counts once per name under the method, so the Epstein fight alone accounts for much of the doom pile; bare names with no readable charge count as neither, which pulls the needle toward the middle. Tracker list labelled updated Dec 17, 2026, 6:16 PM UTC.",
+     "needle": 22,
+     "neither": 13,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via a public tracker (Endless Social Radar), read 2026-12-17, tracker label updated Dec 17, 2026, 6:16 PM UTC; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room cooled five points to 44, at the edge of weather noise, and the drop is mostly one room: X fell to 22, Doomy, because the Epstein files veto and override fight trended under many names at once and the method counts each trend as a unit, backed by a chip-smuggling scandal and the Laken Riley Act fight, with no hope-charged trend in its top 30. Threads eased to 46 as the Pretti murder charge, the same Epstein fight and a UN firing topped its trends against a warm AI-creative feed. Facebook held at 58 on celebrations, volunteering and mutual aid against cost-of-living pressure. Reddit sat just under even at 49, war and health-risk titles against shelter animals and a superconductivity breakthrough.",
+   "taken_at": "2026-12-17T11:44:00-08:00"
   }
  ]
 }
