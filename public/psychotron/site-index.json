@@ -3,15 +3,15 @@
  "snapshot": "2026-12-16",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 521,
-  "sources": 76,
+  "predictions": 522,
+  "sources": 77,
   "editions": 4,
   "hits": 81,
   "misses": 103,
   "partials": 114,
-  "pending": 167,
+  "pending": 168,
   "retconned": 1,
-  "total": 521,
+  "total": 522,
   "vague": 55
  },
  "predictions": [
@@ -5866,6 +5866,19 @@
    "plainPath": "plain/prediction/p-imd-michel-ubs-switzerland-2027.txt"
   },
   {
+   "id": "p-puffincaptain-2027-predictions-list",
+   "claim": "CaptainPuffin's \"2027 Predictions\" list: 30 items for calendar 2027, locked as ONE entry at Dee's ruling. The legs are counted separately at review, so partly right is available; several legs are ungradeable as written and are carried as stated. Legs: (1) Another batch of elderly politicians in office die, but not Him (Trump). (2) Rage becomes Hip Hop's mainstream sound after being given more commercial support outside of streaming, leading to some of the most insufferable Hip Hop discourse ever seen. (3) Underscores has a mainstream breakthrough. (4) A big expose comes out regarding the age verification laws that does not change anything except make more people hate them. (5) Another beloved elderly musician dies. (6) Almost all of the newly elected Dem Senators disappoint, outside of Abdul and maybe a few others. (7) Plans leak that reveal Sony or Microsoft are going to start pulling out of video games. (8) Best Buy makes a comeback. (9) The AI bubble bursts, but in random waves instead of all at once. (10) John Fetterman officially joins the Republican Party. (11) A beloved YouTuber gets cancelled out of the blue. (12) A Swiftie attempts an assassination on another celebrity disliked by Swifties; Taylor says nothing. (Author's own reply clarifies the wording was accidental: no prior such attempt by that fanbase is implied.) (13) John Stamos tries reviving The Beach Boys brand under his helm; it does not work and he is laughed out of music for good. (14) The return of NewJeans officially happens, but the music is nowhere near as good as before. (15) EDM gets a big commercial renaissance. (16) A Princess and the Frog live-action remake is announced. (17) Kalshi actually shuts down, marking the beginning of the end for the online betting trend. (18) The cassette comeback officially becomes a thing. (19) A celebrity is revealed to secretly write fan fiction on the side. (20) Spotify just flat out becomes unusable. (21) First plans for the DCU Post-Gunn are revealed and immediately crash and burn. (22) A random defunct retail chain makes a return; it is neither a success nor a flop, it just exists. (23) Adult Swim either gets its own channel or envelops Cartoon Network whole. (24) Country music stays relevant whether people like it or not. (25) Ye drops a new album that becomes his first to completely flop. (26) Republican in-fighting gets more intense after the Dems are sworn in; Hegseth gets thrown under the bus and Vance backstabs Trump for a shot at becoming the RNC's 2028 candidate. (27) GTA VI is (begrudgingly) given a physical release by Rockstar. (28) An assassination attempt is made on one of the AI CEOs. (29) Disney announces another theme park to compete against Universal. (30) A new musical premieres that becomes the breakout hit even non-theater people know about for the 2020s.",
+   "source": "CaptainPuffin (@puffin_captain)",
+   "sourceId": "puffincaptain",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-16",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-puffincaptain-2027-predictions-list.html",
+   "plainPath": "plain/prediction/p-puffincaptain-2027-predictions-list.txt"
+  },
+  {
    "id": "h-ecl-2027a",
    "claim": "Annular solar eclipse crosses Chile, Argentina and the Atlantic",
    "source": "NASA",
@@ -7625,6 +7638,17 @@
    "partials": 0,
    "pending": 0,
    "path": "forecaster/skynetonsol.html"
+  },
+  {
+   "id": "puffincaptain",
+   "name": "CaptainPuffin (@puffin_captain)",
+   "lane": "FUTURIST",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/puffincaptain.html"
   }
  ],
  "editions": [
