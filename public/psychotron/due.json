@@ -165,7 +165,7 @@
   },
   {
    "year": "2027",
-   "count": 67,
+   "count": 68,
    "path": "due/2027.html",
    "jsonPath": "due/2027.json"
   },
@@ -893,7 +893,7 @@
   },
   {
    "month": "2027-12",
-   "count": 40,
+   "count": 41,
    "path": "due/2027-12.html",
    "jsonPath": "due/2027-12.json"
   },
