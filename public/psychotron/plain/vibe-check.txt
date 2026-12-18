@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-18: combined 52 / 100, Cautiously hopeful, 140 read (method version 1)
+  Threads 48 Uneasy: 26 read, 8 hope, 9 doom, 9 neither
+  Facebook 68 Hopeful: 40 read, 20 hope, 6 doom, 14 neither
+  Reddit 41 Uneasy: 44 read, 7 hope, 15 doom, 22 neither
+  X 52 Cautiously hopeful: 30 read, 4 hope, 3 doom, 23 neither
+  The room rose eight points to 52, Cautiously hopeful, on list turnover more than on any single story. Facebook jumped to 68, Hopeful, as celebrations and holiday volunteering and food-bank outreach outweighed migrant-boat, crash and gun-scare news. X recovered from 22 to 52 because its top 30 filled with sport and entertainment names that count as neither, leaving only the Mangione sentencing and an ethics referral in its doom pile. Threads eased to 48 on the same Mangione sentencing, scandal and breach trends against a warm AI-creative feed. Reddit fell to 41, the heaviest room, on Ukraine war titles and the Epstein fight in its top questions, against shelter animals and science breakthroughs.
+
 2026-12-17: combined 44 / 100, Uneasy, 140 read (method version 1)
   Threads 46 Uneasy: 26 read, 6 hope, 8 doom, 12 neither
   Facebook 58 Cautiously hopeful: 40 read, 15 hope, 9 doom, 16 neither
