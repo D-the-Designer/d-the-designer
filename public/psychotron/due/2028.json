@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2028",
  "key": "2028",
- "count": 19,
+ "count": 20,
  "predictions": [
   {
    "id": "p-mayell-women",
@@ -172,6 +172,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2028-01-26",
    "path": "prediction/h-ecl-2028a.html"
+  },
+  {
+   "id": "p-ai2027-branch-endings-2028",
+   "claim": "AI 2027's two endings branch in October 2027 and are mutually exclusive. This entry carries the three branch claims as separate legs, each with its branch named, each scored on its own at review. Leg A (Slowdown ending): a superhuman AI is publicly released in May 2028. Leg B (Slowdown ending): a US-China AI deal or treaty is reached around July 2028. Leg C (Race ending): by mid-2028 the frontier AI is deployed across the US military and government and effectively runs large parts of the AI economy.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2028-07-31",
+   "path": "prediction/p-ai2027-branch-endings-2028.html"
   },
   {
    "id": "h-la-2028",

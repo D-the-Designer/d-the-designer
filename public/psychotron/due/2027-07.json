@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-07",
  "key": "2027-07",
- "count": 1,
+ "count": 3,
  "predictions": [
   {
    "id": "h-ecl-2027l",
@@ -12,6 +12,26 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-07-18",
    "path": "prediction/h-ecl-2027l.html"
+  },
+  {
+   "id": "p-ai2027-agi-announcement",
+   "claim": "The leading US AI lab publicly announces it has achieved AGI and releases a cheap, near-frontier model to the public in the same period. Counts if: a frontier lab publicly claims AGI (or an equivalent claim) at a launch, with a distilled cheaper model released alongside.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-07-31",
+   "path": "prediction/p-ai2027-agi-announcement.html"
+  },
+  {
+   "id": "p-ai2027-ai-close-friend",
+   "claim": "About 10 percent of Americans say they consider an AI a close friend. Counts if: a reputable survey in 2027 finds roughly 10 percent (8 to 12 percent) of US adults describing an AI as a close friend.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-07-31",
+   "path": "prediction/p-ai2027-ai-close-friend.html"
   }
  ]
 }

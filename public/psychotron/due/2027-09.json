@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-09",
  "key": "2027-09",
- "count": 3,
+ "count": 4,
  "predictions": [
   {
    "id": "p-salome-health",
@@ -32,6 +32,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-09-01",
    "path": "prediction/a-viz27-1.html"
+  },
+  {
+   "id": "p-ai2027-superhuman-ai-researcher",
+   "claim": "The leading US AI lab has a superhuman AI researcher: an AI qualitatively better at AI research than any human, directing large-scale research programmes. The document's internal rate (about a year of algorithmic progress per week) is not publicly observable and is not the gradeable part. Counts if: a lab announces, or credibly demonstrates, an AI that out-researches its own scientists.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-09-30",
+   "path": "prediction/p-ai2027-superhuman-ai-researcher.html"
   }
  ]
 }

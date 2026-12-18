@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-06",
+ "key": "2027-06",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-ai2027-lab-security-clearances",
+   "claim": "The US government imposes security clearances for staff working on the leading AI lab's frontier models, under a Defense Department contract, with some staff sidelined. Counts if: clearance requirements tied to a DoD frontier-lab contract are reported.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-06-30",
+   "path": "prediction/p-ai2027-lab-security-clearances.html"
+  }
+ ]
+}

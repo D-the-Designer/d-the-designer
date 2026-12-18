@@ -1,0 +1,17 @@
+{
+ "title": "PSYCHOTRON \u2014 Predictions due 2027-11",
+ "key": "2027-11",
+ "count": 1,
+ "predictions": [
+  {
+   "id": "p-ai2027-china-pause-treaty-offer",
+   "claim": "China offers major concessions for a negotiated AI pause treaty; the US declines and the race continues. Counts if: a Chinese offer of a negotiated AI slowdown with real concessions is reported, and the US refuses it.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-11-30",
+   "path": "prediction/p-ai2027-china-pause-treaty-offer.html"
+  }
+ ]
+}

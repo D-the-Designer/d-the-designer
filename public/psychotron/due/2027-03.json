@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-03",
  "key": "2027-03",
- "count": 3,
+ "count": 4,
  "predictions": [
   {
    "id": "wx-ofa-2627",
@@ -32,6 +32,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-03-31",
    "path": "prediction/p-salome-ai.html"
+  },
+  {
+   "id": "p-ai2027-superhuman-coder",
+   "claim": "The leading US AI lab has a superhuman coder: an AI system that does the work of top-tier human software engineers autonomously on long tasks, much faster and cheaper. The document's own test: the system performs at or above the best human coders, and the lab's algorithmic progress rate roughly quadruples. Counts if: a credible public demonstration, or a lab claim with corroboration, of an AI performing at the top tier of human software engineering autonomously.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-31",
+   "path": "prediction/p-ai2027-superhuman-coder.html"
   }
  ]
 }

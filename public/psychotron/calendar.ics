@@ -2709,6 +2709,12 @@ SUMMARY:Check: CaptainPuffin's "2027 Predictions" list: 30 items for calendar 20
 DESCRIPTION:CaptainPuffin (@puffin_captain) — Still to come. https://d-the-designer.com/psychotron/prediction/p-puffincaptain-2027-predictions-list.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-ai2027-china-steals-model-weights@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270307
+SUMMARY:Check: China steals the leading US AI lab's frontier model weights in a nation-state operation\, and the theft is detected. (In 
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-china-steals-model-weights.html
+END:VEVENT
+BEGIN:VEVENT
 UID:h-ecl-2027a@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20270206
 SUMMARY:Check: Annular solar eclipse crosses Chile\, Argentina and the Atlantic
@@ -2721,10 +2727,22 @@ SUMMARY:Check: Penumbral lunar eclipses of February and July 2027 (a quiet pair 
 DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027l.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-ai2027-superhuman-coder@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270407
+SUMMARY:Check: The leading US AI lab has a superhuman coder: an AI system that does the work of top-tier human software engineers auton
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-superhuman-coder.html
+END:VEVENT
+BEGIN:VEVENT
 UID:p-salome-health@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Check: A new epidemiological threat emerges in SE Asia or sub-Saharan Africa in Q2-Q3 2027
 DESCRIPTION:Athos Salomé ('Living Nostradamus') — Still to come. https://d-the-designer.com/psychotron/prediction/p-salome-health.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-lab-security-clearances@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270707
+SUMMARY:Check: The US government imposes security clearances for staff working on the leading AI lab's frontier models\, under a Defense
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-lab-security-clearances.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-salome-water@d-the-designer.com/psychotron
@@ -2757,10 +2775,28 @@ SUMMARY:Check: Astrology Zone (Average member) 2027 outlook: Jupiter's Leo trans
 DESCRIPTION:Astrology Average (10-source pilot) — Still to come. https://d-the-designer.com/psychotron/prediction/a-avg-miller.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-ai2027-agi-announcement@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270807
+SUMMARY:Check: The leading US AI lab publicly announces it has achieved AGI and releases a cheap\, near-frontier model to the public in 
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-agi-announcement.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-ai-close-friend@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270807
+SUMMARY:Check: About 10 percent of Americans say they consider an AI a close friend. Counts if: a reputable survey in 2027 finds roughl
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-ai-close-friend.html
+END:VEVENT
+BEGIN:VEVENT
 UID:a-viz27-1@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20270901
 SUMMARY:Check: VIZIER 2027 #1: US leadership/institutional fight peaks around the Aug 2027 eclipse season — a public confrontation over
 DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz27-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-chip-controls-five-eyes@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20270907
+SUMMARY:Check: In response to AI progress\, the US significantly tightens AI chip export restrictions on China\, and Five Eyes allies are
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-chip-controls-five-eyes.html
 END:VEVENT
 BEGIN:VEVENT
 UID:h-ecl-2027b@d-the-designer.com/psychotron
@@ -2785,6 +2821,36 @@ UID:h-ecl-2027p@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20270817
 SUMMARY:Check: Penumbral lunar eclipse visible from the Pacific and the Americas\, August 2027
 DESCRIPTION:NASA — Still to come. https://d-the-designer.com/psychotron/prediction/h-ecl-2027p.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-superhuman-ai-researcher@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271007
+SUMMARY:Check: The leading US AI lab has a superhuman AI researcher: an AI qualitatively better at AI research than any human\, directin
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-superhuman-ai-researcher.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-whistleblower-memo-leak@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271107
+SUMMARY:Check: A whistleblower leaks an internal misalignment memo about the leading lab's frontier AI to the New York Times\, causing a
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-whistleblower-memo-leak.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-ai-most-important-problem@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271107
+SUMMARY:Check: 20 percent of Americans name AI as the most important problem facing the country. Counts if: a major poll (Gallup most-i
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-ai-most-important-problem.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-oversight-committee@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271107
+SUMMARY:Check: A joint government and company Oversight Committee is set up over the leading US AI lab's frontier programme. Counts if:
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-oversight-committee.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-china-pause-treaty-offer@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20271207
+SUMMARY:Check: China offers major concessions for a negotiated AI pause treaty\; the US declines and the race continues. Counts if: a Ch
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-china-pause-treaty-offer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-obsidian-bf18@d-the-designer.com/psychotron
@@ -2899,6 +2965,12 @@ UID:a-viz-ic1b@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20301231
 SUMMARY:Check: P-IC1 Wave 2: the insurance crisis generalises into employer cover and balance-sheet lines\, Apr 2028 - Dec 2030. Basis: 
 DESCRIPTION:VIZIER — House Mundane Astrologer — Still to come. https://d-the-designer.com/psychotron/prediction/a-viz-ic1b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-ai2027-branch-endings-2028@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280807
+SUMMARY:Check: AI 2027's two endings branch in October 2027 and are mutually exclusive. This entry carries the three branch claims as s
+DESCRIPTION:AI 2027 (AI Futures Project) — Still to come. https://d-the-designer.com/psychotron/prediction/p-ai2027-branch-endings-2028.html
 END:VEVENT
 BEGIN:VEVENT
 UID:h-la-2028@d-the-designer.com/psychotron

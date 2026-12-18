@@ -1,8 +1,18 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-08",
  "key": "2027-08",
- "count": 3,
+ "count": 4,
  "predictions": [
+  {
+   "id": "p-ai2027-chip-controls-five-eyes",
+   "claim": "In response to AI progress, the US significantly tightens AI chip export restrictions on China, and Five Eyes allies are given useful information and limited, siloed API access to the leading US lab's frontier models. Two legs, counted separately at review: (1) a significant tightening of AI chip export controls during 2027, publicly framed around the AI race; (2) a reported allied access arrangement giving Five Eyes partners limited access to the leading lab's siloed frontier models.",
+   "source": "AI 2027 (AI Futures Project)",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-08-31",
+   "path": "prediction/p-ai2027-chip-controls-five-eyes.html"
+  },
   {
    "id": "h-ecl-2027b",
    "claim": "Total solar eclipse \u2014 longest land totality of the century (6m 23s) \u2014 crosses Spain, Morocco, Egypt, Saudi Arabia, Yemen",
