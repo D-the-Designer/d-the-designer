@@ -1,3 +1,5 @@
 PSYCHOTRON — Predictions due 2027-07
 
 - [Still to come] Penumbral lunar eclipses of February and July 2027 (a quiet pair — logged because the catalogue is the catalogue) — NASA, due 2027-07-18 https://d-the-designer.com/psychotron/prediction/h-ecl-2027l.html
+- [Still to come] The leading US AI lab publicly announces it has achieved AGI and releases a cheap, near-frontier model to the public in the same period. Counts if: a frontier lab publicly claims AGI (or an equivalent claim) at a launch, with a distilled cheaper model released alongside. — AI 2027 (AI Futures Project), due 2027-07-31 https://d-the-designer.com/psychotron/prediction/p-ai2027-agi-announcement.html
+- [Still to come] About 10 percent of Americans say they consider an AI a close friend. Counts if: a reputable survey in 2027 finds roughly 10 percent (8 to 12 percent) of US adults describing an AI as a close friend. — AI 2027 (AI Futures Project), due 2027-07-31 https://d-the-designer.com/psychotron/prediction/p-ai2027-ai-close-friend.html
