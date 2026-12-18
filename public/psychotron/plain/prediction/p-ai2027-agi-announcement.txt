@@ -1,0 +1,17 @@
+PSYCHOTRON — Prediction p-ai2027-agi-announcement
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-ai2027-agi-announcement.html
+
+Claim: The leading US AI lab publicly announces it has achieved AGI and releases a cheap, near-frontier model to the public in the same period. Counts if: a frontier lab publicly claims AGI (or an equivalent claim) at a launch, with a distilled cheaper model released alongside.
+Said by: AI 2027 (AI Futures Project) (FUTURIST)
+Date made: 2025-04-03
+Comes due: 2027-07-01 to 2027-07-31
+Checked on: 2027-08-07
+Places: Worldwide
+Topics: Tech/AI
+Confidence as stated: unstated — the document is a scenario and states no numeric confidence
+Result so far: Pending (Still to come)
+What happened: Locked 18 December 2026 from the AI 2027 extraction (about 48 dated claims in the document; 34 checkable; these are the 12 strongest future claims Dee picked). Dates locked as published in the original 3 April 2025 document, per Dee's ruling of 18 December 2026. The authors' note of 22 November 2025 says 2027 was their modal year at publication, their medians were longer, and a July 2025 update pushed their median timeline back about 1.5 years; Psychotron scores the document as published. The document is a scenario and states no numeric confidence. Its labs are fictionalised: 'OpenBrain' is the leading US AI lab and 'DeepCent' the leading Chinese AI effort; claims are entered against those real referents. Check August 2027: the gradeable event is the public AGI claim plus the cheap near-frontier release, not whether 'AGI' is truly achieved by anyone's definition. Document section: July 2027, The Cheap Remote Worker.
+In their own words: "The Cheap Remote Worker"
+Original source: https://ai-2027.com/
+
+Record ID: p-ai2027-agi-announcement

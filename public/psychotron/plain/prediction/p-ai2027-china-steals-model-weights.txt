@@ -1,0 +1,17 @@
+PSYCHOTRON — Prediction p-ai2027-china-steals-model-weights
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-ai2027-china-steals-model-weights.html
+
+Claim: China steals the leading US AI lab's frontier model weights in a nation-state operation, and the theft is detected. (In the document the lab is the fictional 'OpenBrain' and the model 'Agent-2'; the claim is entered against the real leading US lab.)
+Said by: AI 2027 (AI Futures Project) (FUTURIST)
+Date made: 2025-04-03
+Comes due: 2027-02-01 to 2027-02-28
+Checked on: 2027-03-07
+Places: Worldwide
+Topics: Tech/AI, War/Security
+Confidence as stated: unstated — the document is a scenario and states no numeric confidence
+Result so far: Pending (Still to come)
+What happened: Locked 18 December 2026 from the AI 2027 extraction (about 48 dated claims in the document; 34 checkable; these are the 12 strongest future claims Dee picked). Dates locked as published in the original 3 April 2025 document, per Dee's ruling of 18 December 2026. The authors' note of 22 November 2025 says 2027 was their modal year at publication, their medians were longer, and a July 2025 update pushed their median timeline back about 1.5 years; Psychotron scores the document as published. The document is a scenario and states no numeric confidence. Its labs are fictionalised: 'OpenBrain' is the leading US AI lab and 'DeepCent' the leading Chinese AI effort; claims are entered against those real referents. Check March 2027: counts if a theft of frontier model weights by Chinese state actors is publicly confirmed or credibly reported. Document section: February 2027, China Steals Agent-2.
+In their own words: "China Steals Agent-2"
+Original source: https://ai-2027.com/
+
+Record ID: p-ai2027-china-steals-model-weights

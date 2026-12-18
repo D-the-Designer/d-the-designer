@@ -1,0 +1,17 @@
+PSYCHOTRON — Prediction p-ai2027-whistleblower-memo-leak
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-ai2027-whistleblower-memo-leak.html
+
+Claim: A whistleblower leaks an internal misalignment memo about the leading lab's frontier AI to the New York Times, causing a public backlash and Congressional subpoenas. Counts if: a major leak of internal safety concerns about a frontier model reaches a national newspaper, followed by subpoenas to lab or administration figures.
+Said by: AI 2027 (AI Futures Project) (FUTURIST)
+Date made: 2025-04-03
+Comes due: 2027-10-01 to 2027-10-31
+Checked on: 2027-11-07
+Places: United States
+Topics: Tech/AI, Elections/Politics
+Confidence as stated: unstated — the document is a scenario and states no numeric confidence
+Result so far: Pending (Still to come)
+What happened: Locked 18 December 2026 from the AI 2027 extraction (about 48 dated claims in the document; 34 checkable; these are the 12 strongest future claims Dee picked). Dates locked as published in the original 3 April 2025 document, per Dee's ruling of 18 December 2026. The authors' note of 22 November 2025 says 2027 was their modal year at publication, their medians were longer, and a July 2025 update pushed their median timeline back about 1.5 years; Psychotron scores the document as published. The document is a scenario and states no numeric confidence. Its labs are fictionalised: 'OpenBrain' is the leading US AI lab and 'DeepCent' the leading Chinese AI effort; claims are entered against those real referents. Check November 2027: the leak, the backlash and the subpoenas are the gradeable surface; the memo's internal claims are not gradeable. Document section: October 2027, Government Oversight.
+In their own words: "Government Oversight"
+Original source: https://ai-2027.com/
+
+Record ID: p-ai2027-whistleblower-memo-leak

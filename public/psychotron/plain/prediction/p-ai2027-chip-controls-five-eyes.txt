@@ -1,0 +1,17 @@
+PSYCHOTRON — Prediction p-ai2027-chip-controls-five-eyes
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-ai2027-chip-controls-five-eyes.html
+
+Claim: In response to AI progress, the US significantly tightens AI chip export restrictions on China, and Five Eyes allies are given useful information and limited, siloed API access to the leading US lab's frontier models. Two legs, counted separately at review: (1) a significant tightening of AI chip export controls during 2027, publicly framed around the AI race; (2) a reported allied access arrangement giving Five Eyes partners limited access to the leading lab's siloed frontier models.
+Said by: AI 2027 (AI Futures Project) (FUTURIST)
+Date made: 2025-04-03
+Comes due: 2027-08-01 to 2027-08-31
+Checked on: 2027-09-07
+Places: Worldwide
+Topics: Tech/AI, Elections/Politics, Economy/Jobs
+Confidence as stated: unstated — the document is a scenario and states no numeric confidence
+Result so far: Pending (Still to come)
+What happened: Locked 18 December 2026 from the AI 2027 extraction (about 48 dated claims in the document; 34 checkable; these are the 12 strongest future claims Dee picked). Dates locked as published in the original 3 April 2025 document, per Dee's ruling of 18 December 2026. The authors' note of 22 November 2025 says 2027 was their modal year at publication, their medians were longer, and a July 2025 update pushed their median timeline back about 1.5 years; Psychotron scores the document as published. The document is a scenario and states no numeric confidence. Its labs are fictionalised: 'OpenBrain' is the leading US AI lab and 'DeepCent' the leading Chinese AI effort; claims are entered against those real referents. Check September 2027, each leg on its own reporting; partly right is available if only one leg lands. Document section: August 2027, The Geopolitics of Superintelligence.
+In their own words: "The Geopolitics of Superintelligence"
+Original source: https://ai-2027.com/
+
+Record ID: p-ai2027-chip-controls-five-eyes
