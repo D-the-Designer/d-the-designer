@@ -783,6 +783,114 @@
    },
    "summary": "The room rose eight points to 52, Cautiously hopeful, on list turnover more than on any single story. Facebook jumped to 68, Hopeful, as celebrations and holiday volunteering and food-bank outreach outweighed migrant-boat, crash and gun-scare news. X recovered from 22 to 52 because its top 30 filled with sport and entertainment names that count as neither, leaving only the Mangione sentencing and an ethics referral in its doom pile. Threads eased to 48 on the same Mangione sentencing, scandal and breach trends against a warm AI-creative feed. Reddit fell to 41, the heaviest room, on Ukraine war titles and the Epstein fight in its top questions, against shelter animals and science breakthroughs.",
    "taken_at": "2026-12-18T11:44:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Cautiously hopeful",
+    "needle": 53,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 143,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 143 read overall, but Threads came in under target and X is still bare trend names read through a public tracker rather than posts. X's list today is almost all college football names, which count as neither and hold its needle near the middle regardless of the room's mood.",
+   "date": "2026-12-19",
+   "front_summary": "Facebook rose to 63 on weddings and holiday food drives; Reddit lifted to 53 on music comebacks and pets, while Threads and X sat at 48 under the Epstein fight and a wall of football names.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Hopeful",
+     "doom": 9,
+     "doom_themes": [
+      "emergency and fatal-crash news filling the news-reaction layer: medical helicopters at snowy crash scenes, a fatal hit-and-run, a toddler struck by a bus, a migrant boat beside a coast guard vessel",
+      "a cybersecurity breach at a major retailer and the Epstein files veto-override fight in political reaction clips"
+     ],
+     "hope": 19,
+     "hope_themes": [
+      "wedding, anniversary and vow-renewal celebrations across the whole celebration layer, ten of ten",
+      "holiday food and gift distribution, food-bank volunteering and a tornado-relief drive across the community layer",
+      "an Airbus expansion groundbreaking and a firm adding 200 jobs in the economy layer"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and many posts were image or video only. The economy layer returned mostly plain hiring announcements, which count as neither and pull the needle toward the middle. Query choice steers the sample: celebration and community queries pull hope, news reaction pulls doom.",
+     "needle": 63,
+     "neither": 12,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-17 to 2026-12-19. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Cautiously hopeful",
+     "doom": 7,
+     "doom_themes": [
+      "war in worldnews: a Kremlin cyber unit linked to attacks on Western energy infrastructure and Russian spies blamed for deadly Serbian factory explosions",
+      "harm findings in science: war exposure in the womb and later blood pressure, and warning signs of colorectal cancer in younger adults",
+      "a dark todayilearned: Denmark's island exile of criminal and learning-disabled men, and gaming anger at a support service and a fraudulent re-release"
+     ],
+     "hope": 10,
+     "hope_themes": [
+      "cute pets across the whole aww sample: cats, lap cuddles and a four-year daily photo of a dog",
+      "music celebration: a beloved band's first live show since 2016 and a Christmas song reaching number one after 53 years",
+      "a wonder showerthought about a cheap pen, warm cookie-decorating humour in funny, a praised game expansion in gaming, and Japan's added aid to Ukraine in worldnews"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-19 18:45 UTC. Meme, funny and gaming titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle.",
+     "needle": 53,
+     "neither": 27,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-19 18:45 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 7,
+     "doom_themes": [
+      "the Epstein files fight in the trends: the first lady dismissing a lawmaker's claims about unreleased files, and the DOJ challenging parts of the new transparency law",
+      "political contempt and backlash: a Hegseth post in the strongest terms, outrage at a league ban on altered Pride Night gear, and a mocking profile of a Washington figure",
+      "a season-ending knee injury to a basketball guard, and a murder charge over a protester's death with calls to jail the agent"
+     ],
+     "hope": 6,
+     "hope_themes": [
+      "a wrongful-conviction exoneration after nearly 20 years, with readers asking after a support fund",
+      "warm humour in a yearslong celebrity lookalike gag, and an appreciation post for an actor who skipped an event",
+      "a warm AI-creative feed: a year-end thank-you for viewers, wonder at what anyone can now make by talking to a phone, and an artists-supporting-artists thread"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and three pages of the For You feed returned 14 posts. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows. The feed returned a partly different page on repeat reads, so the sample is the first complete pass taken.",
+     "needle": 48,
+     "neither": 16,
+     "posts_read": 29,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (14 posts over three pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Uneasy",
+     "doom": 2,
+     "doom_themes": [
+      "the Epstein files fight under two bare names in the top 30: the first lady and the lawmaker whose claims she dismissed"
+     ],
+     "hope": 1,
+     "hope_themes": [
+      "the weekly Caturday trend, warm as ever"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from a public tracker, not posts read in full. Twenty-seven of today's top 30 are bare sport and entertainment names, mostly one college football game, with no readable charge; they count as neither and pin the needle near the middle whatever the room feels. Tracker list labelled updated Dec 19, 2026, 6:16 PM UTC.",
+     "needle": 48,
+     "neither": 27,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via a public tracker (Endless Social Radar), read 2026-12-19, tracker label updated Dec 19, 2026, 6:16 PM UTC; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room held almost exactly where it was: 53, Cautiously hopeful, up one point from 52 yesterday, well inside weather noise. Facebook rose to 63, Hopeful, as an all-wedding celebration layer and holiday food drives outweighed a heavy run of crash and emergency news. Reddit lifted to 53 on pets, a band's first show in nine years and a 53-year wait for a Christmas number one, against war and harm-finding titles. Threads stayed at 48, its trends carrying the Epstein files fight, a Pride gear ban and a season-ending injury against an exoneration and a warm creative feed. X also read 48, but for the emptiest reason: 27 of its top 30 trends were bare football and entertainment names that count as neither.",
+   "taken_at": "2026-12-19T11:43:00-08:00"
   }
  ]
 }
