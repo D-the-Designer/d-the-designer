@@ -1,167 +1,77 @@
 THE DAILY EDITION
-Edition No. 1, Sunday, December 13, 2026
-Hash lock DE-0334d412
+Edition No. 2, Sunday, December 20, 2026
+Hash lock DE-d4ec8296
 
-[Lead Stories] Existing-home sales fall 6.2% in November to lowest pace since July 2010
-  https://d-the-designer.com/daily-edition/story/existing-home-sales-fall-6-2-in-
-november-to-lowest-pace-since-july-201.html
-[Lead Stories] Senate rejects effort to block Saudi nuclear deal, 49 to 50
-  https://d-the-designer.com/daily-edition/story/senate-rejects-effort-to-block-saudi-
-nuclear-deal-49-to-50.html
-[Lead Stories] November 2026 first month above 2°C in the Copernicus record
-  https://d-the-designer.com/daily-edition/story/november-2026-first-month-above-2-c-in-
-the-copernicus-record.html
-[Lead Stories] Fed raises rates a quarter point to 4 to 4.25%, unanimously
-  https://d-the-designer.com/daily-edition/story/fed-raises-rates-a-quarter-point-
-to-4-to-4-25-unanimously.html
-[Lead Stories] Houthi projectile hits Riyadh Kingdom Tower; Saudi Civil Defense reports
-13 injured
-  https://d-the-designer.com/daily-edition/story/houthi-projectile-hits-riyadh-kingdom-
-tower-saudi-civil-defense-report.html
-[Lead Stories] Martinez woman charged with murder in wrong-way I-680 crash that killed
-two passengers
-  https://d-the-designer.com/daily-edition/story/martinez-woman-charged-with-murder-in-
-wrong-way-i-680-crash-that-kille.html
-[Lead Stories] Richmond officer shoots robbery suspect near Macdonald Ave.; DA
-investigating
-  https://d-the-designer.com/daily-edition/story/richmond-officer-shoots-robbery-
-suspect-near-macdonald-ave-da-investig.html
-[Entertainment] Hunger Games prequel holds No. 1 and passes $500 million worldwide
-  https://d-the-designer.com/daily-edition/story/hunger-games-prequel-holds-no-1-and-
-passes-500-million-worldwide.html
-[Technology] OpenAI releases GPT-6.3 Astra, with triple use for some paid ChatGPT plans
-  https://d-the-designer.com/daily-edition/story/openai-releases-gpt-6-3-astra-with-
-triple-use-for-some-paid-chatgpt-pl.html
-[Technology] Apple sets a March 15, 2027 deadline for one kind of website trust key
-  https://d-the-designer.com/daily-edition/story/apple-sets-a-march-15-2027-deadline-
-for-one-kind-of-website-trust-key.html
-[Technology] Google Nano Banana 3 edits one part of a picture and leaves the rest alone
-  https://d-the-designer.com/daily-edition/story/google-nano-banana-3-edits-one-part-of-
-a-picture-and-leaves-the-rest-a.html
-[Entertainment] Ariana Grande concert film reaches Peacock
-  https://d-the-designer.com/daily-edition/story/ariana-grande-concert-film-reaches-
-peacock.html
-[Entertainment] Suno plans a human-authored badge for AI music, but the bar is not
-published
-  https://d-the-designer.com/daily-edition/story/suno-plans-a-human-authored-badge-for-
-ai-music-but-the-bar-is-not-publ.html
-[Fashion] The opera coat is still moving, with retailer search data behind it
-  https://d-the-designer.com/daily-edition/story/the-opera-coat-is-still-moving-with-
-retailer-search-data-behind-it.html
-[Fashion] Revolve and The Body sell through the Lions tracksuit story
-  https://d-the-designer.com/daily-edition/story/revolve-and-the-body-sell-through-the-
-lions-tracksuit-story.html
-[Entertainment] TikTok forecast tells brands to build stories, not chase one viral post
-  https://d-the-designer.com/daily-edition/story/tiktok-forecast-tells-brands-to-build-
-stories-not-chase-one-viral-post.html
-[Fashion] Depop names four 2027 trends, led by secondhand search gains
-  https://d-the-designer.com/daily-edition/story/depop-names-four-2027-trends-led-by-
-secondhand-search-gains.html
-[Circular: Best of the Web] Count the Dead
-  https://d-the-designer.com/daily-edition/story/count-the-dead.html
-[Circular: Best of the Web] Life has seven secrets but I can only remember one at a time
-  https://d-the-designer.com/daily-edition/story/life-has-seven-secrets-but-i-can-only-
-remember-one-at-a-time.html
-[Circular: Indie Music] Shane Butler, Heavy Debt
-  https://d-the-designer.com/daily-edition/story/shane-butler-heavy-debt.html
-[Circular: Indie Music] Alianora, Doss EP
-  https://d-the-designer.com/daily-edition/story/alianora-doss-ep.html
-[Circular: Best of the Web] Bring back netbooks please
-  https://d-the-designer.com/daily-edition/story/bring-back-netbooks-please.html
-[Circular: Indie Games] Abyssal Lapidary
-  https://d-the-designer.com/daily-edition/story/abyssal-lapidary.html
-[Circular: Indie Music] PENPALS, PENP4LS
-  https://d-the-designer.com/daily-edition/story/penpals-penp4ls.html
-[Circular: Best of the Web] Formal Methods Theater
-  https://d-the-designer.com/daily-edition/story/formal-methods-theater.html
-[Circular: Indie Games] Project: 10 Spaces
-  https://d-the-designer.com/daily-edition/story/project-10-spaces.html
-[Sports] Jeremiah Smith wins Heisman Trophy
-  https://d-the-designer.com/daily-edition/story/jeremiah-smith-wins-heisman-trophy.html
-[County Events] Fratello Marionettes: The North Pole Review in Concord, Mon Dec 14
-  https://d-the-designer.com/daily-edition/story/fratello-marionettes-the-north-pole-
-review-in-concord-mon-dec-14.html
-[County Events] Downtown Farmers' Market in Martinez, Sun Dec 13
-  https://d-the-designer.com/daily-edition/story/downtown-farmers-market-in-martinez-
-sun-dec-13.html
-[County Events] Antioch Mobile Farmer's Market, Tue Dec 15
-  https://d-the-designer.com/daily-edition/story/antioch-mobile-farmer-s-market-tue-
-dec-15.html
-[County Events] Alphabet Storytime in Oakley, Tue Dec 15
-  https://d-the-designer.com/daily-edition/story/alphabet-storytime-in-oakley-tue-
-dec-15.html
-[County Events] California Symphony Holiday Traditions in Walnut Creek, Fri Dec 18
-  https://d-the-designer.com/daily-edition/story/california-symphony-holiday-traditions-
-in-walnut-creek-fri-dec-18.html
-[County Events] Pittsburg Farmers Market, Wed Dec 16
-  https://d-the-designer.com/daily-edition/story/pittsburg-farmers-market-wed-
-dec-16.html
-[County Events] Family Storytime in Brentwood, Thu Dec 17
-  https://d-the-designer.com/daily-edition/story/family-storytime-in-brentwood-thu-
-dec-17.html
-[County Events] Richmond Mobile Farmers' Market, Wed Dec 16
-  https://d-the-designer.com/daily-edition/story/richmond-mobile-farmers-market-wed-
-dec-16.html
-[Sports] Vikings edge Patriots 10-9; 49ers can clinch NFC West Sunday
-  https://d-the-designer.com/daily-edition/story/vikings-edge-patriots-10-9-49ers-can-
-clinch-nfc-west-sunday.html
-[Sports] Celtics beat Spurs 94-84 to win NBA Cup; Warriors win third straight
-  https://d-the-designer.com/daily-edition/story/celtics-beat-spurs-94-84-to-win-nba-
-cup-warriors-win-third-straight.html
-[Sports] Devils beat Bruins 5-3 for 10th straight win; Sharks top Kings
-  https://d-the-designer.com/daily-edition/story/devils-beat-bruins-5-3-for-10th-
-straight-win-sharks-top-kings.html
-[Sports] Army rallies past Navy 27-24 in 127th Army-Navy Game
-  https://d-the-designer.com/daily-edition/story/army-rallies-past-navy-27-24-in-127th-
-army-navy-game.html
-[Sports] No. 20 UConn upsets No. 5 Kansas 84-77
-  https://d-the-designer.com/daily-edition/story/no-20-uconn-upsets-
-no-5-kansas-84-77.html
-[Sports] Vancouver and New England reach MLS Cup final with 2-0 wins
-  https://d-the-designer.com/daily-edition/story/vancouver-and-new-england-reach-mls-
-cup-final-with-2-0-wins.html
-[Sports] Players reject shorter season plan as MLB lockout freezes offseason
-  https://d-the-designer.com/daily-edition/story/players-reject-shorter-season-plan-as-
-mlb-lockout-freezes-offseason.html
-[Going Around: Not true] Spotify locked users out of Christmas music until Thanksgiving,
-under a 2017 Trump law banning early Christmas songs
-  https://d-the-designer.com/daily-edition/going-around/spotify-locked-users-out-of-
-christmas-music-until-thanksgiving-under-a.html
-[Going Around: Partly true] 'The world has now breached the 2°C Paris limit': November's
-record month reported as the Paris Agreement being broken
-  https://d-the-designer.com/daily-edition/going-around/the-world-has-now-breached-
-the-2-c-paris-limit-november-s-record-month.html
-[Going Around: Partly true] 'Head of Microsoft issues emergency warning: AI is out of
-control'
-  https://d-the-designer.com/daily-edition/going-around/head-of-microsoft-issues-
-emergency-warning-ai-is-out-of-control.html
-[Going Around: Partly true] Video clips from President Trump's Dec. 4 Reagan Library
-speech show he forgot the 2026 midterms were already held (or that the clips are AI-
-faked)
-  https://d-the-designer.com/daily-edition/going-around/video-clips-from-president-
-trump-s-dec-4-reagan-library-speech-show-he.html
-[Debunk Desk: AI-generated] The 'baby Mamdani with Clinton and Epstein' photo is not a
-photograph
-  https://d-the-designer.com/daily-edition/debunk/the-baby-mamdani-with-clinton-and-
-epstein-photo-is-not-a-photograph.html
-[Debunk Desk: AI-generated] The 'crying, bloodied ICE agent' photo from Los Angeles is
-AI-generated
-  https://d-the-designer.com/daily-edition/debunk/the-crying-bloodied-ice-agent-photo-
-from-los-angeles-is-ai-generated.html
+[Lead Stories] Congress overrides Trump veto of Epstein files bill, 98-1 in Senate
+  https://d-the-designer.com/daily-edition/story/congress-overrides-trump-veto-of-
+epstein-files-bill-98-1-in-senate.html
+[Lead Stories] Oklahoma becomes first state to sue DOJ over Epstein files after veto
+override
+  https://d-the-designer.com/daily-edition/story/oklahoma-becomes-first-state-to-sue-
+doj-over-epstein-files-after-veto.html
+[Lead Stories] Funding secured to turn Golden Gate Fields into a public bayfront park
+  https://d-the-designer.com/daily-edition/story/funding-secured-to-turn-golden-gate-
+fields-into-a-public-bayfront-park.html
+[Lead Stories] Sutter Health plans $400 million outpatient complex in Walnut Creek
+  https://d-the-designer.com/daily-edition/story/sutter-health-plans-400-million-
+outpatient-complex-in-walnut-creek.html
+[Lead Stories] $166 million federal grant for I-680 corridor clears final step
+  https://d-the-designer.com/daily-edition/story/166-million-federal-grant-
+for-i-680-corridor-clears-final-step.html
+[Lead Stories] Pittsburg extends data center moratorium 60 days through Feb. 8
+  https://d-the-designer.com/daily-edition/story/pittsburg-extends-data-center-
+moratorium-60-days-through-feb-8.html
+[Lead Stories] Luigi Mangione sentenced to over 35 years in federal prison
+  https://d-the-designer.com/daily-edition/story/luigi-mangione-sentenced-to-
+over-35-years-in-federal-prison.html
+[Lead Stories] Senate passes first farm bill in eight years, 88-9
+  https://d-the-designer.com/daily-edition/story/senate-passes-first-farm-bill-in-eight-
+years-88-9.html
+[Lead Stories] Judge reinstates UC energy grants worth over $1.25 billion
+  https://d-the-designer.com/daily-edition/story/judge-reinstates-uc-energy-grants-
+worth-over-1-25-billion.html
+[Lead Stories] House rejects $1.15 trillion defense bill a third time, 65-year streak at
+risk
+  https://d-the-designer.com/daily-edition/story/house-rejects-1-15-trillion-defense-
+bill-a-third-time-65-year-streak-a.html
+[Lead Stories] Administration advances nearly $7 billion in weapons sales to Israel
+  https://d-the-designer.com/daily-edition/story/administration-advances-
+nearly-7-billion-in-weapons-sales-to-israel.html
+[Going Around: Not true] Michigan senator-elect Abdul El-Sayed ordered some Michigan
+churches closed and converted into mosques and declared an ambition to build the biggest
+mosque in the world in Michigan.
+  https://d-the-designer.com/daily-edition/going-around/michigan-senator-elect-abdul-el-
+sayed-ordered-some-michigan-churches-c.html
+[Going Around: Not true] A Muslim man said: 'We are offended by Christmas decorations,
+and we demand that they be removed immediately. Our religion must be respected.'
+  https://d-the-designer.com/daily-edition/going-around/a-muslim-man-said-we-are-
+offended-by-christmas-decorations-and-we-dema.html
+[Going Around: Not true] The U.S. Supreme Court reaffirmed that any oath of office not
+performed on a Bible violates the 'so help me God' clause and is null.
+  https://d-the-designer.com/daily-edition/going-around/the-u-s-supreme-court-
+reaffirmed-that-any-oath-of-office-not-performed.html
+[Debunk Desk: Real footage, miscaptioned] Tuberville plane-stairs fall clip recirculated
+as Epstein-vote karma
+  https://d-the-designer.com/daily-edition/debunk/tuberville-plane-stairs-fall-clip-
+recirculated-as-epstein-vote-karma.html
+[Debunk Desk: Real footage, miscaptioned] Video captioned as KNF fleeing a hostage-
+rescue operation on 10 December
+  https://d-the-designer.com/daily-edition/debunk/video-captioned-as-knf-fleeing-a-
+hostage-rescue-operation-on-10-decemb.html
+[Debunk Desk: Real footage, miscaptioned] 'Leaked' UPDF-JSS gunfight video from
+Khagrachhari, 14 December
+  https://d-the-designer.com/daily-edition/debunk/leaked-updf-jss-gunfight-video-from-
+khagrachhari-14-december.html
 
 NOT CARRIED
-'Trenton voters oust two-term mayor in runoff upset'
-  Held by the editor for a later edition. The tally was located after our first check
-(McNair 4,205 to Gusciora 2,375, unofficial, concession election night); Edition No. 1
-keeps its original shape.
-'Mike Waltz named White House press secretary'
-  Held by the editor for a later edition. Confirmed after our first check: announced
-Dec. 4, White House release Dec. 7, starts Jan. 1, 2027. Edition No. 1 keeps its
-original shape.
-'Ocasio-Cortez announces Senate bid amid Schumer retirement'
-  Held by the editor for a later edition. Both confirmed in their own words after our
-first check: Schumer Dec. 6, Ocasio-Cortez Dec. 8, an intention to run in 2028. Edition
-No. 1 keeps its original shape.
+'Muslim scholar' Christmas decorations variant (@DrAmeliia_, X, 13 Dec)
+  Desk proposal for the gate: a variant of Going Around claim 11 with a different
+pictured speaker saying a similar line. Carried inside claim 11's source trail, not as a
+separate item, so the edition does not double-count one manufactured claim.
+Tuberville stairs clip captioned as Gavin Newsom falling (recirculated variant)
+  Desk proposal for the gate: an older caption variant of the same 2014 footage already
+on the debunk desk (debunk item 6). No new claim to check; folded into that item's trail
+rather than carried as its own story.
 
 Ethics statement: https://d-the-designer.com/daily-edition/ethics.html
 How to read this paper: https://d-the-designer.com/daily-edition/how-to-read.html
