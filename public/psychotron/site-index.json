@@ -3,15 +3,15 @@
  "snapshot": "2026-12-21",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 534,
+  "predictions": 540,
   "sources": 78,
-  "editions": 4,
+  "editions": 5,
   "hits": 81,
   "misses": 103,
   "partials": 114,
-  "pending": 180,
+  "pending": 186,
   "retconned": 1,
-  "total": 534,
+  "total": 540,
   "vague": 55
  },
  "predictions": [
@@ -5346,6 +5346,19 @@
    "plainPath": "plain/prediction/wx-farmers-2627.txt"
   },
   {
+   "id": "p-hp-top10-charles-christmas-speech-2026",
+   "claim": "King Charles's Christmas speech on 25 December 2026 talks about his deteriorating health and hints at abdication. Counts as happening only if the broadcast speech contains both elements: discussion of his deteriorating health, and a hint at abdication.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2026-12-25",
+   "path": "prediction/p-hp-top10-charles-christmas-speech-2026.html",
+   "plainPath": "plain/prediction/p-hp-top10-charles-christmas-speech-2026.txt"
+  },
+  {
    "id": "stk-consensus-2026",
    "claim": "The December 2025 ritual: Wall Street strategists' average S&P 500 target for year-end 2026 is 7,555 (median 7,500; range 7,000-8,100 across 21 firms, Bloomberg-compiled), from a 2025 close of 6,845.50",
    "source": "Wall Street Strategists \u2014 S&P 500 Year-End Targets",
@@ -5877,6 +5890,71 @@
    "windowEnd": "2027-12-31",
    "path": "prediction/p-puffincaptain-2027-predictions-list.html",
    "plainPath": "plain/prediction/p-puffincaptain-2027-predictions-list.txt"
+  },
+  {
+   "id": "p-hp-top10-trump-impeachment-2027",
+   "claim": "Congress attempts to impeach Donald Trump multiple times during 2027 and every attempt fails; he remains President. Counts as happening: two or more formal impeachment attempts in the House during calendar 2027, none resulting in removal.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-trump-impeachment-2027.html",
+   "plainPath": "plain/prediction/p-hp-top10-trump-impeachment-2027.txt"
+  },
+  {
+   "id": "p-hp-top10-farage-pm-2027",
+   "claim": "An unexpected UK general election is held in 2027 and Nigel Farage becomes Prime Minister, briefly. Counts as happening: a UK general election in 2027 outside the expected timetable, and Farage taking office as Prime Minister at any point in 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-farage-pm-2027.html",
+   "plainPath": "plain/prediction/p-hp-top10-farage-pm-2027.txt"
+  },
+  {
+   "id": "p-hp-top10-vonderleyen-resigns-2027",
+   "claim": "Ursula von der Leyen resigns in 2027. Counts as happening: she leaves the European Commission presidency during calendar 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-vonderleyen-resigns-2027.html",
+   "plainPath": "plain/prediction/p-hp-top10-vonderleyen-resigns-2027.txt"
+  },
+  {
+   "id": "p-hp-top10-ukraine-peace-deal-2027",
+   "claim": "A Ukraine peace deal is reached in 2027. Counts as happening: a signed ceasefire or peace agreement between Ukraine and Russia in calendar 2027. The paired 'new Cold War with Russia' wording from the same segment is too vague and is not part of this entry.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-ukraine-peace-deal-2027.html",
+   "plainPath": "plain/prediction/p-hp-top10-ukraine-peace-deal-2027.txt"
+  },
+  {
+   "id": "p-hp-top10-us-strikes-iran-2027",
+   "claim": "The US carries out military strikes on Iran in 2027 and oil tankers are damaged, blocking the Strait of Hormuz or the Suez Canal. Counts as happening: reported US strikes on Iran in 2027 plus a tanker incident materially blocking either waterway in 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "sourceId": "craig",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-17",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-us-strikes-iran-2027.html",
+   "plainPath": "plain/prediction/p-hp-top10-us-strikes-iran-2027.txt"
   },
   {
    "id": "p-ai2027-china-steals-model-weights",
@@ -7095,11 +7173,11 @@
    "id": "craig",
    "name": "Coffee with Craig \u2014 Craig Hamilton-Parker",
    "lane": "PSYCHIC",
-   "total": 64,
+   "total": 70,
    "hits": 7,
    "misses": 35,
    "partials": 13,
-   "pending": 7,
+   "pending": 13,
    "path": "forecaster/craig.html"
   },
   {
@@ -7819,6 +7897,12 @@
   }
  ],
  "editions": [
+  {
+   "id": 5,
+   "weekLabel": "Weekly update 005 \u2014 week of 2026-12-21",
+   "publishedAt": "2026-12-21",
+   "path": "edition/5.html"
+  },
   {
    "id": 4,
    "weekLabel": "Weekly update 004 \u2014 week of 2026-12-14",
