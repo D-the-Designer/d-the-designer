@@ -2463,6 +2463,12 @@ SUMMARY:Check: Farmers' Almanac\, winter 2026-27 ('Snow\, Sleet\, and Surprises'
 DESCRIPTION:Farmers' Almanac — Still to come. https://d-the-designer.com/psychotron/prediction/wx-farmers-2627.html
 END:VEVENT
 BEGIN:VEVENT
+UID:p-hp-top10-charles-christmas-speech-2026@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Check: King Charles's Christmas speech on 25 December 2026 talks about his deteriorating health and hints at abdication. Counts
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-charles-christmas-speech-2026.html
+END:VEVENT
+BEGIN:VEVENT
 UID:stk-consensus-2026@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Check: The December 2025 ritual: Wall Street strategists' average S&P 500 target for year-end 2026 is 7\,555 (median 7\,500\; rang
@@ -2707,6 +2713,36 @@ UID:p-puffincaptain-2027-predictions-list@d-the-designer.com/psychotron
 DTSTART;VALUE=DATE:20280107
 SUMMARY:Check: CaptainPuffin's "2027 Predictions" list: 30 items for calendar 2027\, locked as ONE entry at Dee's ruling. The legs are c
 DESCRIPTION:CaptainPuffin (@puffin_captain) — Still to come. https://d-the-designer.com/psychotron/prediction/p-puffincaptain-2027-predictions-list.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-top10-trump-impeachment-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280107
+SUMMARY:Check: Congress attempts to impeach Donald Trump multiple times during 2027 and every attempt fails\; he remains President. Coun
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-trump-impeachment-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-top10-farage-pm-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280107
+SUMMARY:Check: An unexpected UK general election is held in 2027 and Nigel Farage becomes Prime Minister\, briefly. Counts as happening:
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-farage-pm-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-top10-vonderleyen-resigns-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280107
+SUMMARY:Check: Ursula von der Leyen resigns in 2027. Counts as happening: she leaves the European Commission presidency during calendar
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-vonderleyen-resigns-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-top10-ukraine-peace-deal-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280107
+SUMMARY:Check: A Ukraine peace deal is reached in 2027. Counts as happening: a signed ceasefire or peace agreement between Ukraine and 
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-ukraine-peace-deal-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:p-hp-top10-us-strikes-iran-2027@d-the-designer.com/psychotron
+DTSTART;VALUE=DATE:20280107
+SUMMARY:Check: The US carries out military strikes on Iran in 2027 and oil tankers are damaged\, blocking the Strait of Hormuz or the Su
+DESCRIPTION:Coffee with Craig — Craig Hamilton-Parker — Still to come. https://d-the-designer.com/psychotron/prediction/p-hp-top10-us-strikes-iran-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-ai2027-china-steals-model-weights@d-the-designer.com/psychotron

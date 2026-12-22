@@ -159,13 +159,13 @@
   },
   {
    "year": "2026",
-   "count": 98,
+   "count": 99,
    "path": "due/2026.html",
    "jsonPath": "due/2026.json"
   },
   {
    "year": "2027",
-   "count": 79,
+   "count": 84,
    "path": "due/2027.html",
    "jsonPath": "due/2027.json"
   },
@@ -851,7 +851,7 @@
   },
   {
    "month": "2026-12",
-   "count": 46,
+   "count": 47,
    "path": "due/2026-12.html",
    "jsonPath": "due/2026-12.json"
   },
@@ -911,7 +911,7 @@
   },
   {
    "month": "2027-12",
-   "count": 41,
+   "count": 46,
    "path": "due/2027-12.html",
    "jsonPath": "due/2027-12.json"
   },

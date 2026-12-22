@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-12",
  "key": "2027-12",
- "count": 41,
+ "count": 46,
  "predictions": [
   {
    "id": "a-avg-gregory",
@@ -342,6 +342,56 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-12-31",
    "path": "prediction/p-puffincaptain-2027-predictions-list.html"
+  },
+  {
+   "id": "p-hp-top10-trump-impeachment-2027",
+   "claim": "Congress attempts to impeach Donald Trump multiple times during 2027 and every attempt fails; he remains President. Counts as happening: two or more formal impeachment attempts in the House during calendar 2027, none resulting in removal.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-trump-impeachment-2027.html"
+  },
+  {
+   "id": "p-hp-top10-farage-pm-2027",
+   "claim": "An unexpected UK general election is held in 2027 and Nigel Farage becomes Prime Minister, briefly. Counts as happening: a UK general election in 2027 outside the expected timetable, and Farage taking office as Prime Minister at any point in 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-farage-pm-2027.html"
+  },
+  {
+   "id": "p-hp-top10-vonderleyen-resigns-2027",
+   "claim": "Ursula von der Leyen resigns in 2027. Counts as happening: she leaves the European Commission presidency during calendar 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-vonderleyen-resigns-2027.html"
+  },
+  {
+   "id": "p-hp-top10-ukraine-peace-deal-2027",
+   "claim": "A Ukraine peace deal is reached in 2027. Counts as happening: a signed ceasefire or peace agreement between Ukraine and Russia in calendar 2027. The paired 'new Cold War with Russia' wording from the same segment is too vague and is not part of this entry.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-ukraine-peace-deal-2027.html"
+  },
+  {
+   "id": "p-hp-top10-us-strikes-iran-2027",
+   "claim": "The US carries out military strikes on Iran in 2027 and oil tankers are damaged, blocking the Strait of Hormuz or the Suez Canal. Counts as happening: reported US strikes on Iran in 2027 plus a tanker incident materially blocking either waterway in 2027.",
+   "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-hp-top10-us-strikes-iran-2027.html"
   },
   {
    "id": "p-salome-lithium",
