@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-23: combined 52 / 100, Cautiously hopeful, 139 read (method version 1)
+  Threads 38 Doomy: 25 read, 3 hope, 9 doom, 13 neither
+  Facebook 65 Hopeful: 40 read, 19 hope, 7 doom, 14 neither
+  Reddit 48 Uneasy: 44 read, 5 hope, 7 doom, 32 neither
+  X 55 Cautiously hopeful: 30 read, 5 hope, 2 doom, 23 neither
+  The room held just above even: 52, Cautiously hopeful, down one point from 53 yesterday, inside weather noise. One death set the day's weather: an actor and director dead at 96 topped Reddit's movies list and filled X's longest-trending slots with his films, while worldnews carried a heaviest-barrage night over Kyiv hours before a Christmas truce. Threads was the heaviest room at 38, its trends stacked with the Epstein files fight, a nurses' lockout, a deportation deadline and scandals. Facebook was the only Hopeful room at 65, on an almost all-wedding celebration layer and an almost all-volunteer community layer against a fatal news layer. X read 55 because holiday greetings, Christmas Eve Eve, Happy Festivus, Happy Holidays and Good Wednesday, outweighed the death names in its top 30.
+
 2026-12-22: combined 53 / 100, Cautiously hopeful, 141 read (method version 1)
   Threads 44 Uneasy: 27 read, 6 hope, 9 doom, 12 neither
   Facebook 68 Hopeful: 40 read, 19 hope, 5 doom, 16 neither
