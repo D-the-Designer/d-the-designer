@@ -1318,6 +1318,114 @@
    },
    "summary": "The room held just above even: 52, Cautiously hopeful, down one point from 53 yesterday, inside weather noise. One death set the day's weather: an actor and director dead at 96 topped Reddit's movies list and filled X's longest-trending slots with his films, while worldnews carried a heaviest-barrage night over Kyiv hours before a Christmas truce. Threads was the heaviest room at 38, its trends stacked with the Epstein files fight, a nurses' lockout, a deportation deadline and scandals. Facebook was the only Hopeful room at 65, on an almost all-wedding celebration layer and an almost all-volunteer community layer against a fatal news layer. X read 55 because holiday greetings, Christmas Eve Eve, Happy Festivus, Happy Holidays and Good Wednesday, outweighed the death names in its top 30.",
    "taken_at": "2026-12-23T11:43:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Cautiously hopeful",
+    "needle": 59,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 143,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 143 read overall, but Threads came in under target and X is still bare trend names read through a public tracker rather than posts. Today is Christmas Eve, so holiday greetings mechanically lift every room that carries them; the seven-point rise says more about the date than about any lasting shift.",
+   "date": "2026-12-24",
+   "front_summary": "Christmas Eve lifted the room to 59: X hit 67 on pure holiday greetings and Facebook 75 on weddings and volunteers, while Threads stayed heavy at 43 on a fatal shooting and Cuba strikes talk.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Hopeful",
+     "doom": 5,
+     "doom_themes": [
+      "a suicide bomber killing at least 27 people at a funeral, a police cordon scene and a damaged-pole roadside scene in the news-reaction layer",
+      "economy warnings: an argument that the end of China's rapid growth is not good for American workers, and a headline about a major tech firm weighing cuts"
+     ],
+     "hope": 25,
+     "hope_themes": [
+      "wedding, anniversary and relationship celebrations across the whole celebration layer, ten of ten",
+      "community service across the whole community layer: volunteers at a community free store, a family Christmas charity delivery, a holiday food and toy drive, Christmas lunches for people without Christmas, volunteers decorating a veteran family's home as a surprise, and a community Christmas gift-giving effort",
+      "jobs and investment news in the economy layer: industrial approvals promoted as jobs growth, three companies investing $188 million and bringing 278 jobs, a Treasury investment-supercycle claim and an aerospace investment headline",
+      "a holiday toy drive pictured in the news-reaction layer"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and many posts were image or video only. Six of the ten news-reaction posts and four of the ten economy posts carried no readable story in their summaries and counted as neither. Query choice steers the sample: celebration and community queries pull hope, news reaction pulls doom.",
+     "needle": 75,
+     "neither": 10,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-22 to 2026-12-24. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Cautiously hopeful",
+     "doom": 10,
+     "doom_themes": [
+      "worldnews war and far-right dread: a warned-of massive Russian pre-Christmas attack on Ukraine and a far-right-led German state government appointing a convicted criminal to its justice ministry",
+      "Showerthoughts dread: AI ruining a child's name through bullying, doing something for the last time without knowing, and the digital world filling with junk faster than the physical one",
+      "two games pulled from stores in gaming, a petrostate buying up Hollywood stakes in movies, and two todayilearned deaths and cruelties: a monk's self-immolation mocked, and a dying inventor visited by his famous former employee"
+     ],
+     "hope": 11,
+     "hope_themes": [
+      "cute pets across the aww sample: a cat that would not let its person play, a shelter cat clean and much healthier, a pet's Merry Christmas and a new kitten who loves her big sister",
+      "science good news: a vaccine showing promise against stomach cancer, plastic waste turned into food ingredients, and kindergarten MMR coverage reaching 98.2% after an exemption repeal",
+      "a Christmas song celebrated as the greatest ever in Music, a warm Merry Christmas loaf in funny, a couple's Warcraft cosplay in gaming, and North Korean arms deliveries to Russia grinding to a halt in worldnews"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-24 18:38 UTC. Meme, funny and gaming titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle.",
+     "needle": 51,
+     "neither": 23,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-24 18:38 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 10,
+     "doom_themes": [
+      "a police officer fatally shooting a Utah resident travelling home for Christmas, and the Trump administration weighing military strikes and new sanctions on Cuba, both in the trends",
+      "the Epstein files fight in the trends: the DOJ facing a deadline to provide unredacted files",
+      "a libel fight over a newspaper correction, a sci-fi series cancelled after two seasons, a Texas agency charging ICE per unaccompanied migrant child located, and a basketball player leaving a game after six minutes with his future in doubt, all in the trends",
+      "feed dread and contempt about AI: AI replacing actual thinking, a call to normalise bullying AI users, and an accusation that anti-AI-cover readers are intellectually lazy"
+     ],
+     "hope": 6,
+     "hope_themes": [
+      "OpenAI agents building a 3D game to stage a virtual wedding in the trends",
+      "a playful Ocean Spray holiday romance parody in the trends",
+      "feed posts celebrating AI users who are making money and working on passion projects, a cozy ASCII fire, a Christmas music promo and a coded Happy Holidays and Merry Christmas greeting"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and five pages of the For You feed returned 14 posts, one of them image only with no readable text, counted as neither. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows.",
+     "needle": 43,
+     "neither": 13,
+     "posts_read": 29,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (14 posts over five pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Hopeful",
+     "doom": 0,
+     "doom_themes": [],
+     "hope": 10,
+     "hope_themes": [
+      "holiday greetings filling the top of the list: Christmas at number one with 6.9M posts, Happy Holidays, Santa, Feliz Navidad, Merry Xmas, Feliz Nochebuena, a Merry Picksmas hashtag, a holiday delivery hashtag, Wishing and Happy 2027"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from a public tracker, not posts read in full. Twenty of today's top 30 are bare sport, entertainment and place names with no readable charge; they count as neither and pin the needle near the middle whatever the room feels. No doom-charged name appeared in today's top 30 at all, which is a property of a Christmas Eve list, not proof the room felt no dread. Tracker list labelled updated Dec 24, 2026, 6:16 PM UTC.",
+     "needle": 67,
+     "neither": 20,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via a public tracker (Endless Social Radar), read 2026-12-24, tracker label updated Dec 24, 2026, 6:16 PM UTC; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "Christmas Eve lifted the room: 59, Cautiously hopeful, up seven points from 52 yesterday, a move bigger than weather noise and driven by the calendar. X read 67 with no doom name in its top 30 at all, its list stacked with Christmas, Santa, Feliz Navidad and Happy Holidays, and Facebook hit 75, its highest reading yet, on an all-hope celebration layer and an all-hope community layer of volunteers and holiday charity. Reddit held just above even at 51 on shelter cats and vaccine news against Ukraine war titles and Showerthoughts dread. Threads was the only heavy room at 43, its trends carrying a fatal police shooting of a man travelling home for Christmas, possible strikes on Cuba and the Epstein files deadline, against an OpenAI wedding game and a holiday parody.",
+   "taken_at": "2026-12-24T11:43:00-08:00"
   }
  ]
 }
