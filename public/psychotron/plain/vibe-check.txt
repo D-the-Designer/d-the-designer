@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-24: combined 59 / 100, Cautiously hopeful, 143 read (method version 1)
+  Threads 43 Uneasy: 29 read, 6 hope, 10 doom, 13 neither
+  Facebook 75 Hopeful: 40 read, 25 hope, 5 doom, 10 neither
+  Reddit 51 Cautiously hopeful: 44 read, 11 hope, 10 doom, 23 neither
+  X 67 Hopeful: 30 read, 10 hope, 0 doom, 20 neither
+  Christmas Eve lifted the room: 59, Cautiously hopeful, up seven points from 52 yesterday, a move bigger than weather noise and driven by the calendar. X read 67 with no doom name in its top 30 at all, its list stacked with Christmas, Santa, Feliz Navidad and Happy Holidays, and Facebook hit 75, its highest reading yet, on an all-hope celebration layer and an all-hope community layer of volunteers and holiday charity. Reddit held just above even at 51 on shelter cats and vaccine news against Ukraine war titles and Showerthoughts dread. Threads was the only heavy room at 43, its trends carrying a fatal police shooting of a man travelling home for Christmas, possible strikes on Cuba and the Epstein files deadline, against an OpenAI wedding game and a holiday parody.
+
 2026-12-23: combined 52 / 100, Cautiously hopeful, 139 read (method version 1)
   Threads 38 Doomy: 25 read, 3 hope, 9 doom, 13 neither
   Facebook 65 Hopeful: 40 read, 19 hope, 7 doom, 14 neither
