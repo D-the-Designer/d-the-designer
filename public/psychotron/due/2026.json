@@ -958,8 +958,8 @@
    "claim": "King Charles's Christmas speech on 25 December 2026 talks about his deteriorating health and hints at abdication. Counts as happening only if the broadcast speech contains both elements: discussion of his deteriorating health, and a hint at abdication.",
    "source": "Coffee with Craig \u2014 Craig Hamilton-Parker",
    "lane": "PSYCHIC",
-   "verdict": "Pending",
-   "verdictPlain": "Still to come",
+   "verdict": "Miss",
+   "verdictPlain": "Did not happen",
    "windowEnd": "2026-12-25",
    "path": "prediction/p-hp-top10-charles-christmas-speech-2026.html"
   },
