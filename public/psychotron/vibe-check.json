@@ -1647,6 +1647,116 @@
    },
    "summary": "Boxing Day held the room just above even: 55, Cautiously hopeful, up one point from 54 yesterday, a move well inside weather noise. Facebook read 66 on weddings, anniversaries and a proposal in its celebration layer and volunteer food drives in its community layer, against a news layer carrying a fatal Christmas collision and the family fire for a second day. Reddit read 58, its highest in several days, on aww pets, funny warmth and two GLP-1 good-news titles in science, against four war titles out of four in worldnews. Threads was the heavy room at 44: its trends led on a woman and three children fatally stabbed, the Cuba warship and a boycott fight. X read exactly even at 50, its top 30 almost all bare sport and entertainment names, with Cuba its only doom name and Good Saturday its only greeting.",
    "taken_at": "2026-12-26T11:43:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Cautiously hopeful",
+    "needle": 52,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 140,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 140 read overall, but Threads came in under target and X is still bare trend names read through public trackers rather than posts. The Sunday after Christmas keeps holiday greetings, anniversaries and sport in every room, and the Cuba story ran on three platforms at once for a second day. The three-point fall from 55 yesterday is weather noise.",
+   "date": "2026-12-27",
+   "front_summary": "The room eased to 52: Facebook read 58 on anniversaries and food drives and Reddit 52 on pets and two health good-news titles, while Threads read 48 on a fatal police shooting, the Cuba story and a Sierra storm warning, and X read exactly even at 50 on a wall of Sunday football names.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 9,
+     "doom_themes": [
+      "the Christmas morning fatal collision killing an adult and a child, carried for a third day in the news-reaction layer",
+      "the family fire story in two breaking-news graphics, a fatal Boxing Day rescue incident carried by two outlets, a map graphic of a foreign leader in military dress over the eastern United States, and thousands evacuated from a New Jersey mall in a major police response",
+      "an economy layer post arguing that $40 an hour is not enough to live on, and a personal post worried that automation and AI are replacing human workers"
+     ],
+     "hope": 15,
+     "hope_themes": [
+      "community service across the community layer, eight of ten: volunteer food giveaways, a holiday food drive with uniformed service members and civilian volunteers, a Neighbors Feeding Neighbors distribution, a community Christmas meal, a Lions Club food giveaway and a drive-through food bank",
+      "wedding, anniversary and birthday celebrations across the celebration layer, seven of ten: a 34th wedding anniversary, an anniversary collage and a romantic anniversary tribute, a formal church wedding, a family meal together and an older couple laughing through a birthday"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and many posts were image or video only. All ten economy posts and several news-reaction posts carried no readable story in their summaries and counted as neither. Query choice steers the sample: celebration and community queries pull hope, news reaction pulls doom.",
+     "needle": 58,
+     "neither": 16,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-25 to 2026-12-27. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Cautiously hopeful",
+     "doom": 6,
+     "doom_themes": [
+      "worldnews war titles, three of four: US lawmakers sounding the alarm as an attack on Cuba is hinted as imminent, Iran saying it will continue nuclear activities stronger than before, and a rally against a new government",
+      "a Music title reporting a band member's wife wheelchair-bound for eight weeks after jumping from a window to escape intruders, a science title linking childhood appendix removal to higher bowel disease risk, and a memes title missing the pre-LLM internet"
+     ],
+     "hope": 8,
+     "hope_themes": [
+      "cute pets across the aww sample, four of four: precious boys, fourteen seconds of ruthless combat with zero damage dealt, a 13-year-old still a baby kitten, and a dog's adoring look",
+      "science good news, two of four: a single 30-minute walk changing what is in breast milk for the better, and ketamine easing brain fog and fatigue in long COVID in an early study",
+      "a gaming keepsake post about a grandmother's Nintendo career, and a todayilearned story of a man who lost everything to bankruptcy and then invented instant ramen"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-27 18:37 UTC. Meme, funny and gaming titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle; 30 of today's 44 titles landed there.",
+     "needle": 52,
+     "neither": 30,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-27 18:37 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 7,
+     "doom_themes": [
+      "an Oregon officer on leave after the fatal police shooting of a Utah resident traveling home for Christmas, in the trends",
+      "the Cuba story in the trends for a second day: commentators claiming US moves near Cuba distract from the Epstein files",
+      "trend fights and warnings: former fans planning to boycott a singer's work, a Sierra storm warning with motorists stranded and flood risk rising again, a historian's speech on Christian nationalism described as terrifying, and a running back saying he will not play for his team again because people only care what he can do on the field",
+      "a feed post demanding the algorithm keep away every form of AI hate, cursing the mourners guarding a dying gate"
+     ],
+     "hope": 6,
+     "hope_themes": [
+      "a trend post urging people to amplify marginalised voices rather than marginalise them, in support of a children's educator reported to have reduced reach",
+      "trend celebration: audiences praising a young actor's style and presence as a wizard-school villain, viewers celebrating a superheroine's strength, and a preacher welcomed home after a prison transfer",
+      "feed warmth: a creator celebrating making their own anime by voice alone, and a Sunday showcase inviting people to share the work that got the most love this week"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and three pages of the For You feed returned 11 posts, two of them image only with no readable text, counted as neither; a fourth feed page returned no posts. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows.",
+     "needle": 48,
+     "neither": 13,
+     "posts_read": 26,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (11 posts over three pages, fourth page empty), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Even",
+     "doom": 2,
+     "doom_themes": [
+      "Cuba in the day's trend list for a second day, the US military pressure and possible action story that also ran on Threads and Reddit",
+      "Fire KOC, a campaign phrase demanding a head coach be fired"
+     ],
+     "hope": 2,
+     "hope_themes": [
+      "Good Sunday, a weekend greeting in the day's top 30 trends",
+      "Kwanzaa, the holiday name trending through its celebration week"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from public trackers, not posts read in full. Twenty-six of today's top 30 are bare sport, entertainment and place names with no readable charge; they count as neither and pin the needle near the middle whatever the room feels. Tracker lists read 2026-12-27, day list updated through 19:45 UTC.",
+     "needle": 50,
+     "neither": 26,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via public trackers (Silkline Data day list for 2026-12-27, cross-checked against PlayerSells US top trends and FeedMCP Dec 27 snapshot), read 2026-12-27; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room eased three points to 52, Cautiously hopeful, a move inside weather noise. Facebook read 58 on anniversaries, a wedding and a birthday in its celebration layer and volunteer food drives in its community layer, against a news layer still carrying the fatal Christmas collision, the family fire and a mall evacuation. Reddit read 52 on aww pets four for four and two health good-news titles in science, against three war titles in worldnews led by the Cuba alarm. Threads was the heavy room at 48: its trends led on a fatal police shooting, the Cuba story for a second day and a Sierra storm warning. X read exactly even at 50, its top 30 almost all bare Sunday football names, with Cuba and a fire-the-coach campaign as its only doom names and Good Sunday and Kwanzaa as its only greetings.",
+   "taken_at": "2026-12-27T11:43:00-08:00"
   }
  ]
 }
