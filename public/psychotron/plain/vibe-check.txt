@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2026-12-28: combined 45 / 100, Uneasy, 141 read (method version 1)
+  Threads 43 Uneasy: 27 read, 7 hope, 11 doom, 9 neither
+  Facebook 63 Hopeful: 40 read, 20 hope, 10 doom, 10 neither
+  Reddit 49 Uneasy: 44 read, 9 hope, 10 doom, 25 neither
+  X 25 Doomy: 30 read, 0 hope, 15 doom, 15 neither
+  The room fell seven points to 45, Uneasy, and one story did it: the US strike on Cuba sat at the top of all four rooms at once. X read 25, Doomy, its top 30 given over to the strike and its political fallout with no hope names at all and the day's greeting, Good Monday, stranded at No 46. Threads read 43 on the same strike in its trends, a fatal police shooting family's demand for answers, and an AI scanning warning, against a feed of makers encouraging each other. Reddit read 49: worldnews was Cuba four for four and AskReddit was Cuba questions four for four, while aww was pets four for four. Facebook read 63, the only Hopeful room, because its community layer was food aid ten for ten and its celebration layer anniversaries and birthdays ten for ten, even though its own news layer led on the strike and a deadly mall shooting.
+
 2026-12-27: combined 52 / 100, Cautiously hopeful, 140 read (method version 1)
   Threads 48 Uneasy: 26 read, 6 hope, 7 doom, 13 neither
   Facebook 58 Cautiously hopeful: 40 read, 15 hope, 9 doom, 16 neither
