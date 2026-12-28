@@ -3,15 +3,15 @@
  "snapshot": "2026-12-28",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 540,
-  "sources": 78,
-  "editions": 5,
+  "predictions": 546,
+  "sources": 80,
+  "editions": 6,
   "hits": 81,
   "misses": 104,
   "partials": 114,
-  "pending": 185,
+  "pending": 191,
   "retconned": 1,
-  "total": 540,
+  "total": 546,
   "vague": 55
  },
  "predictions": [
@@ -5957,6 +5957,84 @@
    "plainPath": "plain/prediction/p-hp-top10-us-strikes-iran-2027.txt"
   },
   {
+   "id": "p-rosesmith-swift-no-baby-2027",
+   "claim": "Taylor Swift does not have a baby in 2027. Counts as happening: no birth to Swift is publicly reported by 31 December 2027. A pregnancy announcement alone does not settle it; a publicly reported birth during 2027 settles it the other way.",
+   "source": "Rose Smith (Absolute Soul Secrets)",
+   "sourceId": "rosesmith",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-22",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rosesmith-swift-no-baby-2027.html",
+   "plainPath": "plain/prediction/p-rosesmith-swift-no-baby-2027.txt"
+  },
+  {
+   "id": "p-rosesmith-trump-remains-president-2027",
+   "claim": "Donald Trump remains US President through 2027 and does not leave office in 2027. Counts as happening: he is still in office on 31 December 2027.",
+   "source": "Rose Smith (Absolute Soul Secrets)",
+   "sourceId": "rosesmith",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-22",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rosesmith-trump-remains-president-2027.html",
+   "plainPath": "plain/prediction/p-rosesmith-trump-remains-president-2027.txt"
+  },
+  {
+   "id": "p-angelmorgan-rihanna-album-2027",
+   "claim": "Rihanna releases a brand-new studio album in 2027. Counts as happening: a new Rihanna studio album is commercially released during calendar 2027. Singles, features, reissues and live albums do not count.",
+   "source": "Angel Morgan",
+   "sourceId": "angelmorgan",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-28",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-angelmorgan-rihanna-album-2027.html",
+   "plainPath": "plain/prediction/p-angelmorgan-rihanna-album-2027.txt"
+  },
+  {
+   "id": "p-salome-ebola-spread-2027",
+   "claim": "Ebola activity in the Democratic Republic of the Congo spreads into neighbouring countries in 2027. Counts as happening only if a confirmed Ebola case or outbreak in a country neighbouring the DRC, reported as linked to the DRC outbreak, is reported during 2027.",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "sourceId": "salome",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-25",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-ebola-spread-2027.html",
+   "plainPath": "plain/prediction/p-salome-ebola-spread-2027.txt"
+  },
+  {
+   "id": "p-salome-hormuz-energy-shock-2027",
+   "claim": "A prolonged disruption in the Strait of Hormuz causes a global energy shock in 2027, in this checkable form: shipping through Hormuz is blocked or severely disrupted for multiple days during 2027, with a documented spike in oil or gas prices attributed to that disruption. WORDING DISCLOSURE: Salome's published claim was broader and looser than this. The threshold wording here is Psychotron's closest checkable form of it, set at lock time and approved by Dee, not a wording he used.",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "sourceId": "salome",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-25",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-hormuz-energy-shock-2027.html",
+   "plainPath": "plain/prediction/p-salome-hormuz-energy-shock-2027.txt"
+  },
+  {
+   "id": "p-angelmorgan-rocky-golden-globes-2027",
+   "claim": "I Play Rocky wins Best Movie and Best Actor at the Golden Globes on 10 January 2027. Counts as happening only if the film wins both categories at that ceremony; one category alone grades partly right. HEDGE, stated plainly: her published wording was softer than this entry. She said both wins were 'on the plate' and that she 'really feel[s] like' them, rather than stating them flatly; the lock grades the strong form anyway, at Dee's approval, with the hedge on the record.",
+   "source": "Angel Morgan",
+   "sourceId": "angelmorgan",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-28",
+   "windowEnd": "2027-01-10",
+   "path": "prediction/p-angelmorgan-rocky-golden-globes-2027.html",
+   "plainPath": "plain/prediction/p-angelmorgan-rocky-golden-globes-2027.txt"
+  },
+  {
    "id": "p-ai2027-china-steals-model-weights",
    "claim": "China steals the leading US AI lab's frontier model weights in a nation-state operation, and the theft is detected. (In the document the lab is the fictional 'OpenBrain' and the model 'Agent-2'; the claim is entered against the real leading US lab.)",
    "source": "AI 2027 (AI Futures Project)",
@@ -7195,11 +7273,11 @@
    "id": "salome",
    "name": "Athos Salom\u00e9 ('Living Nostradamus')",
    "lane": "PSYCHIC",
-   "total": 10,
+   "total": 12,
    "hits": 0,
    "misses": 0,
    "partials": 2,
-   "pending": 8,
+   "pending": 10,
    "path": "forecaster/salome.html"
   },
   {
@@ -7894,9 +7972,37 @@
    "partials": 0,
    "pending": 12,
    "path": "forecaster/ai2027.html"
+  },
+  {
+   "id": "rosesmith",
+   "name": "Rose Smith (Absolute Soul Secrets)",
+   "lane": "PSYCHIC",
+   "total": 2,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 2,
+   "path": "forecaster/rosesmith.html"
+  },
+  {
+   "id": "angelmorgan",
+   "name": "Angel Morgan",
+   "lane": "PSYCHIC",
+   "total": 2,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 2,
+   "path": "forecaster/angelmorgan.html"
   }
  ],
  "editions": [
+  {
+   "id": 6,
+   "weekLabel": "Weekly update 006 \u2014 week of 2026-12-28",
+   "publishedAt": "2026-12-28",
+   "path": "edition/6.html"
+  },
   {
    "id": 5,
    "weekLabel": "Weekly update 005 \u2014 week of 2026-12-21",
