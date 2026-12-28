@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027",
  "key": "2027",
- "count": 84,
+ "count": 90,
  "predictions": [
   {
    "id": "a-avg-gregory",
@@ -582,6 +582,66 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-12-31",
    "path": "prediction/p-hp-top10-us-strikes-iran-2027.html"
+  },
+  {
+   "id": "p-rosesmith-swift-no-baby-2027",
+   "claim": "Taylor Swift does not have a baby in 2027. Counts as happening: no birth to Swift is publicly reported by 31 December 2027. A pregnancy announcement alone does not settle it; a publicly reported birth during 2027 settles it the other way.",
+   "source": "Rose Smith (Absolute Soul Secrets)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rosesmith-swift-no-baby-2027.html"
+  },
+  {
+   "id": "p-rosesmith-trump-remains-president-2027",
+   "claim": "Donald Trump remains US President through 2027 and does not leave office in 2027. Counts as happening: he is still in office on 31 December 2027.",
+   "source": "Rose Smith (Absolute Soul Secrets)",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-rosesmith-trump-remains-president-2027.html"
+  },
+  {
+   "id": "p-angelmorgan-rihanna-album-2027",
+   "claim": "Rihanna releases a brand-new studio album in 2027. Counts as happening: a new Rihanna studio album is commercially released during calendar 2027. Singles, features, reissues and live albums do not count.",
+   "source": "Angel Morgan",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-angelmorgan-rihanna-album-2027.html"
+  },
+  {
+   "id": "p-salome-ebola-spread-2027",
+   "claim": "Ebola activity in the Democratic Republic of the Congo spreads into neighbouring countries in 2027. Counts as happening only if a confirmed Ebola case or outbreak in a country neighbouring the DRC, reported as linked to the DRC outbreak, is reported during 2027.",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-ebola-spread-2027.html"
+  },
+  {
+   "id": "p-salome-hormuz-energy-shock-2027",
+   "claim": "A prolonged disruption in the Strait of Hormuz causes a global energy shock in 2027, in this checkable form: shipping through Hormuz is blocked or severely disrupted for multiple days during 2027, with a documented spike in oil or gas prices attributed to that disruption. WORDING DISCLOSURE: Salome's published claim was broader and looser than this. The threshold wording here is Psychotron's closest checkable form of it, set at lock time and approved by Dee, not a wording he used.",
+   "source": "Athos Salom\u00e9 ('Living Nostradamus')",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-12-31",
+   "path": "prediction/p-salome-hormuz-energy-shock-2027.html"
+  },
+  {
+   "id": "p-angelmorgan-rocky-golden-globes-2027",
+   "claim": "I Play Rocky wins Best Movie and Best Actor at the Golden Globes on 10 January 2027. Counts as happening only if the film wins both categories at that ceremony; one category alone grades partly right. HEDGE, stated plainly: her published wording was softer than this entry. She said both wins were 'on the plate' and that she 'really feel[s] like' them, rather than stating them flatly; the lock grades the strong form anyway, at Dee's approval, with the hedge on the record.",
+   "source": "Angel Morgan",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-01-10",
+   "path": "prediction/p-angelmorgan-rocky-golden-globes-2027.html"
   },
   {
    "id": "p-ai2027-china-steals-model-weights",

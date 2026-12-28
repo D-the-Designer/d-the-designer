@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-01",
  "key": "2027-01",
- "count": 10,
+ "count": 11,
  "predictions": [
   {
    "id": "p-obsidian-bf03",
@@ -102,6 +102,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-01-01",
    "path": "prediction/p-dark-bf18.html"
+  },
+  {
+   "id": "p-angelmorgan-rocky-golden-globes-2027",
+   "claim": "I Play Rocky wins Best Movie and Best Actor at the Golden Globes on 10 January 2027. Counts as happening only if the film wins both categories at that ceremony; one category alone grades partly right. HEDGE, stated plainly: her published wording was softer than this entry. She said both wins were 'on the plate' and that she 'really feel[s] like' them, rather than stating them flatly; the lock grades the strong form anyway, at Dee's approval, with the hedge on the record.",
+   "source": "Angel Morgan",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-01-10",
+   "path": "prediction/p-angelmorgan-rocky-golden-globes-2027.html"
   }
  ]
 }
