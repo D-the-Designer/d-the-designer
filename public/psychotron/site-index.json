@@ -1,17 +1,17 @@
 {
  "title": "PSYCHOTRON \u2014 Site index",
- "snapshot": "2026-12-28",
+ "snapshot": "2026-12-29",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 546,
-  "sources": 80,
+  "predictions": 547,
+  "sources": 81,
   "editions": 6,
   "hits": 81,
   "misses": 104,
   "partials": 114,
-  "pending": 191,
+  "pending": 192,
   "retconned": 1,
-  "total": 546,
+  "total": 547,
   "vague": 55
  },
  "predictions": [
@@ -6022,6 +6022,19 @@
    "plainPath": "plain/prediction/p-salome-hormuz-energy-shock-2027.txt"
   },
   {
+   "id": "p-garosten-2027-28",
+   "claim": "For 2027-28, under the progressed contact Sun opposition Neptune (the same contact as 1848, 1908, 1938 and 1969), from The Astrological Chart of the United States (1976). Four legs, counted separately at review: (1) an important discovery in space, beneath the sea, or in the field of medicine during 2027-28; (2) strange and deceptive influences affecting presidents and the executive branch of the government; (3) a religious, spiritual, artistic and musical influence; (4) the arts affected and advanced in some new way. GRADING DISCLOSURE, stated plainly: only leg 1 is checkable as stated, and its base rate across a two-year window is very high; legs 2 to 4 carry no threshold anyone could grade against. This entry grades partly right at best unless Dee rules otherwise at review. Vagueness 55, flagged.",
+   "source": "Gar Osten",
+   "sourceId": "garosten",
+   "lane": "ASTRO",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "1976-01-01",
+   "windowEnd": "2028-12-31",
+   "path": "prediction/p-garosten-2027-28.html",
+   "plainPath": "plain/prediction/p-garosten-2027-28.txt"
+  },
+  {
    "id": "p-angelmorgan-rocky-golden-globes-2027",
    "claim": "I Play Rocky wins Best Movie and Best Actor at the Golden Globes on 10 January 2027. Counts as happening only if the film wins both categories at that ceremony; one category alone grades partly right. HEDGE, stated plainly: her published wording was softer than this entry. She said both wins were 'on the plate' and that she 'really feel[s] like' them, rather than stating them flatly; the lock grades the strong form anyway, at Dee's approval, with the hedge on the record.",
    "source": "Angel Morgan",
@@ -7994,6 +8007,17 @@
    "partials": 0,
    "pending": 2,
    "path": "forecaster/angelmorgan.html"
+  },
+  {
+   "id": "garosten",
+   "name": "Gar Osten",
+   "lane": "ASTRO",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/garosten.html"
   }
  ],
  "editions": [
