@@ -1864,6 +1864,115 @@
    },
    "summary": "The room fell seven points to 45, Uneasy, and one story did it: the US strike on Cuba sat at the top of all four rooms at once. X read 25, Doomy, its top 30 given over to the strike and its political fallout with no hope names at all and the day's greeting, Good Monday, stranded at No 46. Threads read 43 on the same strike in its trends, a fatal police shooting family's demand for answers, and an AI scanning warning, against a feed of makers encouraging each other. Reddit read 49: worldnews was Cuba four for four and AskReddit was Cuba questions four for four, while aww was pets four for four. Facebook read 63, the only Hopeful room, because its community layer was food aid ten for ten and its celebration layer anniversaries and birthdays ten for ten, even though its own news layer led on the strike and a deadly mall shooting.",
    "taken_at": "2026-12-28T11:43:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Cautiously hopeful",
+    "needle": 55,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 145,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 145 read overall, but Threads came in under target and X is still bare trend names read through public trackers rather than posts. The ten-point rise from 45 yesterday is larger than the five-point weather-noise band and has a visible cause in all four rooms: the Cuba strike, which topped every room yesterday, held only two names in the X top 30 today. Facebook's 71 is its highest reading yet and rests partly on four minimum-wage-rise posts in one ten-post economy layer, a real story told four times by four outlets.",
+   "date": "2026-12-29",
+   "front_summary": "The room recovered to 55 as the Cuba strike faded: X read 52 with greetings and a birthday in its top 30 and only two strike names left, Facebook read 71 on celebrations, food aid and minimum wage rises, Reddit read 51 on pets and science against a Cuba-heavy worldnews, and Threads read 47 on the strike's second day against a warm maker feed.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Hopeful",
+     "doom": 7,
+     "doom_themes": [
+      "the US strike on Cuba across the news-reaction layer: countries reacting to the attack, international reaction coverage, a Havana bureau report, a precision-strike report, India's first official response and a second Australian reaction segment",
+      "an economy title on how expensive life is in America's richest states, ranking the income needed to live in each"
+     ],
+     "hope": 24,
+     "hope_themes": [
+      "community service across the community layer, ten of ten: a woman bringing food to her neighbours, a Cajun Navy food-aid effort with pallets of water and canned goods, street food giveaways with volunteers behind tables, a food bank recruiting volunteers, a winter volunteer food drive, a holiday Neighbors Helping Neighbors banner, food handed out to people experiencing homelessness, and drive-through food pantry volunteers wanted",
+      "wedding, anniversary, birthday and family celebrations across the celebration layer, ten of ten: a warm family celebration, a 7th wedding anniversary photo dump, a wedding cake cutting, a mother's 55th birthday, an anniversary under string lights, a surprise 60th birthday, an anniversary greeting card, a first birthday and dedication, and two family birthday parties",
+      "minimum wage rises in 16 US states from New Year's Day, reported four times across the economy layer, beside a cost-of-living hub hiring and a Buc-ee's hiring event"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and several posts were image or video only. Four news-reaction posts carried no readable story in their summaries and counted as neither. Query choice steers the sample: celebration and community queries pull hope, news reaction pulls doom. The economy layer's hope rests on one story, the New Year minimum wage rises, carried by four separate outlets.",
+     "needle": 71,
+     "neither": 9,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-27 to 2026-12-29. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Cautiously hopeful",
+     "doom": 8,
+     "doom_themes": [
+      "worldnews Cuba and power, four of four: Raul Castro instructing his family to kill him if the US tries to take him alive, Putin signing a law giving himself sweeping powers over Russia's internet, Lavrov insisting NATO return to its 1997 borders, and the US hitting a Cuban military plant officials had said made fuel-saving stoves and repaired fishing boats",
+      "two musician deaths in Music: a Downchild co-founder who inspired the Blues Brothers, dead at 79, and a Mazzy Star founding member",
+      "movies losses: an influential collage and experimental filmmaker dead at 74, and archivists refusing buyouts because they fear layoffs will jeopardise a century of film preservation"
+     ],
+     "hope": 9,
+     "hope_themes": [
+      "cute pets across the aww sample, four of four: a lifelong cuddler, new shelter arrivals already loved, a bowl that must be full, and a 20-year-old Dachshund-Pekingese",
+      "science good news, three of four: a black hole star hybrid found, weekend-only exercise cutting death risk by about a quarter in a large meta-analysis, and a dietary protein helping resolve gut inflammation",
+      "a gaming update shrinking a game from 100GB to 18GB in a Christmas update, and anticipation for the Elden Ring movie in movies"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-29 18:40 UTC. Meme, funny and showerthought titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle; 27 of today's 44 titles landed there. All four AskReddit titles were questions, and questions count as neither.",
+     "needle": 51,
+     "neither": 27,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-29 18:40 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 10,
+     "doom_themes": [
+      "the Cuba strike's second day in the trends: a cabinet figure citing an offensive drone buildup in defending the airstrikes in Havana, and a journalist confronting a senator over his grandfather's 1962 deportation order",
+      "a state police account confirming a woman fatally shot by an officer in Oregon was unarmed, with the officer on leave and the footage unreleased, in the trends",
+      "trend fights: a senator's committee appointment attacked as bought by a lobby, and fraud claims against a university's studies",
+      "feed friction: a creator refusing platform AI content labels, a defence of an AI musician attacked as a witch hunt, contempt for the average reader in the same argument, a cosmic horror song built on there being no salvation, and a post declaring social media dead by the end of 2027"
+     ],
+     "hope": 8,
+     "hope_themes": [
+      "trend celebrations: a Harry Potter series premiere breaking HBO records, free inauguration tickets claimed in minutes, a Kwanzaa post urging support for community businesses and cooperative wealth, and fans sharing stories of meeting a beloved fantasy author",
+      "feed warmth from makers: a cat's decorated profile makeover, a thrift-store figurine turned into a whole short story on a local AI stack, a post that AI is creating abundance, and a post that AI gave its author superpowers rather than replacing her"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and three pages of the For You feed returned 16 posts, one of them image only with no readable text, counted as neither. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows.",
+     "needle": 47,
+     "neither": 13,
+     "posts_read": 31,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (16 posts over three pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Cautiously hopeful",
+     "doom": 2,
+     "doom_themes": [
+      "the Cuba strike's remains in the top 30: a cabinet figure defending the airstrikes, and the UN Security Council, which world news had meeting in emergency session over the attack"
+     ],
+     "hope": 3,
+     "hope_themes": [
+      "a singer's birthday trending twice in the top 30, as a birthday hashtag and a born-to-be-loved hashtag",
+      "the day's greeting, Good Tuesday, inside the top 30 at No 28, after yesterday's greeting sat outside it"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from public trackers, not posts read in full. Twenty-five of today's top 30 are bare sport, entertainment and place names with no readable charge; they count as neither, which holds the needle near the middle whatever the day does. The two doom names rest on subjects established by the day's news on other platforms. Tracker list read 2026-12-29, updated 18:16 UTC.",
+     "needle": 52,
+     "neither": 25,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via public trackers (Endless Social Radar US list for 2026-12-29, updated 18:16 UTC, cross-checked against trends reporting for the same day), read 2026-12-29; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room recovered ten points to 55, Cautiously hopeful, and the cause is the mirror of yesterday's fall: the US strike on Cuba, which topped all four rooms at once yesterday, faded to two names in the X top 30 and a second-day argument on Threads, while the ordinary layers came back. X read 52, with a singer's birthday trending twice and Good Tuesday inside the top 30. Facebook read 71, its highest yet, on celebrations and food aid ten for ten each and an economy layer turned by minimum wage rises in 16 states. Reddit read 51: worldnews stayed Cuba and power four for four and Music carried two deaths, but aww was pets four for four and science carried a black hole star and a weekend-exercise study. Threads read 47, the only Uneasy room, on the strike's defence, an unarmed woman shot by police, and a feed arguing about AI labels and witch hunts against its own makers' warmth.",
+   "taken_at": "2026-12-29T11:44:00-08:00"
   }
  ]
 }
