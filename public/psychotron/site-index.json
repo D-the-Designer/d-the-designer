@@ -3,15 +3,15 @@
  "snapshot": "2026-12-29",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 547,
-  "sources": 81,
+  "predictions": 548,
+  "sources": 82,
   "editions": 6,
   "hits": 81,
   "misses": 104,
   "partials": 114,
-  "pending": 192,
+  "pending": 193,
   "retconned": 1,
-  "total": 547,
+  "total": 548,
   "vague": 55
  },
  "predictions": [
@@ -6646,6 +6646,19 @@
    "plainPath": "plain/prediction/h-ecl-2028.txt"
   },
   {
+   "id": "p-geryl-pole-shift-2028-08-24",
+   "claim": "A catastrophic pole shift on 24 August 2028, in Patrick Geryl's own stated sense: the Earth stops rotating for a few hours and then starts rotating in the opposite direction, so the sun rises in the west. Counts only if that happens on that date. A geomagnetic fluctuation, a geomagnetic excursion or reversal, or minor polar wander does not count: that is not what he describes.",
+   "source": "Patrick Geryl",
+   "sourceId": "patrickgeryl",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-07",
+   "windowEnd": "2028-08-24",
+   "path": "prediction/p-geryl-pole-shift-2028-08-24.html",
+   "plainPath": "plain/prediction/p-geryl-pole-shift-2028-08-24.txt"
+  },
+  {
    "id": "sw-swpc-sc26",
    "claim": "SWPC solar-cycle progression: Solar Cycle 26 begins sometime between January 2029 and December 2032 (the Cycle 25 minimum window)",
    "source": "NOAA SWPC \u2014 Solar Cycle Prediction Panel",
@@ -8018,6 +8031,17 @@
    "partials": 0,
    "pending": 1,
    "path": "forecaster/garosten.html"
+  },
+  {
+   "id": "patrickgeryl",
+   "name": "Patrick Geryl",
+   "lane": "PSYCHIC",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/patrickgeryl.html"
   }
  ],
  "editions": [
