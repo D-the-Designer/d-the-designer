@@ -2082,6 +2082,117 @@
    },
    "summary": "The room held just above the line at 51, Cautiously hopeful, down four points from 55 yesterday and inside weather noise. The split is one heavy room against three ordinary ones. Threads read 38, the only Doomy room and down nine: its trends carried two celebrity deaths and a viral squirrel's death, a Sierra snowstorm and California flooding with evacuations, a drone threat against the president's Florida home and a Pentagon Taiwan warning, while its maker feed stayed warm about AI. Facebook read 63 on celebrations and food aid ten and nine of ten, against a Cuba-led news layer and an economy layer arguing about wages that do not cover living costs. Reddit read 45: worldnews ran Taiwan, Ukraine and Cuba, Music carried two deaths and science carried wage and surveillance warnings, against pets four for four and a living pacemaker grown in a pig heart. X read 58 with no doom name in its top 30 at all: Happy New Year sat at No 2 and the day's greetings filled three more slots.",
    "taken_at": "2026-12-30T11:44:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Cautiously hopeful",
+    "needle": 54,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 141,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook and Reddit met the 40-post target at 141 read overall, but Threads came in under target and X is still bare trend names read through public trackers rather than posts. The three-point rise from 51 yesterday is inside the five-point weather-noise band, so the day reads as a hold just above the line rather than a turn: X rose four points on a greeting-heavy New Year list while Threads rose eight on a less death-heavy trend list than yesterday's.",
+   "date": "2026-12-31",
+   "front_summary": "The room rose to 54 on New Year's Eve greetings: X read 62 on Happy New Year at No 1 with 3M posts, Facebook read 56 on celebrations and food aid against Cuba news and wage-squeeze posts, Reddit read 51 on pets and a Ukraine headline against worldnews warnings, and Threads read 46 on an Epstein report, harassment and a Taiwan call against a warm maker feed.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 13,
+     "doom_themes": [
+      "the Cuba strike across the news-reaction layer: world leaders reacting to US air strikes on Havana, Cubans living in America reacting to the strikes, and strike fallout coverage, beside 10 killed in a South Africa road accident, over 50 feared dead in a Kashmir avalanche, a man stabbed to death in a daylight attack, and a car flipped off a bridge",
+      "an economy layer on the wage squeeze, six of ten: Tennessee posters on the unchanged $7.25 federal minimum wage since 2009, $25 an hour set against one-bedroom rents, $19 an hour set against $1,600 rent, budgeting advice called insufficient at typical hourly wages, and a plea to stop telling broke people to budget"
+     ],
+     "hope": 18,
+     "hope_themes": [
+      "community service across the community layer, nine of ten: volunteers packing food in Phoenix, Oregon and in a church hall, food handed out to people experiencing homelessness, food bank volunteers in Victoria, Edmonton and Milwaukee, a soup kitchen's outreach, and an older volunteer packing food boxes",
+      "wedding, anniversary and birthday celebrations across the celebration layer, nine of ten: 18th birthday parties with strawberry cakes, anniversary parties with heart balloons, a surprise anniversary sprung by adult children, multi-generational birthdays, a nine-year wedding-to-parenthood album, a 37th birthday, and a 20th wedding anniversary told as a life journey"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and several posts were image or video only. Three news-reaction posts and four economy posts carried no readable story in their summaries and counted as neither. Query choice steers the sample: celebration and community queries pull hope, news reaction pulls doom.",
+     "needle": 56,
+     "neither": 9,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-29 to 2026-12-31. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Cautiously hopeful",
+     "doom": 6,
+     "doom_themes": [
+      "worldnews, three of four: US intelligence not finding the Cuba missile claim behind the strikes, France shutting passport and ID services after a cyberattack, and a ban on money transfers to Somalia threatening a vital lifeline",
+      "science warnings, two of four: four in five people who died by suicide had not disclosed intent in the month before, against a 31 percent rise in suicide rates, and trust in science plunging among Republicans and nonwhite Americans",
+      "one Music loss: a touring artist cancelling the rest of a US tour over visa issues, calling herself devastated"
+     ],
+     "hope": 7,
+     "hope_themes": [
+      "cute pets across the aww sample, four of four: a cat seeing snow for the first time, a cat learning German, a cat in the bread basket, and a dog who always brings his favourite shirt",
+      "one science finding: positive emotions and personality traits reinforcing one another over time, with people becoming more open and less prone to worry",
+      "one warm history title: a burglar who recognised the actor whose house he was robbing, gave the belongings back, apologised, and was given clothes and shoes",
+      "one worldnews win: Ukrainian forces said to have regained more territory in 2026 than in the previous three years altogether"
+     ],
+     "limitations": "Titles only, top four per community across eleven large public communities from a public tracker snapshot updated 2026-12-31 18:39 UTC. Meme, funny and showerthought titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle; 31 of today's 44 titles landed there. All four AskReddit titles were questions, and questions count as neither.",
+     "needle": 51,
+     "neither": 31,
+     "posts_read": 44,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2026-12-31 18:39 UTC"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 9,
+     "doom_themes": [
+      "abuse and legal trouble in the trends: a New Mexico report that Jeffrey Epstein abused victims at his ranch for decades, and a rapper indicted on a felony marijuana charge after her home was burglarized",
+      "harassment in the trends: an actress who closed her public profiles after online harassment, with fans rallying to her defence, and readers demanding an author's next book until fans urged respect for her",
+      "outrage in the trends: a furious rant at a former Los Angeles candidate over a storm-delayed parade claim, and contempt for a White House aide as a counter-terrorism directive is prioritised for 2027",
+      "a Taiwan warning in the trends: China's president using his New Year's address to call for reunification",
+      "sport and tech trouble in the trends: a Falcons player cut after injuring a teammate, and demo footage of a humanoid robot met with a stock-pump sneer"
+     ],
+     "hope": 7,
+     "hope_themes": [
+      "one engagement in the trends: a television host announcing his engagement on New Year's Eve",
+      "repair in the trends: a hacktivist who erased a voyeur website and handed evidence to authorities, and a money-saving phone discount passed on with gratitude and savings earmarked for 2027",
+      "feed warmth from makers, four of twelve: a creator celebrating closing on 60,000 followers, a daily AI user hoping to make it a full-time occupation by 2027 to 2028, a writer unapologetic about using AI to think with, and a New Year wish for more art, peace and happiness"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and four pages of the For You feed returned 12 posts, one of them image only with no readable text, counted as neither, and a fourth page returned none. Trend list is partly personalized to the reading account, and the feed leans toward AI-art accounts the account follows.",
+     "needle": 46,
+     "neither": 11,
+     "posts_read": 27,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (12 posts over four pages, the fourth returning none), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Hopeful",
+     "doom": 1,
+     "doom_themes": [
+      "one established name: the Falcons player at No 4, whose same-day story, established on Threads, was being cut after injuring a teammate"
+     ],
+     "hope": 8,
+     "hope_themes": [
+      "Happy New Year at No 1 in the top 30, with 3M posts",
+      "the day's greetings inside the top 30: Happy NYE at No 3, Happy 2027 at No 7, Feliz A\u00f1o Nuevo at No 16, Here's to 2027 at No 17, Hope 2027 at No 23, Cheers to 2027 at No 24 and Feliz 2027 at No 27"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from public trackers, not posts read in full. Twenty-one of today's top 30 are bare sport, entertainment and place names with no readable charge; they count as neither, which holds the needle near the middle whatever the day does. Tracker list read 2026-12-31.",
+     "needle": 62,
+     "neither": 21,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via public trackers (Endless Social Radar US list for 2026-12-31, updated 18:16 UTC, cross-checked against trends reporting for the same day), read 2026-12-31; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room rose just above the line at 54, Cautiously hopeful, up three points from 51 yesterday and inside weather noise. New Year's Eve did the lifting: X read 62, its highest room today, on a top 30 led by Happy New Year at 3M posts and filled with greetings in two languages, and Facebook read 56 on celebrations and food aid against a Cuba-led news layer and a wage-squeeze economy layer. Reddit read 51 on pets four for four and one Ukrainian territory headline against Cuba, a French cyberattack and a Somalia lifeline in worldnews. Threads read 46, the only room below the line: its trends carried an Epstein ranch report, harassment that drove an actress off her profiles, and a Taiwan reunification call, against an engagement, a voyeur site erased, and a warm maker feed.",
+   "taken_at": "2026-12-31T11:46:00-08:00"
   }
  ]
 }
