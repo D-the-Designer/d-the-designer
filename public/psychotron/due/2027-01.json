@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-01",
  "key": "2027-01",
- "count": 11,
+ "count": 12,
  "predictions": [
   {
    "id": "p-obsidian-bf03",
@@ -102,6 +102,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-01-01",
    "path": "prediction/p-dark-bf18.html"
+  },
+  {
+   "id": "p-whiplash347-world-ends-2027-01-08",
+   "claim": "The world as we know it ends on 8 January 2027. Whiplash347's stated basis: the Maya calendar end date of 21 December 2012 was read off the wrong calendar, and adding the 5,131 days he says were lost in the 1582 Julian-to-Gregorian switch moves the end to 8 January 2027. Counts as happening only if a civilisation-scale discontinuity occurs on that date, an event that ends normal functioning in the way the 2012 claim implied. Ordinary bad news, however grim, does not count.",
+   "source": "Whiplash347",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-01-08",
+   "path": "prediction/p-whiplash347-world-ends-2027-01-08.html"
   },
   {
    "id": "p-angelmorgan-rocky-golden-globes-2027",
