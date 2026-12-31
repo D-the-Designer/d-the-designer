@@ -3,15 +3,15 @@
  "snapshot": "2026-12-30",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 548,
-  "sources": 82,
+  "predictions": 549,
+  "sources": 83,
   "editions": 6,
   "hits": 81,
   "misses": 104,
   "partials": 114,
-  "pending": 193,
+  "pending": 194,
   "retconned": 1,
-  "total": 548,
+  "total": 549,
   "vague": 55
  },
  "predictions": [
@@ -6035,6 +6035,19 @@
    "plainPath": "plain/prediction/p-garosten-2027-28.txt"
   },
   {
+   "id": "p-whiplash347-world-ends-2027-01-08",
+   "claim": "The world as we know it ends on 8 January 2027. Whiplash347's stated basis: the Maya calendar end date of 21 December 2012 was read off the wrong calendar, and adding the 5,131 days he says were lost in the 1582 Julian-to-Gregorian switch moves the end to 8 January 2027. Counts as happening only if a civilisation-scale discontinuity occurs on that date, an event that ends normal functioning in the way the 2012 claim implied. Ordinary bad news, however grim, does not count.",
+   "source": "Whiplash347",
+   "sourceId": "whiplash347",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2026-12-30",
+   "windowEnd": "2027-01-08",
+   "path": "prediction/p-whiplash347-world-ends-2027-01-08.html",
+   "plainPath": "plain/prediction/p-whiplash347-world-ends-2027-01-08.txt"
+  },
+  {
    "id": "p-angelmorgan-rocky-golden-globes-2027",
    "claim": "I Play Rocky wins Best Movie and Best Actor at the Golden Globes on 10 January 2027. Counts as happening only if the film wins both categories at that ceremony; one category alone grades partly right. HEDGE, stated plainly: her published wording was softer than this entry. She said both wins were 'on the plate' and that she 'really feel[s] like' them, rather than stating them flatly; the lock grades the strong form anyway, at Dee's approval, with the hedge on the record.",
    "source": "Angel Morgan",
@@ -8042,6 +8055,17 @@
    "partials": 0,
    "pending": 1,
    "path": "forecaster/patrickgeryl.html"
+  },
+  {
+   "id": "whiplash347",
+   "name": "Whiplash347",
+   "lane": "PSYCHIC",
+   "total": 1,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 1,
+   "path": "forecaster/whiplash347.html"
   }
  ],
  "editions": [
