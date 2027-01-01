@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2027-01-01: combined 53 / 100, Cautiously hopeful, 143 read (method version 1)
+  Threads 48 Uneasy: 29 read, 8 hope, 9 doom, 12 neither
+  Facebook 60 Cautiously hopeful: 40 read, 20 hope, 12 doom, 8 neither
+  Reddit 52 Cautiously hopeful: 44 read, 11 hope, 9 doom, 24 neither
+  X 53 Cautiously hopeful: 30 read, 4 hope, 2 doom, 24 neither
+  The room held just above the line at 53, Cautiously hopeful, down one point from 54 yesterday and well inside weather noise. The greetings carried over: Happy New Year sat at 9.7M posts on X with three more greeting names in its top 30, and Facebook's celebration and community layers ran twenty for twenty on birthdays, anniversaries and food aid. Against that, Facebook's news layer led on a Kashmir avalanche with at least 65 dead, Gaza deaths on New Year's Day and a New York truck explosion, Threads was the only room below the line on Gaza strikes, a free-speech alarm and frozen Cybercabs against rescue cats and robot football, and Reddit sat near the line on adopted kittens and a tobacco ban against a musician's death and falling trust in science.
+
 2026-12-31: combined 54 / 100, Cautiously hopeful, 141 read (method version 1)
   Threads 46 Uneasy: 27 read, 7 hope, 9 doom, 11 neither
   Facebook 56 Cautiously hopeful: 40 read, 18 hope, 13 doom, 9 neither
