@@ -1,6 +1,13 @@
 PSYCHOTRON — Vibe Check: the daily temperature
 Permanent address: https://d-the-designer.com/psychotron/vibe-check.html
 
+2027-01-02: combined 47 / 100, Uneasy, 134 read (method version 1)
+  Threads 43 Uneasy: 28 read, 5 hope, 9 doom, 14 neither
+  Facebook 60 Cautiously hopeful: 40 read, 20 hope, 12 doom, 8 neither
+  Reddit 46 Uneasy: 36 read, 1 hope, 4 doom, 31 neither
+  X 40 Uneasy: 30 read, 1 hope, 7 doom, 22 neither
+  The room fell below the line to 47, Uneasy, down six points from 53 yesterday, just outside weather noise, and the cause is one story: the US and Israeli strikes on Iran and Iran's retaliation. It took five of Threads' fifteen trends, six of X's top 30 with Iran itself at No 1 on 3.5M posts, and three of Reddit's four worldnews titles. Threads read 43, its feed makers still optimistic about AI work against a trend list of war, a general-strike call, the Epstein ranch report and Donner Pass snow. X read 40, its lowest in days, with only #Caturday warm in the whole top 30. Reddit read 46 on a partial sample, almost everything outside worldnews neutral. Facebook alone stayed above the line at 60, its celebration and community layers twenty for twenty on birthdays and service as they have been all week, against the same war in its news layer and a wage-squeeze economy layer.
+
 2027-01-01: combined 53 / 100, Cautiously hopeful, 143 read (method version 1)
   Threads 48 Uneasy: 29 read, 8 hope, 9 doom, 12 neither
   Facebook 60 Cautiously hopeful: 40 read, 20 hope, 12 doom, 8 neither
