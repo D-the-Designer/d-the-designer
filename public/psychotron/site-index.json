@@ -1,17 +1,17 @@
 {
  "title": "PSYCHOTRON \u2014 Site index",
- "snapshot": "2027-01-01",
+ "snapshot": "2027-01-02",
  "base": "https://d-the-designer.com/psychotron/",
  "counts": {
-  "predictions": 549,
-  "sources": 83,
+  "predictions": 555,
+  "sources": 84,
   "editions": 6,
   "hits": 81,
   "misses": 104,
   "partials": 114,
-  "pending": 194,
+  "pending": 200,
   "retconned": 1,
-  "total": 549,
+  "total": 555,
   "vague": 55
  },
  "predictions": [
@@ -6035,6 +6035,84 @@
    "plainPath": "plain/prediction/p-garosten-2027-28.txt"
   },
   {
+   "id": "p-ffg-china-event-2027-01",
+   "claim": "A single major event in China during January 2027 of the class where everyone remembers where they were when it happened: it dominates global attention and social media feeds, and the world pauses to watch. The two legs are counted separately at review. Leg 1 is the event itself, from Dick Allgire's written session page. Leg 2 is its character: a maritime or attack event, from Nyiam's blind sketch of ships approaching, drawn without seeing Allgire's page. A busy news month in China with no single dominant event does not count.",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-china-event-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-china-event-2027-01.txt"
+  },
+  {
+   "id": "p-ffg-trump-bay-of-pigs-2027-01",
+   "claim": "During January 2027, Donald Trump, speaking about Cuba, says the phrase 'the Bay of Pigs' and mentions John F. Kennedy. These are Dick Allgire's own hit criteria, written on his session page dated 17 December 2026. Both elements must occur in January 2027 in a Cuba context; Trump's Kennedy mention of 29 December 2026 is before the window and does not count.",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-trump-bay-of-pigs-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-trump-bay-of-pigs-2027-01.txt"
+  },
+  {
+   "id": "p-ffg-city-partly-dark-2027-01",
+   "claim": "A city goes partly dark during January 2027 because of a cyber attack on part of its power grid (Edward Riordan). Counts only if a partial blackout of a city in January 2027 is reported and attributed to a cyber attack on grid infrastructure. An ordinary outage, storm damage or equipment failure does not count.",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-city-partly-dark-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-city-partly-dark-2027-01.txt"
+  },
+  {
+   "id": "p-ffg-helicopters-city-night-2027-01",
+   "claim": "A military helicopter operation over a city at night during January 2027, of a sweep or search character, reported as news (Nyiam). Routine patrols, training flights and ordinary police helicopter activity do not count.",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-helicopters-city-night-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-helicopters-city-night-2027-01.txt"
+  },
+  {
+   "id": "p-ffg-major-volcanic-eruption-2027-01",
+   "claim": "A major volcanic eruption during January 2027, well beyond a routine eruption (Dick Allgire). Grading threshold, stated as Psychotron's closest checkable form of his wording: an eruption in January 2027 rated VEI 4 or above, or one causing mass evacuation or major airspace disruption and leading global news.",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-major-volcanic-eruption-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-major-volcanic-eruption-2027-01.txt"
+  },
+  {
+   "id": "p-ffg-missing-aircraft-found-2027-01",
+   "claim": "An aircraft publicly reported as missing is found during January 2027: located, wreckage or survivors (Daz Smith).",
+   "source": "Future Forecasting Group",
+   "sourceId": "futureforecastinggroup",
+   "lane": "PSYCHIC",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "saidOn": "2027-01-01",
+   "windowEnd": "2027-01-31",
+   "path": "prediction/p-ffg-missing-aircraft-found-2027-01.html",
+   "plainPath": "plain/prediction/p-ffg-missing-aircraft-found-2027-01.txt"
+  },
+  {
    "id": "p-whiplash347-world-ends-2027-01-08",
    "claim": "The world as we know it ends on 8 January 2027. Whiplash347's stated basis: the Maya calendar end date of 21 December 2012 was read off the wrong calendar, and adding the 5,131 days he says were lost in the 1582 Julian-to-Gregorian switch moves the end to 8 January 2027. Counts as happening only if a civilisation-scale discontinuity occurs on that date, an event that ends normal functioning in the way the 2012 claim implied. Ordinary bad news, however grim, does not count.",
    "source": "Whiplash347",
@@ -8066,6 +8144,17 @@
    "partials": 0,
    "pending": 1,
    "path": "forecaster/whiplash347.html"
+  },
+  {
+   "id": "futureforecastinggroup",
+   "name": "Future Forecasting Group",
+   "lane": "PSYCHIC",
+   "total": 6,
+   "hits": 0,
+   "misses": 0,
+   "partials": 0,
+   "pending": 6,
+   "path": "forecaster/futureforecastinggroup.html"
   }
  ],
  "editions": [
