@@ -1,7 +1,7 @@
 {
  "title": "PSYCHOTRON \u2014 Predictions due 2027-03",
  "key": "2027-03",
- "count": 4,
+ "count": 5,
  "predictions": [
   {
    "id": "wx-ofa-2627",
@@ -42,6 +42,16 @@
    "verdictPlain": "Still to come",
    "windowEnd": "2027-03-31",
    "path": "prediction/p-ai2027-superhuman-coder.html"
+  },
+  {
+   "id": "p-grok5-comet-hits-earth-2027-03-14",
+   "claim": "A comet hits Earth on 14 March 2027. Counts if a comet or comet fragment impacts Earth on that date as a credibly reported event; ordinary meteors do not count.",
+   "source": "Grok 5 simulation",
+   "lane": "FUTURIST",
+   "verdict": "Pending",
+   "verdictPlain": "Still to come",
+   "windowEnd": "2027-03-14",
+   "path": "prediction/p-grok5-comet-hits-earth-2027-03-14.html"
   }
  ]
 }
