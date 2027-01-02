@@ -1,0 +1,17 @@
+PSYCHOTRON — Prediction p-grok5-google-search-appeal-2027
+Permanent address: https://d-the-designer.com/psychotron/prediction/p-grok5-google-search-appeal-2027.html
+
+Claim: Google loses its search monopoly appeal during 2027. Counts if a court rules against Google on its search monopoly appeal during 2027.
+Said by: Grok 5 simulation (FUTURIST)
+Date made: 2027-01-01
+Comes due: 2027-01-01 to 2027-12-31
+Checked on: 2028-01-07
+Places: United States
+Topics: Tech/AI
+Confidence as stated: 49%
+Result so far: Pending (Still to come)
+What happened: Locked 2 January 2027 at D's ruling ('Lock these predictions'). Source: the Grok 5 simulation of 2027, run at @leopardracer's asking and published at grokbotsimulation.xyz as '2027, Simulated: one million runs of next year'; the site states the run was simulated on 1 January 2027, and the percentages it publishes are the model's own estimates. @leopardracer carried the set on X on 2 January 2027: 'I asked Grok 5 to simulate 2027 one million times... it thought for 7 hours and came back with 23 headlines' (https://x.com/leopardracer/status/2139410581476020718). This is headline 9 of 23: 'Google loses search monopoly appeal'. The model's own estimated percentage for this headline is 49%, recorded here as the source's stated confidence; it is the model's estimate, not Psychotron's. Grading, pinned at lock: counts if a court rules against Google on its search monopoly appeal during 2027. Denominator note: this is one of 23 headlines from this single simulation run; all 23 are locked on this record. Check on the review date, 7 January 2028, under the 24-hour rule.
+In their own words: "Google loses search monopoly appeal"
+Original source: https://www.grokbotsimulation.xyz/
+
+Record ID: p-grok5-google-search-appeal-2027
