@@ -2302,6 +2302,111 @@
    },
    "summary": "The room held just above the line at 53, Cautiously hopeful, down one point from 54 yesterday and well inside weather noise. The greetings carried over: Happy New Year sat at 9.7M posts on X with three more greeting names in its top 30, and Facebook's celebration and community layers ran twenty for twenty on birthdays, anniversaries and food aid. Against that, Facebook's news layer led on a Kashmir avalanche with at least 65 dead, Gaza deaths on New Year's Day and a New York truck explosion, Threads was the only room below the line on Gaza strikes, a free-speech alarm and frozen Cybercabs against rescue cats and robot football, and Reddit sat near the line on adopted kittens and a tobacco ban against a musician's death and falling trust in science.",
    "taken_at": "2027-01-01T11:44:00-08:00"
+  },
+  {
+   "combined": {
+    "band": "Uneasy",
+    "needle": 47,
+    "platforms_included": [
+     "threads",
+     "facebook",
+     "reddit",
+     "x"
+    ],
+    "total_posts_read": 134,
+    "weighting": "equal weight per platform"
+   },
+   "confidence": "Low to moderate. Facebook met the 40-post target at 134 read overall, but Threads came in under target, Reddit's tracker missed two of its eleven communities, and X is still bare trend names read through public trackers rather than posts. The six-point fall from 53 yesterday is just outside the five-point weather-noise band and it has a single clear cause, the US and Israeli strikes on Iran and Iran's retaliation, which led the trend lists on Threads and X and the worldnews titles on Reddit on the same day.",
+   "date": "2027-01-02",
+   "front_summary": "The room fell to 47 on the Iran strikes: Threads read 43 on five war trends out of fifteen against a celebrity engagement, X read 40 on an Iran war cluster filling six of its top 30 against one #Caturday, Reddit read 46 on Iran retaliation titles against a Danish pledge to stand with Ukraine, and Facebook read 60 on celebrations and community service against the same war in its news layer and a wage-squeeze economy layer.",
+   "instrument": "psychotron-vibe-check",
+   "method_version": 1,
+   "platforms": {
+    "facebook": {
+     "band": "Cautiously hopeful",
+     "doom": 12,
+     "doom_themes": [
+      "the news-reaction layer, five of ten: a Himalayas avalanche in Indian-controlled Kashmir with at least 65 dead, a truck explosion in New York City, a Tel Aviv broadcast under air raid sirens, smoke over city buildings suggesting an explosion or airstrike, and an all-caps commentary on US-Iran escalation claiming Iran struck the US Embassy",
+      "an economy layer on the wage and cost squeeze, seven of ten: British parents going without meals amid rising bills, trade unions calling 2026 a difficult year amid jobs and high living costs, poverty wages failing to keep up with inflation, people struggling amid council tax and energy rises, the $7.25 federal minimum wage unchanged since 2009, and two wage-versus-rent calculations arguing work no longer covers a one-bedroom home"
+     ],
+     "hope": 20,
+     "hope_themes": [
+      "community service across the community layer, ten of ten: a charitable home makeover for two men, a volunteer offering free household labour to vulnerable neighbours including seniors, volunteers packing food in Phoenix, Oregon, a fellowship community-service group, missionaries offering free service projects, a faith-based neighbour outreach in Vero Beach, an outdoor charitable meal service, a city neighbour-network volunteer programme welcoming new residents, a food outreach programme distributing porridge, and a neighbour helping lift a large aid sack",
+      "birthday celebrations across the celebration layer, ten of ten: family birthday dinners in restaurants, a joint birthday and New Year 2027 celebration, two 18th birthdays, a child's outdoor birthday party, a home birthday with a heart-shaped cake, and a nighttime outdoor celebration with dancing"
+     ],
+     "limitations": "Met the 40-post target with ten usable posts per category query, but classification was from search-returned summaries, not full post bodies, and several posts were image or video only. Five news-reaction posts and three economy posts carried no readable story in their summaries and counted as neither. Query choice steers the sample: celebration and community queries pull hope, news reaction and economy pull doom.",
+     "needle": 60,
+     "neither": 8,
+     "posts_read": 40,
+     "sampled": true,
+     "surface": "Public posts from topic search via social.search, Facebook only, engagement ranked (news reaction, community, economy, celebration; ten usable posts per category), posted 2026-12-31 to 2027-01-02. Never the friends feed"
+    },
+    "reddit": {
+     "band": "Uneasy",
+     "doom": 4,
+     "doom_themes": [
+      "worldnews war, three of four: Iran launching retaliatory attacks on US embassies in Iraq, Qatar and Saudi Arabia, Israel believing Iran's supreme leader was killed in a Mashhad strike, and Iranian missiles triggering an alert in Cyprus as Greece sent a warship",
+      "one grim todayilearned: the hunter-gatherer population of Scandinavia wiped out within a few generations of the first farmers arriving 5,900 years ago"
+     ],
+     "hope": 1,
+     "hope_themes": [
+      "one worldnews solidarity pledge in four: Denmark's king calling on allies to stand with Ukraine for as long as it takes"
+     ],
+     "limitations": "Titles only, and a partial sample: the tracker pages for Music and aww returned no post list on repeated fetches for the 2027-01-02 snapshot, so this sample is 36 titles from nine communities, not the usual 44 from eleven; no titles were invented for the two missing communities. Meme, funny and showerthought titles are mostly unreadable without the image or body and count as neither, which pulls the needle toward the middle; 31 of today's 36 titles landed there. All four AskReddit titles were questions, and questions count as neither.",
+     "needle": 46,
+     "neither": 31,
+     "posts_read": 36,
+     "sampled": true,
+     "surface": "Top hot post titles, four each from eleven large public communities (AskReddit, Music, Showerthoughts, aww, funny, gaming, memes, movies, science, todayilearned, worldnews), via the Trending Soup public tracker, updated 2027-01-02 18:40 UTC; Music and aww pages returned no post list in this snapshot, so the sample is the top four from the nine communities that did"
+    },
+    "threads": {
+     "band": "Uneasy",
+     "doom": 9,
+     "doom_themes": [
+      "the US and Israeli strikes on Iran dominating the trends, five of fifteen: the president announcing Iran's supreme leader and top generals killed, the IRGC claiming a missile attack on a US destroyer, Cyprus intercepting aerial threats and ordering an evacuation near RAF Akrotiri, and the defence secretary saying the US will negotiate with bombs, met with contempt for the officials involved",
+      "protest and conflict calls in the trends: workers urged to withhold labour as plans form for a nationwide general strike, and contemptuous celebration of a football team releasing its kicker",
+      "grim domestic items in the trends: a state report on Jeffrey Epstein's Zorro Ranch bringing calls for deeper coverage, a celebrity feud escalating with fraud and child-neglect allegations, and heavy snow and spinouts trapping motorists at Donner Pass with another storm threatening Monday commuting"
+     ],
+     "hope": 5,
+     "hope_themes": [
+      "a celebrity engagement in the trends: a singer and an actor announced engaged after two years of dating",
+      "fan enthusiasm in the trends: readers of a romance series uniting over a praised multi-chapter fan story, greeted as so good",
+      "maker optimism in the feed, three of thirteen: an open call to collaborate on AI film and series projects, a look-how-far-we-have-come celebration addressed to the AI community, and enthusiasm for a new research 3D model as a breakthrough for game and 3D work"
+     ],
+     "limitations": "Below the 40-post target: the trend list caps at 15 topics and the For You feed yielded 13 unique posts over five pages. The feed is unstable between calls and re-served several already-read posts alongside new ones; duplicates were counted once only. One feed post was image-only with no caption and counted as neither. Trend list is partly personalized to the reading account, and the feed leans toward AI-art and maker accounts the account follows.",
+     "needle": 43,
+     "neither": 14,
+     "posts_read": 28,
+     "sampled": true,
+     "surface": "Trending topics list (15 topics) plus For You feed (13 unique posts over five pages), read via the thisorphansky account"
+    },
+    "x": {
+     "band": "Uneasy",
+     "doom": 7,
+     "doom_themes": [
+      "the Iran war cluster, six of the top 30: Iran at No 1 with 3.5M posts, IRGC at No 3, Ayatollah at No 6, Middle East at No 11, Iraq at No 18 and Cyprus at No 25, the locations and actors of the US-Israeli strikes on Iran and Iran's retaliation established the same day in the Reddit worldnews sample, with attacks on embassies in Iraq and a missile alert in Cyprus",
+      "one harm subject by name: Fentanyl at No 29, with 290.9K posts"
+     ],
+     "hope": 1,
+     "hope_themes": [
+      "one warm item in the top 30: #Caturday at No 27, the weekly cat-appreciation trend"
+     ],
+     "limitations": "Below the 40-post target and still the weakest sample: no direct public feed access without a login wall, so units are 30 trend topic names from public trackers, not posts read in full. Twenty-two of today's top 30 are bare sport, entertainment and place names with no readable charge; they count as neither, which holds the needle near the middle whatever the day does. The list turned sharply between updates: the 15:16 UTC list still carried a football club and a fan birthday celebration near the top, while the 18:16 UTC list is led by the Iran war. Tracker list read 2027-01-02, updated 18:16 UTC.",
+     "needle": 40,
+     "neither": 22,
+     "posts_read": 30,
+     "sampled": true,
+     "surface": "Public trending topic list for the United States via public trackers (Endless Social Radar US list for 2027-01-02, updated 18:16 UTC, cross-checked against the same tracker's 15:16 UTC list and a same-day explainer of that list), read 2027-01-02; topics classified by name plus same-day context where the subject was already established"
+    }
+   },
+   "scale": {
+    "formula": "needle = round(100 * (hope + 0.5 * neither) / posts_read); combined = mean of sampled platform needles, equal weight",
+    "max": 100,
+    "meaning": "0 total doom, 50 even, 100 total hope",
+    "min": 0
+   },
+   "summary": "The room fell below the line to 47, Uneasy, down six points from 53 yesterday, just outside weather noise, and the cause is one story: the US and Israeli strikes on Iran and Iran's retaliation. It took five of Threads' fifteen trends, six of X's top 30 with Iran itself at No 1 on 3.5M posts, and three of Reddit's four worldnews titles. Threads read 43, its feed makers still optimistic about AI work against a trend list of war, a general-strike call, the Epstein ranch report and Donner Pass snow. X read 40, its lowest in days, with only #Caturday warm in the whole top 30. Reddit read 46 on a partial sample, almost everything outside worldnews neutral. Facebook alone stayed above the line at 60, its celebration and community layers twenty for twenty on birthdays and service as they have been all week, against the same war in its news layer and a wage-squeeze economy layer.",
+   "taken_at": "2027-01-02T11:43:00-08:00"
   }
  ]
 }
